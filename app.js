@@ -53,7 +53,7 @@ const TABS = {
   nextday: { t: '次日追蹤', dated: true },
   performance: { t: '選題成效', dated: true },
   packaging: { t: '換標題縮圖', dated: true },
-  reports: { t: '分析報告', dated: false },
+  reports: { t: '競品拆解', dated: false, issues: true },
 };
 const DEF = { tab: 'overview', d: '', ch: '', src: '', st: '', q: '', range: '14', sort: 'ch', nd: 'next', o: '', cd: '', more: '' };
 let DATA, T = {}, E = {}, C = {}, DAY = {}, S = { ...DEF }, prevKey = '', charts = [];
@@ -215,7 +215,8 @@ function vOverview() {
   <div class="grid g-2e mt2">
     <section class="card"><div class="h"><h2>每天的選題：採用了多少</h2><span class="hint">單位：個選題・點柱子跳到那一天</span></div><div class="legend"><span><i style="background:var(--blue)"></i>已採用</span><span><i style="background:var(--rest)"></i>未採用</span></div><div class="viz" id="c-topics"></div>${tableView(['日期', '選題', '已採用', '採用率'], DATA.days.map(x => [md(x.date), x.topics, x.used, x.topics ? pct(x.used, x.topics) + '%' : '—']))}</section>
     <section class="card"><div class="h"><h2>每天的節目：流量判定</h2><span class="hint">單位：集・每個頻道只和自己的基準比</span></div><div class="legend"><span><i style="background:var(--good)"></i>流量正常</span><span><i style="background:var(--warn)"></i>待觀察</span><span><i style="background:var(--bad)"></i>流量偏低</span><span><i style="background:var(--rest)"></i>未判定</span></div><div class="viz" id="c-verdict"></div>${tableView(['日期', '正常', '待觀察', '偏低', '未判定'], DATA.days.map(x => [md(x.date), x.v.ok, x.v.watch, x.v.low, x.v.na]))}</section>
-  </div>`;
+  </div>
+  ${HOWTO}`;
 }
 const tableView = (head, rows) => `<details class="tv"><summary>看數字表</summary><div class="tbl-wrap"><table><thead><tr>${head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></details>`;
 
@@ -408,34 +409,6 @@ function reviewCard(d) {
     ${r.compare ? `<div class="box sky" style="margin-top:14px">${esc(r.compare)}</div>` : ''}
     ${advice(r.advice, '對之後推薦選題的修正')}${gaps(r.gaps)}</section>`;
 }
-function competitorCard() {
-  const ds = Object.keys(REPD.competitor).sort().reverse();
-  if (!ds.length) return `<section class="card soft mt rep"><div class="h" style="margin:0"><h2>${REPN.competitor}</h2><span class="chip dash">還沒有</span></div></section>`;
-  const d = ds.includes(S.cd) ? S.cd : ds[0], r = REPD.competitor[d];
-  const hits = (r.hits || []).filter(h => !S.ch || (h.for || []).includes(S.ch));
-  const vid = u => (/[?&]v=([\w-]{11})/.exec(u || '') || [])[1];
-  const row = (k, v) => (v ? `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>` : '');
-  return `<section class="card mt"><div class="rep-h"><h2>${REPN.competitor}</h2><span class="small muted">一週兩次・${ds.length} 份</span></div>
-    <div class="filters" style="margin:0 0 14px">${seg('cd', d, ds.map(x => [x, md(x)]))}</div>
-    ${r.scope ? `<p class="note" style="margin-bottom:12px">${esc(r.scope)}</p>` : ''}${pts(r.points)}
-    <h4 class="sub-h">競品爆款（${hits.length} 支${S.ch ? '・對應' + esc(chName(S.ch)) : ''}）</h4>
-    ${hits.length ? `<div class="chits">${hits.map(h => { const v = vid(h.url), direct = v || !/youtu\.?be/.test(h.url || '') ? safeUrl(h.url) : null, u = direct || `https://www.youtube.com/results?search_query=${encodeURIComponent(h.title || '')}`; return `<article class="chit${v ? '' : ' nothumb'}">${v ? `<a class="thumb" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="到 YouTube 看這支影片" aria-label="到 YouTube 看這支影片">${img(v)}<span class="play" aria-hidden="true">${ICON.tri}</span></a>` : ''}<div class="hb">
-        <div class="hm">${h.mult != null ? `<span class="chip dark num">${(+h.mult).toFixed(2)} 倍</span>` : ''}${h.views != null ? `<span class="chip line num">${fmtN(h.views)} 次觀看</span>` : ''}<span class="small muted">${esc(h.who || '')}</span><a class="yl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${direct ? (/youtu\.?be/.test(u) ? 'YouTube' : '打開連結') : '在 YouTube 搜尋'}${ICON.ext}</a></div>
-        <h3><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a></h3>
-        <dl>${row('話題', h.topic)}${row('角度', h.angle)}${row('為什麼紅（推測）', h.why)}${row('我方同期', h.ours)}${row('差在哪', h.gap)}</dl>
-        ${h.for?.length ? `<div class="hf">${avas(h.for, 5)}<span>對應 ${esc(names(h.for))}</span></div>` : ''}</div></article>`; }).join('')}</div>` : `<div class="box muted">這一期沒有對應的競品爆款。</div>`}
-    ${r.no_hits?.length ? `<p class="note mt">對應的競品這一期沒有爆款：${esc(names(r.no_hits))}</p>` : ''}
-    ${r.ideas?.length ? `<h4 class="sub-h">值得借鑒的選題／角度</h4><div class="grid g-3">${r.ideas.map(i => `<div class="card butter rep"><h3>${esc(i.title)}</h3>${i.why ? `<p>${esc(i.why)}</p>` : ''}${i.headline ? `<div class="box glass"><b>標題方向</b>${esc(i.headline)}</div>` : ''}${i.fit?.length ? `<div class="hf">${avas(i.fit, 5)}<span>適合 ${esc(names(i.fit))}</span></div>` : ''}</div>`).join('')}</div>` : ''}
-    ${r.formulas?.length ? `<h4 class="sub-h">標題和縮圖公式</h4><ul class="olist dot">${r.formulas.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
-  </section>`;
-}
-function repIndex() {
-  const kinds = ['brief', 'nextday', 'review', 'competitor'];
-  const ds = [...new Set([...DATA.days.map(x => x.date), ...kinds.flatMap(k => Object.keys(REPD[k]))])].sort().reverse();
-  const have = t => `<span class="chip mint">${ICON.ok}${t}</span>`, none = '<span class="faint">—</span>';
-  return `<section class="card mt"><div class="h"><h2>所有文件</h2><span class="hint">這是公開頁面，不放公司網盤的連結；原文件在網盤裡對應的資料夾，用日期找</span></div><div class="tbl-wrap"><table class="rt idx"><thead><tr><th>日期</th><th>選題文件</th><th>當日流量報告</th><th>隔天追蹤</th><th>成效回顧</th><th>競品拆解</th></tr></thead><tbody>
-    ${ds.map(d => `<tr><td><b>${md(d)}</b> <span class="muted">${wk(d)}</span></td><td>${(DAY[d]?.docs || []).map(x => `<span class="chip ${SRC[x.kind]?.tile || 'line'}" title="${esc(x.title || '')}">${esc(SRC[x.kind]?.s || x.label)}</span>`).join(' ') || none}</td>${kinds.map(k => `<td>${REPD[k][d] ? have('已整理') : none}</td>`).join('')}</tr>`).join('')}</tbody></table></div></section>`;
-}
 /* 節目實際講了什麼（成效回顧用字幕核對的題材比重） */
 function segBar(e) {
   if (!e.segs?.some(s => s.pct != null)) return '';
@@ -468,16 +441,98 @@ function repGlance(d) {
   return cards.length ? `<h2 class="sec">這天的報告怎麼說 <small>來自網盤裡的每日報告，點「看全部」看完整內容</small></h2><div class="grid g-${Math.max(2, cards.length)} rep-row">${cards.join('')}</div>` : '';
 }
 
-/* ---------- 分頁：分析報告 ---------- */
+/* ---------- 分頁：競品拆解 ---------- */
+const HOWTO = `<div class="foot-note"><b>這個平台怎麼運作</b>：每天從選題網盤讀編輯部和 AI 的選題文件，整理成一個個選題；節目、流量判定、換標題縮圖的紀錄來自各頻道節目的監測資料；每天的流量報告、隔天追蹤、選題成效回顧和每週兩次的競品拆解，從網盤整理進來。「哪一集用了哪個選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核。所有時間都是美東時間（ET）。每個頻道只和自己的基準比，不做跨頻道排名。這是公開頁面，沒有登入。</div>`;
+const compDates = () => Object.keys(REPD.competitor).sort(); // 舊 → 新
+const compCur = () => { const ds = compDates(); return ds.includes(S.cd) ? S.cd : ds[ds.length - 1]; };
+const hitTop = r => (r.hits || []).reduce((b, h) => (h.mult != null && (!b || +h.mult > +b.mult) ? h : b), null);
+const multChip = h => (h.mult != null ? `<span class="chip dark num">${(+h.mult).toFixed(2)} 倍</span>` : '');
+function hitUrl(h) {
+  const v = (/(?:[?&]v=|youtu\.be\/|\/live\/)([\w-]{11})(?![\w-])/.exec(h.url || '') || [])[1];
+  const direct = v || !/youtu\.?be/.test(h.url || '') ? safeUrl(h.url) : null;
+  return { v, direct, attr: `href="${esc(direct || 'https://www.youtube.com/results?search_query=' + encodeURIComponent(h.title || ''))}" target="_blank" rel="noopener noreferrer"` };
+}
+function hitCard(h, cmp) {
+  const { v, direct, attr } = hitUrl(h), row = (k, t) => (t ? `<div><dt>${k}</dt><dd>${esc(t)}</dd></div>` : '');
+  const lab = direct ? (/youtu\.?be/.test(direct) ? 'YouTube' : '打開連結') : '在 YouTube 搜尋';
+  return `<article class="chit${v ? '' : ' nothumb'}">${v ? `<a class="thumb" ${attr} title="到 YouTube 看這支影片" aria-label="到 YouTube 看這支影片">${img(v)}<span class="play" aria-hidden="true">${ICON.tri}</span></a>` : ''}<div class="hb">
+    <div class="hm">${multChip(h)}${h.views != null ? `<span class="chip line num">${fmtN(h.views)} 次觀看</span>` : ''}<span class="small muted">${esc(h.who || '')}</span><a class="yl" ${attr}>${lab}${ICON.ext}</a></div>
+    <h3><a ${attr}>${esc(h.title)}</a></h3>
+    <dl>${row('話題', h.topic)}${row('角度', h.angle)}${row('為什麼紅（推測）', h.why)}${cmp ? row('我方同期', h.ours) + row('差在哪', h.gap) : ''}</dl>
+    ${h.for?.length && (cmp || h.for.length > 1) ? `<div class="hf">${avas(h.for, 5)}<span>對應 ${esc(names(h.for))}</span></div>` : ''}</div></article>`;
+}
+// 同一支爆款對應好幾個我方頻道時，第二次出現只放一行
+const hitRef = (h, first) => `<div class="chref">${multChip(h)}<a ${hitUrl(h).attr}>${esc(h.title)}${ICON.ext}</a><span class="small muted">${esc(h.who || '')}・拆解在上面「${esc(chName(first))}」那一段</span></div>`;
+// 「我方同期」裡的〈片名〉對得到我方節目時，連到 YouTube
+const normT = s => String(s || '').replace(/[^\p{L}\p{N}]/gu, '').toLowerCase();
+function oursHtml(text, ch, d) {
+  const lo = new Date(dt(d) - 6 * 864e5).toISOString().slice(0, 10);
+  const pool = DATA.episodes.filter(e => e.ch === ch && e.date <= d && e.date >= lo);
+  return String(text || '').split(/(〈[^〉]+〉)/).map(part => {
+    const m = /^〈([^〉]+)〉$/.exec(part); if (!m) return esc(part);
+    const fr = m[1].split(/…+|\.{3,}/).map(normT).filter(x => x.length >= 4);
+    const e = fr.length ? pool.find(x => [x.title, x.title_first].some(t => { const n = normT(t); return fr.every(f => n.includes(f)); })) : null;
+    return e ? `<a ${ytAttr(e.id)} title="到 YouTube 看這集節目">${esc(part)}</a>` : esc(part);
+  }).join('');
+}
+function compBody(r) {
+  const hits = r.hits || [], all = (r.channels || []).filter(c => C[c.ch]);
+  if (!all.length) { // 沒有逐頻道對照的報告：照爆款一支一支列
+    const hs = hits.filter(h => !S.ch || (h.for || []).includes(S.ch));
+    return (hs.length ? `<div class="chits">${hs.map(h => hitCard(h, true)).join('')}</div>` : `<div class="box">這一期沒有對應${S.ch ? esc(chName(S.ch)) : ''}的競品爆款。</div>`)
+      + (r.no_hits?.length ? `<p class="note mt">對應的競品這一期沒有爆款：${esc(names(r.no_hits))}</p>` : '');
+  }
+  const chs = all.filter(c => !S.ch || c.ch === S.ch);
+  if (!chs.length) return `<div class="box">這一期的報告沒有提到${esc(chName(S.ch))}。把上面的頻道選單改回「全部頻道」可以看其他頻道。</div>`;
+  const of = c => hits.filter(h => (h.for || []).includes(c.ch));
+  const hot = chs.filter(c => of(c).length), rest = chs.filter(c => !of(c).length), seen = new Map();
+  const box = (k, html, cls = '') => (html ? `<div class="box ${cls}"><b>${k}</b>${html}</div>` : '');
+  const block = c => { const hs = of(c), own = c.ours || c.gap;
+    return `<div class="cch"><div class="cch-h">${ava(c.ch)}<h3>${esc(chName(c.ch))}</h3><span class="chip sky num">${hs.length} 支競品爆款</span>${c.rivals ? `<span class="small muted">對應競品：${esc(c.rivals)}</span>` : ''}</div>
+      ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
+      <div class="chits">${hs.map(h => { const f = seen.get(h); if (f) return hitRef(h, f); seen.set(h, c.ch); return hitCard(h, !own); }).join('')}</div>
+      ${own ? `<div class="cmp">${box('我方同期', oursHtml(c.ours, c.ch, r.date))}${box('差在哪', esc(c.gap || ''), 'butter')}</div>` : ''}</div>`; };
+  const st = c => (c.status === 'no_rival' ? '<span class="chip dash">競品表沒有對應頻道</span>' : '<span class="chip line">對應競品沒有爆款</span>');
+  return (hot.length ? `<div class="cchs">${hot.map(block).join('')}</div>` : '')
+    + (rest.length ? `<h4 class="sub-h">${hot.length ? '其他頻道：' : ''}這一期沒有競品爆款可以比（${rest.length} 個頻道）</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th class="wrap">狀況</th><th class="wrap">我方同期</th><th class="wrap">報告怎麼說</th></tr></thead><tbody>${rest.map(c => `<tr><td>${chCell(c.ch)}</td><td class="wrap">${st(c)}${c.rivals ? `<small>對應競品：${esc(c.rivals)}</small>` : ''}</td><td class="wrap wide ours">${c.ours ? oursHtml(c.ours, c.ch, r.date) : '—'}</td><td class="wrap">${esc([c.note, c.gap].filter(Boolean).join(' ') || '—')}</td></tr>`).join('')}</tbody></table></div>` : '');
+}
+function compIdeas(r) {
+  const all = r.ideas || [], list = S.ch ? all.filter(i => (i.fit || []).includes(S.ch)) : all;
+  if (!all.length) return '';
+  return `<section class="card mt"><div class="h"><h2>值得借鑒的選題／角度</h2><span class="hint">${S.ch ? `適合${esc(chName(S.ch))}的 ${list.length} 個（這一期共 ${all.length} 個）` : `${all.length} 個・報告從競品爆款歸納出我方可以做的題`}</span></div>
+    ${list.length ? `<div class="grid g-3">${list.map(i => `<div class="card butter rep"><h3>${esc(i.title)}</h3>${i.why ? `<p>${esc(i.why)}</p>` : ''}${i.headline ? `<div class="box glass"><b>標題方向</b>${esc(i.headline)}</div>` : ''}${i.fit?.length ? `<div class="hf">${avas(i.fit, 5)}<span>適合 ${esc(names(i.fit))}</span></div>` : ''}</div>`).join('')}</div>` : `<div class="box">這一期沒有特別標明適合${esc(chName(S.ch))}的借鑒選題。把上面的頻道選單改回「全部頻道」可以看全部 ${all.length} 個。</div>`}</section>`;
+}
+function compWriting(r) {
+  const tt = r.thumb_text || [], f = r.formulas || [], tf = tt.length ? f.filter(x => !/^縮圖/.test(x)) : f;
+  const des = r.thumb_design || [], lib = r.library || [], weak = r.weak || [];
+  if (!f.length && !tt.length && !des.length && !lib.length && !weak.length) return '';
+  const ul = l => `<ul class="olist dot">${l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  return `<section class="card mt"><div class="h"><h2>標題與縮圖</h2><span class="hint">從這一期競品爆款歸納出來的寫法</span></div>
+    ${tf.length || tt.length ? `<div class="grid g-2e wr">${tf.length ? `<div><h4 class="sub-h">${tt.length ? '標題公式' : '標題和縮圖公式'}（${tf.length}）</h4>${ul(tf)}</div>` : ''}${tt.length ? `<div><h4 class="sub-h">縮圖文字公式（${tt.length}）</h4>${ul(tt)}</div>` : ''}</div>` : ''}
+    ${des.length ? `<h4 class="sub-h">各競品縮圖的構圖與配色</h4><div class="tdes">${des.map(x => `<div><b>${esc(x.who || '')}</b><span>${esc(x.text || '')}</span></div>`).join('')}</div>` : ''}
+    ${lib.length ? `<h4 class="sub-h">可以收進寫法庫的新公式（${lib.length}）</h4><div class="grid g-3">${lib.map(x => `<div class="card lav rep"><h3>${esc(x.formula)}</h3>${x.example ? `<div class="box glass"><b>例子</b>${esc(x.example)}</div>` : ''}${x.note ? `<p>${esc(x.note)}</p>` : ''}${x.fit?.length ? `<div class="hf">${avas(x.fit, 5)}<span>適合 ${esc(names(x.fit))}</span></div>` : ''}</div>`).join('')}</div>` : ''}
+    ${weak.length ? `<h4 class="sub-h">效果弱的老套路</h4>${ul(weak)}` : ''}</section>`;
+}
 function vReports() {
-  const s = DATA.sources, n = k => Object.keys(REPD[k]).length;
+  const ds = compDates();
+  if (!ds.length) return empty('還沒有競品拆解報告', '報告一週兩次，出來的當天晚上會整理到這裡。');
+  const d = compCur(), r = REPD.competitor[d], hits = r.hits || [], top = hitTop(r);
+  const chs = (r.channels || []).filter(c => C[c.ch]), hot = [...new Set(hits.flatMap(h => h.for || []))].filter(k => C[k]);
+  const nI = (r.ideas || []).length, nT = (r.formulas || []).length, nTT = (r.thumb_text || []).length, nF = nT + nTT, nL = (r.library || []).length, cav = r.caveats || [];
   return `<div class="grid g-4 stagger">
-    <div class="card sky stat" style="--i:0"><div class="lab">選題網盤</div><div class="val">${s.topics.docs}<small>份文件</small></div><p class="note">最新 ${md(s.topics.last)}・編輯選題與 AI 選題報告</p></div>
-    <div class="card mint stat" style="--i:1"><div class="lab">每日報告</div><div class="val">${n('brief') + n('nextday') + n('review')}<small>份</small></div><p class="note">流量報告 ${n('brief')}・隔天追蹤 ${n('nextday')}・成效回顧 ${n('review')}</p></div>
-    <div class="card butter stat" style="--i:2"><div class="lab">競品拆解</div><div class="val">${n('competitor')}<small>份</small></div><p class="note">一週兩次・最新 ${md(Object.keys(REPD.competitor).sort().pop() || '')}</p></div>
-    <div class="card lav stat" style="--i:3"><div class="lab">節目監測</div><div class="val">${DATA.episodes.length}<small>集</small></div><p class="note">監測資料到 ${esc((s.monitor.last || '—').slice(5))} ET・YouTube 公開頁面 ${esc((s.youtube.last || '—').slice(5))}</p></div></div>
-  ${competitorCard()}${repIndex()}
-  <div class="foot-note"><b>這個平台怎麼運作</b>：每天從選題網盤讀編輯部和 AI 的選題文件，整理成一個個選題；節目、流量判定、換標題縮圖的紀錄來自各頻道節目的監測資料；每天的流量報告、隔天追蹤、選題成效回顧和每週兩次的競品拆解，從網盤整理進來。「哪一集用了哪個選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核。所有時間都是美東時間（ET）。每個頻道只和自己的基準比，不做跨頻道排名。這是公開頁面，沒有登入。</div>`;
+    <div class="card sky stat" style="--i:0"><div class="lab">競品爆款・${md(d)} 這一期</div><div class="val"><span data-count="${hits.length}">${hits.length}</span><small>支</small></div><p class="note">${top ? `最高 ${(+top.mult).toFixed(2)} 倍・${esc(top.who || '')}` : '這一期沒有長片／直播爆款'}</p></div>
+    <div class="card lav stat" style="--i:1"><div class="lab">對應競品有爆款的我方頻道</div><div class="val"><span data-count="${hot.length}">${hot.length}</span><small>${chs.length ? `／ ${chs.length} 個頻道` : '個頻道'}</small></div><p class="note">${hot.length ? esc(names(hot)) : '這一期沒有'}</p></div>
+    <div class="card mint stat" style="--i:2"><div class="lab">值得借鑒的選題</div><div class="val"><span data-count="${nI}">${nI}</span><small>個</small></div><p class="note">報告建議我方可以做的題和角度</p></div>
+    <div class="card butter stat" style="--i:3"><div class="lab">${nL ? '可以收進寫法庫的新公式' : '標題／縮圖公式'}</div><div class="val"><span data-count="${nL || nF}">${nL || nF}</span><small>條</small></div><p class="note">${nL && nF ? esc([nT && `標題公式 ${nT} 條`, nTT && `縮圖文字公式 ${nTT} 條`].filter(Boolean).join('・')) : '從競品爆款歸納的寫法'}</p></div></div>
+  <section class="card mt"><div class="rep-h"><h2>這一期的重點</h2><span class="chip dark">${md(d)}（${wk(d)}）</span>${r.data_time ? `<span class="small muted">資料時間 ${esc(r.data_time)}</span>` : ''}</div>
+    ${pts(r.points, 12) || '<p class="note">這一期沒有整理重點。</p>'}
+    ${r.scope ? `<p class="note scope"><b>怎麼算爆款</b>${esc(r.scope)}</p>` : ''}</section>
+  <section class="card mt"><div class="h"><h2>爆款拆解</h2><span class="hint">按我方頻道看：對應的競品這一期紅了什麼、我方同期做了什麼、差在哪${S.ch ? `・只看${esc(chName(S.ch))}` : ''}</span></div>${compBody(r)}</section>
+  ${compIdeas(r)}${compWriting(r)}
+  ${cav.length ? `<details class="tv"><summary>這份報告的限制（${cav.length}）</summary><ul class="olist dot">${cav.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
+  <h2 class="sec">歷期競品拆解 <small>一週兩次，共 ${ds.length} 期・點一期看完整內容；頁面最上面的日期列和鍵盤 ← → 也可以換期</small></h2>
+  <section class="card arch"><div class="rows">${[...ds].reverse().map(x => { const q = REPD.competitor[x], t = hitTop(q), n = (q.hits || []).length, on = x === d;
+    return `<button type="button" class="row r-arch${on ? ' on' : ''}" data-go="cd=${x}"${on ? ' aria-current="true"' : ''}><span class="ad"><b>${md(x)}</b><small>${wk(x)}</small></span><span class="an"><b class="num">${n}</b> 支爆款</span><span class="at">${t ? `最高 ${(+t.mult).toFixed(2)} 倍<small>${esc(t.who || '')}</small>` : '—'}</span><span class="ap">${esc(q.points?.[0]?.text || '')}</span><span class="c">${on ? '<span class="chip dark">正在看</span>' : '<span class="chip line">看這一期</span>'}</span></button>`; }).join('')}</div></section>`;
 }
 
 /* ---------- 彈出視窗 ---------- */
@@ -637,7 +692,11 @@ let rsz; addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(
 /* ---------- 畫面更新 ---------- */
 function fadeImgs(root) {
   $$('img[data-fade]', root).forEach(im => {
-    const ok = () => im.classList.add('ok');
+    const ok = () => {
+      const hit = im.naturalWidth === 120 && im.naturalHeight === 90 && im.closest('.chit'); // YouTube 對下架或轉私人的影片只回一張小灰圖
+      if (hit) { hit.classList.add('nothumb'); im.closest('.thumb').remove(); $('.hm', hit)?.insertAdjacentHTML('beforeend', '<span class="chip dash">讀不到縮圖，影片可能已下架</span>'); return; }
+      im.classList.add('ok');
+    };
     if (im.complete && im.naturalWidth) ok(); else { im.addEventListener('load', ok, { once: true }); im.addEventListener('error', () => { im.style.display = 'none'; }, { once: true }); }
   });
 }
@@ -660,21 +719,27 @@ function placeSegs(root = document) {
   $$('.seg', root).forEach(sg => { const on = $('button.on', sg), ind = $('.ind', sg); if (!on || !ind) return; ind.style.width = on.offsetWidth + 'px'; ind.style.transform = `translateX(${on.offsetLeft - 4 + 4}px)`; ind.style.left = '0'; });
 }
 function renderDates() {
-  const box = $('#dates');
-  if (!box.dataset.ready) {
-    box.innerHTML = DATA.days.map(x => `<button type="button" role="tab" class="day ${x.date === DATA.today ? 'today' : ''}" data-go="d=${x.date}" data-d="${x.date}" title="${x.topics} 個選題・${x.eps} 集節目"><b>${md(x.date)}</b><small>${wk(x.date)}</small><span class="dots"><i class="${x.topics ? 't' : ''}"></i><i class="${x.eps ? 't' : ''}" style="${x.eps ? 'background:var(--mint-d)' : ''}"></i></span></button>`).join('');
-    box.dataset.ready = '1';
+  const box = $('#dates'), issues = !!TABS[S.tab].issues, mode = issues ? 'issues' : 'days';
+  if (box.dataset.mode !== mode) { // 競品拆解分頁：日期列改成一期一期的報告
+    box.innerHTML = issues
+      ? compDates().map((x, i, a) => { const n = (REPD.competitor[x].hits || []).length; return `<button type="button" role="tab" class="day ${i === a.length - 1 ? 'newest' : ''}" data-go="cd=${x}" data-d="${x}" title="${md(x)} 這一期・${n} 支競品爆款"><b>${md(x)}</b><small>${wk(x)}</small><span class="cnt">${n} 支</span></button>`; }).join('')
+      : DATA.days.map(x => `<button type="button" role="tab" class="day ${x.date === DATA.today ? 'today' : ''}" data-go="d=${x.date}" data-d="${x.date}" title="${x.topics} 個選題・${x.eps} 集節目"><b>${md(x.date)}</b><small>${wk(x.date)}</small><span class="dots"><i class="${x.topics ? 't' : ''}"></i><i class="${x.eps ? 't' : ''}" style="${x.eps ? 'background:var(--mint-d)' : ''}"></i></span></button>`).join('');
+    box.dataset.mode = mode; delete box.dataset.shown;
+    box.setAttribute('aria-label', issues ? '選擇哪一期報告' : '選擇日期');
+    const lab = issues ? ['上一期', '下一期'] : ['前一天', '後一天'];
+    [$('#prev'), $('#next')].forEach((b, i) => { b.setAttribute('aria-label', lab[i]); b.title = `${lab[i]}（${i ? '→' : '←'}）`; });
   }
-  $$('.day', box).forEach(b => { const on = b.dataset.d === S.d; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); if (on) b.scrollIntoView({ inline: 'center', block: 'nearest', behavior: box.dataset.shown ? 'smooth' : 'auto' }); });
+  const ds = issues ? compDates() : DATA.days.map(x => x.date), cur = issues ? compCur() : S.d, i = ds.indexOf(cur);
+  const show = (TABS[S.tab].dated || issues) && ds.length > 0; box.hidden = !show;
+  $$('.day', box).forEach(b => { const on = b.dataset.d === cur; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); if (on && show) box.scrollTo({ left: b.offsetLeft - (box.clientWidth - b.offsetWidth) / 2, behavior: box.dataset.shown ? 'smooth' : 'auto' }); }); // 只捲日期列自己，不動整頁
   box.dataset.shown = '1';
-  const dated = TABS[S.tab].dated; box.hidden = !dated;
-  const ds = DATA.days.map(x => x.date), i = ds.indexOf(S.d);
-  $('#prev').disabled = !dated || i <= 0; $('#next').disabled = !dated || i >= ds.length - 1;
-  $('#prev').style.visibility = $('#next').style.visibility = dated ? '' : 'hidden';
+  $('#prev').disabled = !show || i <= 0; $('#next').disabled = !show || i >= ds.length - 1;
+  $('#prev').style.visibility = $('#next').style.visibility = show ? '' : 'hidden';
 }
 const VIEWS = { overview: vOverview, topics: vTopics, programs: vPrograms, nextday: vNextday, performance: vPerformance, packaging: vPackaging, reports: vReports };
 function subtitle() {
   const day = DAY[S.d], base = `資料更新 ${DATA.generated_et} ET`;
+  if (TABS[S.tab].issues) { const ds = compDates(), c = compCur(); return ds.length ? `${md(c)}（${wk(c)}）這一期・${(REPD.competitor[c].hits || []).length} 支競品爆款・一週兩次，共 ${ds.length} 期・${base}` : base; }
   if (!TABS[S.tab].dated) return base + '・所有時間為美東時間';
   return `${md(S.d)}（${wk(S.d)}）・${day.topics} 個選題・${day.eps} 集節目・${base}`;
 }
@@ -701,10 +766,10 @@ function onHash() {
   const key = k => ['tab', 'd', 'ch', 'src', 'st', 'range', 'sort', 'nd', 'cd', 'more'].map(x => k[x]).join('|');
   const same = prevKey === key(S);
   if (!same) {
-    const soft = prev.tab === S.tab && prev.d === S.d && prev.ch === S.ch && prevKey !== '';
+    const soft = prev.tab === S.tab && prev.d === S.d && prev.ch === S.ch && prev.cd === S.cd && prevKey !== '';
     const sc = $('#scroll'), keep = sc.scrollTop;
     render(soft);
-    if (prev.tab !== S.tab) sc.scrollTo({ top: 0, behavior: 'auto' }); else sc.scrollTop = keep;
+    if (prev.tab !== S.tab || prev.cd !== S.cd) sc.scrollTo({ top: 0, behavior: 'auto' }); else sc.scrollTop = keep; // 換分頁、換一期報告都回到最上面
     prevKey = key(S);
   } else if (prev.q !== S.q && $('#tlist')) { $('#tlist').innerHTML = topicList(); fadeImgs($('#tlist')); }
   syncDialog();
@@ -730,7 +795,10 @@ document.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowLeft') $('#prev').click();
   if (ev.key === 'ArrowRight') $('#next').click();
 });
-function shift(n) { const ds = DATA.days.map(x => x.date), i = ds.indexOf(S.d) + n; if (ds[i]) go({ d: ds[i] }); }
+function shift(n) {
+  if (TABS[S.tab].issues) { const ds = compDates(), x = ds[ds.indexOf(compCur()) + n]; if (x) go({ cd: x }); return; }
+  const ds = DATA.days.map(x => x.date), i = ds.indexOf(S.d) + n; if (ds[i]) go({ d: ds[i] });
+}
 $('#prev').addEventListener('click', () => shift(-1));
 $('#next').addEventListener('click', () => shift(1));
 $('#ch').addEventListener('change', ev => go({ ch: ev.target.value }));

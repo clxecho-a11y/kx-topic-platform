@@ -99,7 +99,9 @@ h1,h2,h3,h4,p{margin:0}
 .day.on{background:var(--ink);color:#fff}
 .day.on small{color:#B9BEC8}
 .day.on .dots i{background:#4A4F5A}.day.on .dots i.t{background:var(--sky-d)}
-.day.today::after{content:"今天";position:absolute;top:-5px;right:-2px;font-size:9.5px;font-weight:800;background:var(--butter);color:var(--ink);border-radius:99px;padding:0 5px;line-height:15px}
+.day .cnt{display:block;font-size:10.5px;font-weight:700;color:var(--mute);margin-top:4px;line-height:1.1;transition:color .25s}
+.day.on .cnt{color:#B9BEC8}
+.day.today::after,.day.newest::after{content:"今天";position:absolute;top:-5px;right:-2px;font-size:9.5px;font-weight:800;background:var(--butter);color:var(--ink);border-radius:99px;padding:0 5px;line-height:15px}
 
 /* ---------- 內容 ---------- */
 main{padding:6px 30px 40px;outline:none}
@@ -462,6 +464,39 @@ details.tv .olist{margin-top:4px}
 .chit dd{margin:0;font-size:13.5px;line-height:1.65;color:var(--ink2)}
 .hf{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
 .box.glass{background:rgba(255,255,255,.62)}
+/* 競品拆解：按我方頻道分段 */
+.day.newest::after{content:"最新"}
+.cch{padding:20px 0;border-top:1px solid var(--line)}
+.cch:first-child{border-top:0;padding-top:2px}.cch:last-child{padding-bottom:6px}
+.cch-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.cch-h h3{font-size:16.5px;font-weight:800}
+.cch>.note{margin:-4px 0 12px}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.cmp .box>b{display:block;font-size:12px;color:var(--mute);font-weight:800;margin-bottom:3px}
+.cmp .box.butter>b{color:var(--ink2)}
+.cmp a[data-yt],td.ours a[data-yt]{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--sky-d);text-decoration-thickness:2px;text-underline-offset:3px}
+.cmp a[data-yt]:hover,td.ours a[data-yt]:hover{color:var(--sky-ink)}
+.chref{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;padding:11px 14px;border:1px dashed var(--faint);border-radius:var(--r-md);font-size:13.5px;line-height:1.5}
+.chref a{font-weight:700;text-decoration:none;min-width:0}
+.chref a:hover{text-decoration:underline}
+.chref a svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;margin-left:4px;vertical-align:-1px}
+.note.scope{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.note.scope b{color:var(--ink2);margin-right:10px}
+.wr{gap:8px 28px}.wr .sub-h{margin-top:2px}
+.tdes{display:grid;gap:8px}
+.tdes>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;font-size:13.5px;line-height:1.65;color:var(--ink2)}
+.tdes b{color:var(--ink);font-weight:700}
+.card.lav.rep h3,.card.butter.rep h3{font-size:15.5px;line-height:1.5}
+.card.arch{padding:8px}
+.r-arch{grid-template-columns:58px 84px 170px minmax(0,1fr) 84px;font-size:13.5px;color:var(--ink2)}
+.r-arch .ad b{display:block;font-size:15px;font-weight:800;color:var(--ink);line-height:1.2}
+.r-arch .ad small,.r-arch .at small{display:block;font-size:11.5px;color:var(--mute)}
+.r-arch .an b{font-size:17px;font-weight:800;color:var(--ink)}
+.r-arch .at{font-weight:700;color:var(--ink);min-width:0}
+.r-arch .at small{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r-arch .ap{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.55;font-size:13px}
+.r-arch.on{background:var(--soft)}
+
 .box.glass b{display:block;font-size:11.5px;color:var(--mute);font-weight:700}
 .more-row{display:flex;justify-content:center;margin-top:12px}
 .more-row .btn{height:36px;font-size:13px}
@@ -525,6 +560,8 @@ table.nd td .cell .tt{max-width:250px}
   .mini-ep{grid-template-columns:92px minmax(0,1fr)}.mini-ep .rt{display:none}
   .hero .val{font-size:44px}
   .chit{grid-template-columns:minmax(0,1fr)}.chit dl div{grid-template-columns:minmax(0,1fr);gap:0}
+  .cmp{grid-template-columns:minmax(0,1fr)}.tdes>div{grid-template-columns:minmax(0,1fr);gap:0}
+  .r-arch{grid-template-columns:52px minmax(0,1fr) auto;gap:4px 12px}.r-arch .at{display:none}.r-arch .ap{grid-column:1/-1;order:5}.r-arch .an{font-size:12.5px}
   .segrow{grid-template-columns:minmax(0,1fr) 64px 40px}
   th.wrap,td.wrap{min-width:200px}td.wrap.wide{min-width:260px}
   .adv{grid-template-columns:minmax(0,1fr)}

@@ -97,6 +97,38 @@ def check(p, kind):
             for c in i.get("fit", []) or []:
                 if c not in CH:
                     errs.append(f"ideas 的 fit 不認得：{c}")
+        # 逐頻道對照（網頁「競品拆解」按我方頻道分段用的）
+        chans = d.get("channels", []) or []
+        hit_for = {c for h in d.get("hits", []) or [] for c in h.get("for", []) or []}
+        seen = set()
+        for c in chans:
+            k = c.get("ch") if isinstance(c, dict) else None
+            if k not in CH:
+                errs.append(f"channels 的 ch 不認得：{k}")
+                continue
+            if k in seen:
+                errs.append(f"channels 裡 {k} 重複了")
+            seen.add(k)
+            if c.get("status") not in ("hit", "none", "no_rival"):
+                errs.append(f"channels 的 status 不對（{k}）：{c.get('status')}")
+            elif (c["status"] == "hit") != (k in hit_for):
+                errs.append(f"channels 的 {k} 是 {c['status']}，但 hits 的 for {'有' if k in hit_for else '沒有'}這個頻道")
+        if chans:
+            for k in sorted(hit_for - seen):
+                errs.append(f"hits 的 for 有 {k}，channels 卻沒有這個頻道")
+        for i in d.get("library", []) or []:
+            if not isinstance(i, dict) or not i.get("formula"):
+                errs.append("library 每筆要有 formula")
+                continue
+            for c in i.get("fit", []) or []:
+                if c not in CH:
+                    errs.append(f"library 的 fit 不認得：{c}")
+        for i in d.get("thumb_design", []) or []:
+            if not isinstance(i, dict) or not i.get("who") or not i.get("text"):
+                errs.append("thumb_design 每筆要有 who 和 text")
+        for k in ("formulas", "thumb_text", "weak", "caveats"):
+            if any(not isinstance(x, str) or not x.strip() for x in d.get(k, []) or []):
+                errs.append(f"{k} 每條要是一句文字")
     if kind in ("review", "nextday", "brief") and not d.get("programs"):
         errs.append("programs 是空的（報告裡應該有各頻道的表）")
     errs += ["出現" + x for x in private_hits(json.dumps(d, ensure_ascii=False))]
