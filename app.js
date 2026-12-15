@@ -1,4 +1,4 @@
-/* 選題平台 — 讀 data/data.json，畫出七個分頁。沒有用任何外部套件。 */
+/* 選題追蹤平台 — 讀 data/data.json，畫出七個分頁。沒有用任何外部套件。 */
 (() => {
 'use strict';
 const $ = (s, r = document) => r.querySelector(s);
@@ -32,7 +32,12 @@ const ICON = {
   play: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="13" rx="3"/><path d="m10.500 9 4 2.500-4 2.500z"/></svg>',
   image: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m6.500 15.500 3.500-3.500 3 3 2-2 2.500 2.500"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></svg>',
+  tri: '<svg viewBox="0 0 24 24"><path d="M9 6.500v11l9-5.500z"/></svg>',
 };
+/* 到 YouTube 看原節目：每個出現具體節目的地方都要有。帶 data-yt 的連結開新分頁，不會打開節目視窗 */
+const ytAttr = id => `data-yt href="${yt(id)}" target="_blank" rel="noopener noreferrer"`;
+const ytLink = (id, label = 'YouTube') => `<a class="yl" ${ytAttr(id)} title="到 YouTube 看這集節目">${esc(label)}${ICON.ext}</a>`;
+const ytThumb = (id, title, inner = '', tag = true) => `<a class="thumb" ${ytAttr(id)} title="到 YouTube 看這集節目" aria-label="到 YouTube 看這集節目${title ? '：' + esc(title) : ''}">${img(id, '')}<span class="play" aria-hidden="true">${ICON.tri}</span>${inner}${tag ? `<span class="br"><span class="tag">YouTube${ICON.ext}</span></span>` : ''}</a>`;
 const VLAB = { ok: '流量正常', watch: '待觀察', low: '流量偏低', na: '未判定' };
 const VKEY = { '正常': 'ok', '待觀察': 'watch', '異常': 'low' };
 const SRC = {
@@ -91,6 +96,20 @@ const img = (id, alt = '') => `<img loading="lazy" decoding="async" src="${thumb
 const inCh = e => !S.ch || e.ch === S.ch;
 const epsOn = d => DATA.episodes.filter(e => e.date === d && inCh(e)).sort((a, b) => (a.start || '').localeCompare(b.start || ''));
 const topicsOn = d => DATA.topics.filter(t => t.date === d);
+const epOf = (d, ch) => DATA.episodes.find(x => x.date === d && x.ch === ch);
+/* 報告用文字寫的節目（例如「方偉、茶館」）對回那天的主節目；寫明不是主節目的不對 */
+function epsIn(d, text) {
+  const out = [];
+  for (let part of String(text || '').split(/[、，,／/]/)) {
+    if (/非主節目|精華/.test(part)) continue;
+    part = part.replace(/（.*?）|\(.*?\)/g, '').replace(/直播|錄播|首播|主節目/g, '').replace(/[\w-]{11}/g, '').trim();
+    if (part.length < 2) continue;
+    const m = DATA.channels.filter(c => c.name.includes(part) || part.includes(c.name));
+    const e = m.length === 1 && epOf(d, m[0].key);
+    if (e && !out.includes(e)) out.push(e);
+  }
+  return out;
+}
 const uses = t => t.eps.map(i => E[i]).filter(e => e && inCh(e));
 const maybes = t => (t.maybe || []).map(i => E[i]).filter(e => e && inCh(e));
 const mean = a => { a = a.filter(x => x != null); return a.length ? a.reduce((x, y) => x + y, 0) / a.length : null; };
@@ -133,10 +152,7 @@ function epCard(e, i) {
   const k = vkey(e), sure = e.topics.filter(m => m.sure), may = e.topics.filter(m => !m.sure);
   const next = e.reads.next, last = next || e.reads.h6 || e.reads.h2;
   return `<article class="ep" role="button" tabindex="0" data-ep="${esc(e.id)}" style="--i:${Math.min(i, 12)}" aria-label="${esc(chName(e.ch))}：${esc(e.title)}">
-    <div class="thumb">${img(e.id, '')}
-      <span class="tl"><span class="tag w">${esc(e.form || '')}・${hm(e.start)}</span></span>
-      ${e.changes ? `<span class="tr"><span class="tag">改動 ${e.changes} 次</span></span>` : ''}
-      <span class="bl">${stPill(k)}</span></div>
+    ${ytThumb(e.id, e.title, `<span class="tl"><span class="tag w">${esc(e.form || '')}・${hm(e.start)}</span></span>${e.changes ? `<span class="tr"><span class="tag">改動 ${e.changes} 次</span></span>` : ''}<span class="bl">${stPill(k)}</span>`)}
     <div class="body">
       <div class="who">${ava(e.ch)}<b>${esc(chName(e.ch))}</b><span>${esc(e.series || '')}</span></div>
       <h3>${esc(e.title)}</h3>
@@ -151,9 +167,9 @@ function epCard(e, i) {
     </div></article>`;
 }
 function miniEp(e) {
-  return `<button type="button" class="mini-ep" data-ep="${esc(e.id)}"><span class="thumb">${img(e.id)}</span>
-    <span><b>${esc(e.title)}</b><small>${esc(chName(e.ch))}・${md(e.date)} ${hm(e.start)}・${esc(e.form || '')}</small></span>
-    <span class="rt">${stPill(vkey(e))}<span class="small muted">比值 ${ratio(e.ratio)}</span></span></button>`;
+  return `<div class="mini-ep" data-ep="${esc(e.id)}">${ytThumb(e.id, e.title, '', false)}
+    <span class="mm"><button type="button" class="mb">${esc(e.title)}</button><small><span>${esc(chName(e.ch))}・${md(e.date)} ${hm(e.start)}・${esc(e.form || '')}</span>${ytLink(e.id)}</small></span>
+    <span class="rt">${stPill(vkey(e))}<span class="small muted">比值 ${ratio(e.ratio)}</span></span></div>`;
 }
 const empty = (b, p, btn = '') => `<div class="empty"><b>${b}</b>${p}${btn}</div>`;
 function nearest(d, pred) {
@@ -189,12 +205,12 @@ function vOverview() {
       : empty('這天沒有選題', '可以用上面的日期列換一天。', jump(nearest(d, x => x.topics > 0), '最近有選題的一天'))}
     </section>
     <section class="card dark spot" style="--i:5">${top
-      ? `<div class="k">這天最多頻道做的題</div><h3><em>${new Set(topU.map(e => e.ch)).size}</em> 個頻道都做了<br>${esc(top.title)}</h3><p>${esc(topU.map(e => chName(e.ch)).filter((x, i, a) => a.indexOf(x) === i).join('、'))}${mean(topU.map(e => e.ratio)) != null ? `・平均比值 ${mean(topU.map(e => e.ratio)).toFixed(2)}` : ''}</p><div class="spot-list">${topU.slice(0, 5).map(e => `<button type="button" data-ep="${esc(e.id)}">${ava(e.ch)}<span>${esc(chName(e.ch))}</span><small>${e.cov != null ? `這集 ${e.cov}% 來自選題` : esc(e.form || '')}</small>${ratio(e.ratio)}</button>`).join('')}</div><button type="button" class="btn sky" data-topic="${esc(top.id)}">看這個選題</button>`
+      ? `<div class="k">這天最多頻道做的題</div><h3><em>${new Set(topU.map(e => e.ch)).size}</em> 個頻道都做了<br>${esc(top.title)}</h3><p>${esc(topU.map(e => chName(e.ch)).filter((x, i, a) => a.indexOf(x) === i).join('、'))}${mean(topU.map(e => e.ratio)) != null ? `・平均比值 ${mean(topU.map(e => e.ratio)).toFixed(2)}` : ''}</p><div class="spot-list">${topU.slice(0, 5).map(e => `<div class="spot-row" data-ep="${esc(e.id)}">${ava(e.ch)}<button type="button">${esc(chName(e.ch))}</button><small>${e.cov != null ? `這集 ${e.cov}% 來自選題` : esc(e.form || '')}</small>${ratio(e.ratio)}${ytLink(e.id)}</div>`).join('')}</div><button type="button" class="btn sky" data-topic="${esc(top.id)}">看這個選題</button>`
       : `<div class="k">這天最多頻道做的題</div><h3>${ts.length ? '還沒有節目對到這天的選題' : '這天沒有選題可以比對'}</h3><p>${es.length ? `這天有 ${es.length} 集節目，可以到「頻道節目」看每一集的標題和流量。` : '這天也還沒有節目資料。'}</p><button type="button" class="btn sky" data-go="tab=programs">看頻道節目</button>`}
     </section>
   </div>
   ${repGlance(d)}
-  <h2 class="sec">各頻道這天的節目 <small>${es.length} 集・點卡片看流量、標題和縮圖的變化</small></h2>
+  <h2 class="sec">各頻道這天的節目 <small>${es.length} 集・點縮圖到 YouTube 看節目・點卡片看流量、標題和縮圖的變化</small></h2>
   ${es.length ? `<div class="eps stagger">${es.map(epCard).join('')}</div>` : empty('這天還沒有節目資料', '監測資料只收各頻道的主節目。', jump(nearest(d, x => x.eps > 0), '最近有節目的一天'))}
   <div class="grid g-2e mt2">
     <section class="card"><div class="h"><h2>每天的選題：採用了多少</h2><span class="hint">單位：個選題・點柱子跳到那一天</span></div><div class="legend"><span><i style="background:var(--blue)"></i>已採用</span><span><i style="background:var(--rest)"></i>未採用</span></div><div class="viz" id="c-topics"></div>${tableView(['日期', '選題', '已採用', '採用率'], DATA.days.map(x => [md(x.date), x.topics, x.used, x.topics ? pct(x.used, x.topics) + '%' : '—']))}</section>
@@ -257,7 +273,7 @@ function vNextday() {
   const withNext = es.filter(e => e.reads.next);
   const rd = (e, k) => { const r = e.reads[k]; return r ? `<b>${esc(r.views || '—')}</b><small>曝光 ${esc(r.imp || '—')}</small><small>點擊率 ${esc(r.ctr || '—')}</small>` : '<span class="faint">—</span>'; };
   const body = es.length ? `<div class="tbl-wrap"><table class="nd"><thead><tr><th>${md(d)} 的節目</th>${cols.map(c => `<th class="sortable ${c[0] === col[0] ? 'sorted' : ''}" data-go="nd=${c[0]}" data-soft tabindex="0" role="button">${c[1]}${c[0] === col[0] ? ' ↓' : ''}</th>`).join('')}<th>判定</th></tr></thead><tbody>
-    ${rows.map(e => { const g = grow(e); return `<tr class="tap" data-ep="${esc(e.id)}" tabindex="0"><td><span class="cell">${img(e.id)}<span class="tt"><b>${esc(e.title)}</b><small>${esc(chName(e.ch))}・${esc(e.form || '')} ${hm(e.start)}</small></span></span></td>
+    ${rows.map(e => { const g = grow(e); return `<tr class="tap" data-ep="${esc(e.id)}" tabindex="0"><td><span class="cell"><a class="tl" ${ytAttr(e.id)} title="到 YouTube 看這集節目" aria-label="到 YouTube 看這集節目">${img(e.id)}</a><span class="tt"><b>${esc(e.title)}</b><small>${esc(chName(e.ch))}・${esc(e.form || '')} ${hm(e.start)}　${ytLink(e.id)}</small></span></span></td>
       <td><b>${fmtN(e.views)}</b><small>比值 ${e.ratio == null ? '—' : e.ratio.toFixed(2)}</small></td><td>${rd(e, 'h2')}</td><td>${rd(e, 'h6')}</td><td>${rd(e, 'next')}</td>
       <td>${e.pub ? `<b>${fmtN(e.pub.v)}</b><small>${mdhm(e.pub.t)} 讀</small>` : '<span class="faint">—</span>'}</td>
       <td>${g ? `<b>${g.toFixed(1)} 倍</b>` : '<span class="faint">—</span>'}</td><td>${stPill(vkey(e))}</td></tr>`; }).join('')}</tbody></table></div>`
@@ -266,8 +282,8 @@ function vNextday() {
   return `<div class="grid g-3 stagger">
     <div class="card sky stat" style="--i:0"><div class="lab">${md(d)} 的節目</div><div class="val">${withNext.length}<small>／ ${es.length} 集有次日讀數</small></div><p class="note">次日早上約 9 點讀一次 YouTube 後台</p></div>
     <div class="card mint stat" style="--i:1"><div class="lab">次日早上觀看合計</div><div class="val">${fmtN(withNext.reduce((n, e) => n + (kNum(e.reads.next.views) || 0), 0))}</div><p class="note">判定時合計 ${fmtN(withNext.reduce((n, e) => n + (e.views || 0), 0))}</p></div>
-    <div class="card lav stat ${best ? 'tap' : ''}" style="--i:2" ${best ? `data-ep="${esc(best.id)}" role="button" tabindex="0"` : ''}><div class="lab">隔夜成長最多</div><div class="val">${best ? grow(best).toFixed(1) + '<small>倍</small>' : '—'}</div><p class="note">${best ? esc(chName(best.ch)) + '・判定時 ' + fmtN(best.views) + ' → 次日 ' + esc(best.reads.next.views) : '還沒有次日讀數'}</p></div></div>
-  <section class="card mt"><div class="h"><h2>從開播到第二天</h2><span class="hint">點欄位名稱排序・點一列看這集的完整紀錄</span></div>${body}
+    <div class="card lav stat ${best ? 'tap' : ''}" style="--i:2" ${best ? `data-ep="${esc(best.id)}" role="button" tabindex="0"` : ''}><div class="lab">隔夜成長最多</div><div class="val">${best ? grow(best).toFixed(1) + '<small>倍</small>' : '—'}</div><p class="note">${best ? esc(chName(best.ch)) + '・判定時 ' + fmtN(best.views) + ' → 次日 ' + esc(best.reads.next.views) + '　' + ytLink(best.id) : '還沒有次日讀數'}</p></div></div>
+  <section class="card mt"><div class="h"><h2>從開播到第二天</h2><span class="hint">點欄位名稱排序・點一列看這集的完整紀錄・點縮圖或「YouTube」看原節目</span></div>${body}
     <p class="note mt">判定時＝直播與首播下播後 1 小時、錄播發佈後 2 小時。2 小時、6 小時、次日早上是 YouTube 後台的讀數；「目前公開觀看」是 YouTube 公開頁面上的數字（一萬以上是約數）。</p></section>
   ${nextdayCard(d)}`;
 }
@@ -326,9 +342,9 @@ function vPackaging() {
     <div class="card lav stat" style="--i:2"><div class="lab">縮圖變動</div><div class="val">${n('thumb')}<small>次</small></div><p class="note">多數是 A/B 測試輪替（推測）</p></div>
     <div class="card mint stat" style="--i:3"><div class="lab">A/B 測試變動</div><div class="val">${n('ab')}<small>次</small></div><p class="note">${all.filter(e => e.ab && e.ab !== '沒有 A/B 測試').length} 集有做 A/B</p></div></div>`;
   if (!es.length) return head + `<div class="mt">${empty(`${md(d)}（${wk(d)}）沒有改動紀錄`, all.length ? '這天的節目沒有換過標題或縮圖。換標題縮圖的紀錄從 12/5 開始有。' : '這天沒有節目資料。', jump(nearest(d, x => x.changes > 0), '看最近有改動的一天'))}</div>`;
-  return head + `<div class="feed stagger mt2">${es.sort((a, b) => b.changes - a.changes).map((e, i) => `<div class="chg" style="--i:${Math.min(i, 10)}"><button type="button" class="thumb" data-ep="${esc(e.id)}" aria-label="看這集的完整紀錄">${img(e.id, e.title)}<span class="bl">${stPill(vkey(e))}</span></button>
-    <div><div class="hd">${ava(e.ch)}<b>${esc(chName(e.ch))}</b><span>${esc(e.form || '')} ${hm(e.start)} 開播</span><span>比值 ${ratio(e.ratio)}</span>${e.ab && e.ab !== '沒有 A/B 測試' ? `<span class="chip butter">A/B ${esc(e.ab)}</span>` : ''}<span class="sp" style="flex:1"></span><button type="button" class="chip line" data-ep="${esc(e.id)}">完整紀錄</button></div>${stepsHtml(e)}${thumbsHtml(e)}</div></div>`).join('')}</div>
-  <div class="foot-note"><b>這些紀錄怎麼來的</b>：頻道工作台每 30 分鐘左右看一次各節目的標題、縮圖和 YouTube 後台，發現不一樣就記一筆。「推測」表示系統只看到縮圖變了，判斷可能是 A/B 測試在輪替。點擊率是改動前、後最近一次後台讀數，受播出時間影響很大，不能直接當成改動的效果。縮圖的圖片從 12/15 開始每天存檔，之後換圖才看得到換前換後的圖。</div>`;
+  return head + `<div class="feed stagger mt2">${es.sort((a, b) => b.changes - a.changes).map((e, i) => `<div class="chg" style="--i:${Math.min(i, 10)}">${ytThumb(e.id, e.title, `<span class="bl">${stPill(vkey(e))}</span>`, false)}
+    <div><div class="hd">${ava(e.ch)}<b>${esc(chName(e.ch))}</b><span>${esc(e.form || '')} ${hm(e.start)} 開播</span><span>比值 ${ratio(e.ratio)}</span>${e.ab && e.ab !== '沒有 A/B 測試' ? `<span class="chip butter">A/B ${esc(e.ab)}</span>` : ''}<span class="sp" style="flex:1"></span><a class="chip line" ${ytAttr(e.id)} title="到 YouTube 看這集節目">YouTube${ICON.ext}</a><button type="button" class="chip line" data-ep="${esc(e.id)}">完整紀錄</button></div>${stepsHtml(e)}${thumbsHtml(e)}</div></div>`).join('')}</div>
+  <div class="foot-note"><b>這些紀錄怎麼來的</b>：監測系統每 30 分鐘左右看一次各節目的標題、縮圖和 YouTube 後台，發現不一樣就記一筆。「推測」表示系統只看到縮圖變了，判斷可能是 A/B 測試在輪替。點擊率是改動前、後最近一次後台讀數，受播出時間影響很大，不能直接當成改動的效果。縮圖的圖片從 12/15 開始每天存檔，之後換圖才看得到換前換後的圖。</div>`;
 }
 function thumbsHtml(e) {
   if (!e.thumbs || e.thumbs.length < 2) return '';
@@ -354,38 +370,38 @@ function repNone(kind, d) {
   const n = repNear(kind, d);
   return `<section class="card soft mt rep"><div class="h" style="margin:0"><h2>${REPN[kind]}</h2><span class="chip dash">${md(d)} 沒有</span></div><p>網盤裡沒有 ${md(d)} 這一天的報告。</p>${n ? jump(n, '看最近的一份') : ''}</section>`;
 }
-function advice(list, title = '標題／縮圖建議') {
+function advice(list, title = '標題／縮圖建議', d = '') {
   const l = (list || []).filter(a => typeof a === 'string' || !a.ch || inCh(a));
   if (!l.length) return '';
   if (typeof l[0] === 'string') return `<h4 class="sub-h">${title}</h4><ol class="olist">${l.map(a => `<li>${esc(a)}</li>`).join('')}</ol>`;
-  return `<h4 class="sub-h">${title}</h4><div class="adv">${l.map(a => `<div class="box"><b>${a.ch ? esc(chName(a.ch)) : ''}${a.head ? `<span>${a.ch ? '・' : ''}${esc(a.head)}</span>` : ''}</b><ul>${(a.items || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+  return `<h4 class="sub-h">${title}</h4><div class="adv">${l.map(a => `<div class="box"><b>${a.ch ? esc(chName(a.ch)) : ''}${a.head ? `<span>${a.ch ? '・' : ''}${esc(a.head)}</span>` : ''}${a.ch && d && epOf(d, a.ch) ? ' ' + ytLink(epOf(d, a.ch).id) : ''}</b><ul>${(a.items || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>`;
 }
 const gaps = l => (l?.length ? `<details class="tv"><summary>資料缺口（${l.length}）</summary><ul class="olist dot">${l.map(g => `<li>${esc(g)}</li>`).join('')}</ul></details>` : '');
-const chCell = k => `<span class="cell">${ava(k)}<b>${esc(chName(k))}</b></span>`;
+const chCell = (k, e) => `<span class="cell">${ava(k)}<span class="cn"><b>${esc(chName(k))}</b>${e ? ytLink(e.id) : ''}</span></span>`;
 
 function briefCard(d) {
   const r = REPD.brief[d]; if (!r) return repNone('brief', d);
   const rows = (r.programs || []).filter(inCh);
   return `<section class="card mt2">${repHead('brief', r)}${pts(r.points)}
-    ${rows.length ? `<h4 class="sub-h">各頻道</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>官方比值</th><th>判定</th><th>點閱率</th><th class="wrap">下播後複查</th><th class="wrap">報告怎麼說</th></tr></thead><tbody>${rows.map(p => `<tr><td>${chCell(p.ch)}</td><td>${ratio(p.ratio)}</td><td>${tonePill(p)}</td><td>${esc(p.ctr || '—')}</td><td class="wrap">${esc(p.recheck || '—')}</td><td class="wrap">${esc([p.note, p.diagnosis].filter(Boolean).join(' ')) || '—'}${extras(p)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${advice(r.advice)}${gaps(r.gaps)}</section>`;
+    ${rows.length ? `<h4 class="sub-h">各頻道</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>官方比值</th><th>判定</th><th>點閱率</th><th class="wrap">下播後複查</th><th class="wrap">報告怎麼說</th></tr></thead><tbody>${rows.map(p => `<tr><td>${chCell(p.ch, epOf(d, p.ch))}</td><td>${ratio(p.ratio)}</td><td>${tonePill(p)}</td><td>${esc(p.ctr || '—')}</td><td class="wrap">${esc(p.recheck || '—')}</td><td class="wrap">${esc([p.note, p.diagnosis].filter(Boolean).join(' ')) || '—'}${extras(p)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    ${advice(r.advice, undefined, d)}${gaps(r.gaps)}</section>`;
 }
 function nextdayCard(d) {
   const r = REPD.nextday[d]; if (!r) return repNone('nextday', d);
   const rows = (r.programs || []).filter(inCh), rr = (r.rereads || []).filter(inCh);
   return `<section class="card mt">${repHead('nextday', r)}${pts(r.points)}
-    ${rows.length ? `<h4 class="sub-h">各主節目一覽</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>官方比值</th><th>判定</th><th>同齡 24 小時</th><th>目前片齡另算</th><th>點閱率</th><th class="wrap">一句話</th></tr></thead><tbody>${rows.map(p => `<tr><td>${chCell(p.ch)}</td><td>${ratio(p.ratio)}</td><td>${tonePill(p)}</td><td>${esc(p.same_age_24h || '—')}</td><td>${esc(p.age_now || '—')}</td><td>${esc(p.ctr || '—')}</td><td class="wrap">${esc(p.note || '—')}${p.manager_note ? `<small>頻道經理備註：${esc(p.manager_note)}</small>` : ''}${extras(p)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${r.actions?.length ? `<h4 class="sub-h">措施與影響</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th class="wrap">影片</th><th class="wrap">改了什麼</th><th class="wrap">結果</th></tr></thead><tbody>${r.actions.map(a => `<tr><td class="wrap"><b>${esc(a.what)}</b></td><td class="wrap">${esc(a.change)}</td><td class="wrap">${esc(a.result)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${rr.length ? `<h4 class="sub-h">後台重讀（只供參考）</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>觀看</th><th>點閱率</th></tr></thead><tbody>${rr.map(x => `<tr><td>${chCell(x.ch)}</td><td>${esc(x.views || '—')}</td><td>${esc(x.ctr || '—')}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${advice(r.advice)}
+    ${rows.length ? `<h4 class="sub-h">各主節目一覽</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>官方比值</th><th>判定</th><th>同齡 24 小時</th><th>目前片齡另算</th><th>點閱率</th><th class="wrap">一句話</th></tr></thead><tbody>${rows.map(p => `<tr><td>${chCell(p.ch, epOf(d, p.ch))}</td><td>${ratio(p.ratio)}</td><td>${tonePill(p)}</td><td>${esc(p.same_age_24h || '—')}</td><td>${esc(p.age_now || '—')}</td><td>${esc(p.ctr || '—')}</td><td class="wrap">${esc(p.note || '—')}${p.manager_note ? `<small>頻道經理備註：${esc(p.manager_note)}</small>` : ''}${extras(p)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    ${r.actions?.length ? `<h4 class="sub-h">措施與影響</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th class="wrap">影片</th><th class="wrap">改了什麼</th><th class="wrap">結果</th></tr></thead><tbody>${r.actions.map(a => { const l = epsIn(d, a.what); return `<tr><td class="wrap"><b>${esc(a.what)}</b>${l.length ? `<small class="yls">${l.map(e => ytLink(e.id, l.length > 1 ? chName(e.ch) : 'YouTube')).join('')}</small>` : ''}</td><td class="wrap">${esc(a.change)}</td><td class="wrap">${esc(a.result)}</td></tr>`; }).join('')}</tbody></table></div>` : ''}
+    ${rr.length ? `<h4 class="sub-h">後台重讀（只供參考）</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th>觀看</th><th>點閱率</th></tr></thead><tbody>${rr.map(x => `<tr><td>${chCell(x.ch, epOf(d, x.ch))}</td><td>${esc(x.views || '—')}</td><td>${esc(x.ctr || '—')}</td></tr>`).join('')}</tbody></table></div>` : ''}
+    ${advice(r.advice, undefined, d)}
     ${r.notes?.length ? `<h4 class="sub-h">其他說明</h4><ul class="olist dot">${r.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
     ${gaps(r.gaps)}</section>`;
 }
 function reviewCard(d) {
   const r = REPD.review[d]; if (!r) return repNone('review', d);
   const rows = (r.programs || []).filter(inCh);
-  const prow = p => { const e = DATA.episodes.find(x => x.date === d && x.ch === p.ch), sg = p.segments || [];
-    return `<tr ${e ? `class="tap" data-ep="${esc(e.id)}" tabindex="0"` : ''}><td>${chCell(p.ch)}</td><td class="wrap wide"><b>${esc(p.title || (e ? e.title : ''))}</b><small>${esc(p.form || '')}${p.basis === 'srt' ? '・依字幕核對' : p.basis === 'title' ? '・只依標題' : ''}</small>${e ? segBar(e) : ''}${sg.length ? `<small class="seglist">${sg.map(x => esc(x.t) + (x.pct != null ? ` ${x.pct}%` : '')).join('・')}</small>` : ''}</td><td>${ratio(p.ratio)}<small>28 天 ${p.ratio28 == null ? '—' : (+p.ratio28).toFixed(2)}</small></td><td>${tonePill(p)}</td><td class="wrap">${esc(p.recheck || '—')}${p.note ? `<small>${esc(p.note)}</small>` : ''}</td></tr>`; };
+  const prow = p => { const e = epOf(d, p.ch), sg = p.segments || [];
+    return `<tr ${e ? `class="tap" data-ep="${esc(e.id)}" tabindex="0"` : ''}><td>${chCell(p.ch, e)}</td><td class="wrap wide"><b>${esc(p.title || (e ? e.title : ''))}</b><small>${esc(p.form || '')}${p.basis === 'srt' ? '・依字幕核對' : p.basis === 'title' ? '・只依標題' : ''}</small>${e ? segBar(e) : ''}${sg.length ? `<small class="seglist">${sg.map(x => esc(x.t) + (x.pct != null ? ` ${x.pct}%` : '')).join('・')}</small>` : ''}</td><td>${ratio(p.ratio)}<small>28 天 ${p.ratio28 == null ? '—' : (+p.ratio28).toFixed(2)}</small></td><td>${tonePill(p)}</td><td class="wrap">${esc(p.recheck || '—')}${p.note ? `<small>${esc(p.note)}</small>` : ''}</td></tr>`; };
   return `<section class="card mt">${repHead('review', r)}${pts(r.points)}
     ${rows.length ? `<h4 class="sub-h">各節目實際講了什麼、流量如何</h4><div class="legend"><span><i style="background:var(--blue)"></i>對到選題</span><span><i style="background:var(--rest)"></i>頻道自己的題材</span><span><i class="adsw"></i>廣告</span></div><div class="tbl-wrap"><table class="rt"><thead><tr><th>頻道</th><th class="wrap">節目和題材比重</th><th>官方比值</th><th>判定</th><th class="wrap">下播後複查</th></tr></thead><tbody>${rows.map(prow).join('')}</tbody></table></div>` : ''}
     ${r.types?.length ? `<h4 class="sub-h">哪類選題帶來流量、哪類沒有</h4><div class="tbl-wrap"><table class="rt"><thead><tr><th class="wrap">題材類型</th><th class="wrap">做的台（比重 → 官方比值）</th><th class="wrap">歸納</th></tr></thead><tbody>${r.types.map(t => `<tr><td class="wrap"><span class="tone ${TONE[t.tone] || 'na'}">${ICON[TONE[t.tone] || 'na']}</span><b>${esc(t.type)}</b></td><td class="wrap">${esc(t.who || '—')}</td><td class="wrap">${esc(t.takeaway || '—')}</td></tr>`).join('')}</tbody></table></div>` : ''}
@@ -403,9 +419,9 @@ function competitorCard() {
     <div class="filters" style="margin:0 0 14px">${seg('cd', d, ds.map(x => [x, md(x)]))}</div>
     ${r.scope ? `<p class="note" style="margin-bottom:12px">${esc(r.scope)}</p>` : ''}${pts(r.points)}
     <h4 class="sub-h">競品爆款（${hits.length} 支${S.ch ? '・對應' + esc(chName(S.ch)) : ''}）</h4>
-    ${hits.length ? `<div class="chits">${hits.map(h => { const v = vid(h.url), u = v || !/youtu\.?be/.test(h.url || '') ? safeUrl(h.url) : null; return `<article class="chit${v ? '' : ' nothumb'}">${v ? `<a class="thumb" href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="在 YouTube 打開">${img(v)}</a>` : ''}<div class="hb">
-        <div class="hm">${h.mult != null ? `<span class="chip dark num">${(+h.mult).toFixed(2)} 倍</span>` : ''}${h.views != null ? `<span class="chip line num">${fmtN(h.views)} 次觀看</span>` : ''}<span class="small muted">${esc(h.who || '')}</span></div>
-        <h3>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a>` : esc(h.title)}</h3>
+    ${hits.length ? `<div class="chits">${hits.map(h => { const v = vid(h.url), direct = v || !/youtu\.?be/.test(h.url || '') ? safeUrl(h.url) : null, u = direct || `https://www.youtube.com/results?search_query=${encodeURIComponent(h.title || '')}`; return `<article class="chit${v ? '' : ' nothumb'}">${v ? `<a class="thumb" href="${esc(u)}" target="_blank" rel="noopener noreferrer" title="到 YouTube 看這支影片" aria-label="到 YouTube 看這支影片">${img(v)}<span class="play" aria-hidden="true">${ICON.tri}</span></a>` : ''}<div class="hb">
+        <div class="hm">${h.mult != null ? `<span class="chip dark num">${(+h.mult).toFixed(2)} 倍</span>` : ''}${h.views != null ? `<span class="chip line num">${fmtN(h.views)} 次觀看</span>` : ''}<span class="small muted">${esc(h.who || '')}</span><a class="yl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${direct ? (/youtu\.?be/.test(u) ? 'YouTube' : '打開連結') : '在 YouTube 搜尋'}${ICON.ext}</a></div>
+        <h3><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h.title)}</a></h3>
         <dl>${row('話題', h.topic)}${row('角度', h.angle)}${row('為什麼紅（推測）', h.why)}${row('我方同期', h.ours)}${row('差在哪', h.gap)}</dl>
         ${h.for?.length ? `<div class="hf">${avas(h.for, 5)}<span>對應 ${esc(names(h.for))}</span></div>` : ''}</div></article>`; }).join('')}</div>` : `<div class="box muted">這一期沒有對應的競品爆款。</div>`}
     ${r.no_hits?.length ? `<p class="note mt">對應的競品這一期沒有爆款：${esc(names(r.no_hits))}</p>` : ''}
@@ -459,9 +475,9 @@ function vReports() {
     <div class="card sky stat" style="--i:0"><div class="lab">選題網盤</div><div class="val">${s.topics.docs}<small>份文件</small></div><p class="note">最新 ${md(s.topics.last)}・編輯選題與 AI 選題報告</p></div>
     <div class="card mint stat" style="--i:1"><div class="lab">每日報告</div><div class="val">${n('brief') + n('nextday') + n('review')}<small>份</small></div><p class="note">流量報告 ${n('brief')}・隔天追蹤 ${n('nextday')}・成效回顧 ${n('review')}</p></div>
     <div class="card butter stat" style="--i:2"><div class="lab">競品拆解</div><div class="val">${n('competitor')}<small>份</small></div><p class="note">一週兩次・最新 ${md(Object.keys(REPD.competitor).sort().pop() || '')}</p></div>
-    <div class="card lav stat" style="--i:3"><div class="lab">節目監測</div><div class="val">${DATA.episodes.length}<small>集</small></div><p class="note">頻道工作台資料到 ${esc((s.monitor.last || '—').slice(5))} ET・YouTube 公開頁面 ${esc((s.youtube.last || '—').slice(5))}</p></div></div>
+    <div class="card lav stat" style="--i:3"><div class="lab">節目監測</div><div class="val">${DATA.episodes.length}<small>集</small></div><p class="note">監測資料到 ${esc((s.monitor.last || '—').slice(5))} ET・YouTube 公開頁面 ${esc((s.youtube.last || '—').slice(5))}</p></div></div>
   ${competitorCard()}${repIndex()}
-  <div class="foot-note"><b>這個平台怎麼運作</b>：每天從選題網盤讀編輯部和 AI 的選題文件，整理成一個個選題；節目、流量判定、換標題縮圖的紀錄來自頻道工作台的監測資料；每天的流量報告、隔天追蹤、選題成效回顧和每週兩次的競品拆解，從網盤整理進來。「哪一集用了哪個選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核。所有時間都是美東時間（ET）。每個頻道只和自己的基準比，不做跨頻道排名。這是公開頁面，沒有登入。</div>`;
+  <div class="foot-note"><b>這個平台怎麼運作</b>：每天從選題網盤讀編輯部和 AI 的選題文件，整理成一個個選題；節目、流量判定、換標題縮圖的紀錄來自各頻道節目的監測資料；每天的流量報告、隔天追蹤、選題成效回顧和每週兩次的競品拆解，從網盤整理進來。「哪一集用了哪個選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核。所有時間都是美東時間（ET）。每個頻道只和自己的基準比，不做跨頻道排名。這是公開頁面，沒有登入。</div>`;
 }
 
 /* ---------- 彈出視窗 ---------- */
@@ -490,11 +506,12 @@ function epSheet(e) {
   const R = [['first', '開播後第一次'], ['m30', '約 30 分鐘'], ['h2', '2 小時'], ['h6', '6 小時'], ['next', '次日早上']].filter(x => e.reads[x[0]]);
   const sure = e.topics.filter(m => m.sure), may = e.topics.filter(m => !m.sure);
   const tRow = m => { const t = T[m.id]; return t ? `<button type="button" class="row" style="grid-template-columns:40px minmax(0,1fr) auto" data-topic="${esc(t.id)}"><span class="tile ${SRC[t.src]?.tile || 'soft'}">${esc((SRC[t.src]?.s || '').replace('AI ', ''))}</span><span style="min-width:0"><span class="t" style="display:block">${esc(t.title)}</span><span class="s" style="display:block">${md(t.date)}・${esc(SRC[t.src]?.long || '')}・${esc(t.cat)}</span></span>${m.sure ? '' : '<span class="chip dash">不確定</span>'}</button>` : ''; };
-  const body = `<div class="ep-top"><a class="thumb" href="${yt(e.id)}" target="_blank" rel="noopener noreferrer" title="在 YouTube 打開">${img(e.id, e.title)}<span class="br"><span class="tag">YouTube ${ICON.ext.replace('<svg', '<svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8"')}</span></span></a>
-      <div class="kv" style="grid-template-columns:repeat(2,1fr)">
+  const body = `<div class="ep-top">${ytThumb(e.id, e.title)}
+      <div class="ep-side"><div class="kv" style="grid-template-columns:repeat(2,1fr)">
         <div><small>比值（和自己的基準比）</small><b>${ratio(e.ratio)}</b></div><div><small>判定</small><b style="font-size:13px">${stPill(vkey(e))}</b></div>
         <div><small>判定時觀看</small><b>${fmtN(e.views)}</b></div><div><small>頻道基準（${esc(e.basis || '—')}）</small><b>${fmtN(e.base)}</b></div>
-        <div><small>監測最新觀看</small><b>${fmtN(e.latest_views)}</b></div><div><small>YouTube 公開觀看</small><b>${e.pub ? fmtN(e.pub.v) : '—'}</b></div></div></div>
+        <div><small>監測最新觀看</small><b>${fmtN(e.latest_views)}</b></div><div><small>YouTube 公開觀看</small><b>${e.pub ? fmtN(e.pub.v) : '—'}</b></div></div>
+      <a class="btn" ${ytAttr(e.id)}>到 YouTube 看這集節目${ICON.ext}</a></div></div>
     <p class="note" style="margin-top:8px">${esc(e.rule || '')}判定${e.due ? '（' + mdhm(e.due, e.date) + '）' : ''}${e.latest_at ? '・最新觀看讀於 ' + mdhm(e.latest_at) : ''}${e.pub ? '・公開觀看讀於 ' + mdhm(e.pub.t) : ''}</p>
     ${e.title_changed ? `<h4>標題：最初 → 現在</h4>${diffHtml(e.title_first, e.title)}` : ''}
     <h4>用到的選題（${sure.length}）</h4>${sure.length ? `<div class="rows">${sure.map(tRow).join('')}</div>` : `<div class="box muted">這集的內容對不上當天或前一天的選題${DAY[e.date]?.topics ? '' : '（這天網盤沒有選題文件）'}。</div>`}
@@ -665,7 +682,7 @@ function render(soft) {
   $$('#nav a').forEach(a => { const on = a.dataset.tab === S.tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   placeInd();
   $('#title').textContent = TABS[S.tab].t; $('#subtitle').textContent = subtitle();
-  document.title = `${TABS[S.tab].t}｜選題平台`;
+  document.title = `${TABS[S.tab].t}｜選題追蹤平台`;
   $('#ch').value = S.ch;
   renderDates();
   const main = $('#main');
@@ -700,6 +717,7 @@ function defaultDate() {
 
 /* ---------- 事件 ---------- */
 document.addEventListener('click', ev => {
+  if (ev.target.closest('a[data-yt]')) return; // 到 YouTube 的連結：讓瀏覽器照常開新分頁
   const t = ev.target.closest('[data-topic]'); if (t) { ev.preventDefault(); go({ o: 't:' + t.dataset.topic }, dlg.open); return; }
   const e = ev.target.closest('[data-ep]'); if (e) { ev.preventDefault(); go({ o: 'e:' + e.dataset.ep }, dlg.open); return; }
   const g = ev.target.closest('[data-go]'); if (g) { ev.preventDefault(); go(parseGo(g.dataset.go), g.hasAttribute('data-soft')); return; }
@@ -726,8 +744,7 @@ addEventListener('hashchange', onHash);
 function foot() {
   const s = DATA.sources, row = (x, off) => `<div class="src ${off ? 'off' : ''}"><i></i><span>${esc(x.label)}</span><time>${x.last ? (x.last.length > 10 ? mdhm(x.last) : md(x.last)) : '—'}</time></div>`;
   const pend = Object.values(DATA.reports).filter(r => !(r.items || []).length).length;
-  $('#side-foot').innerHTML = row(s.topics) + row(s.monitor) + row(s.youtube) + (pend ? `<div class="src off"><i></i><span>${pend} 種報告待接入</span></div>` : '') +
-    `<a href="https://clxecho-a11y.github.io/kx-cm-platform/" target="_blank" rel="noopener noreferrer"><span>頻道工作台</span>${ICON.ext.replace('<svg', '<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"')}</a>`;
+  $('#side-foot').innerHTML = row(s.topics) + row({ ...s.monitor, label: '節目監測' }) + row(s.youtube) + (pend ? `<div class="src off"><i></i><span>${pend} 種報告待接入</span></div>` : '');
 }
 fetch('data/data.json?t=' + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   DATA = d;

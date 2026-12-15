@@ -440,7 +440,7 @@ def build():
         "today": now.strftime("%Y-%m-%d"),
         "sources": {
             "topics": {"label": "選題網盤", "last": max([x["date"] for x in docs], default=None), "docs": len(docs)},
-            "monitor": {"label": "頻道工作台監測", "last": meta.get("generated_et")},
+            "monitor": {"label": "節目監測", "last": meta.get("generated_et")},
             "youtube": {"label": "YouTube 公開頁面", "last": max([r["reads"][-1]["t"] for r in public.values() if r.get("reads")], default=None)},
         },
         "rules": meta.get("rules") or {},
