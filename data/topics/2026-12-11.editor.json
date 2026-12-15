@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-11",
+ "kind": "editor",
+ "doc_title": "12/11 選題",
+ "doc_src": "7ed922782e16",
+ "legend": null,
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "梁傑財案：募款變味、施壓名人與川習通話",
+   "category": "華人社區",
+   "summary": "梁傑財案的募款爭議、網民施壓名人表態、家鄉瞞死訊，以及川普下令以成人起訴並與習近平通話。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "梁傑財遇害／中作家陳嵐：募款變味了 善意恐被透支",
+     "u": "https://www.worldjournal.com/wj/story/121339/9933749"
+    },
+    {
+     "t": "梁傑財案引發憤慨 中國網民四處施壓華裔名人表態",
+     "u": "https://www.worldjournal.com/wj/story/121339/9934292"
+    },
+    {
+     "t": "沉默成龍被喊話發聲 陳沖轟「美媒雙標」",
+     "u": "https://udn.com/news/story/7332/9933747"
+    },
+    {
+     "t": "梁傑財家鄉恩平全村200戶瞞死訊 75歲母盼兒歸",
+     "u": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261211/s00004/1796970719938/%e6%a2%81%e5%82%91%e8%b2%a1%e5%ae%b6%e9%84%89%e6%81%a9%e5%b9%b3%e5%85%a8%e6%9d%91200%e6%88%b6%e7%9e%9e%e6%ad%bb%e8%a8%8a-75%e6%ad%b2%e6%af%8d%e4%bb%8d%e5%9c%a8%e6%a6%95%e6%a8%b9%e4%b8%8b%e7%9b%bc%e5%85%92%e6%ad%b8"
+    },
+    {
+     "t": "川普下令尋求未成年暴行以成人身分起訴",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669551"
+    },
+    {
+     "t": "川普：與習近平就梁傑財遇害通電話",
+     "u": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261211/s00004/1796954204340/%e7%89%b9%e6%9c%97%e6%99%ae-%e8%88%87%e7%bf%92%e8%bf%91%e5%b9%b3%e5%b0%b1%e6%a2%81%e5%82%91%e8%b2%a1%e9%81%87%e5%ae%b3%e9%80%9a%e9%9b%bb%e8%a9%b1-%e7%a8%b1%e5%ae%89%e6%8e%92%e6%a2%81%e5%ae%b6%e4%ba%ba%e5%88%b0%e7%be%8e%e5%9c%8b%e5%87%ba%e5%b8%ad%e8%91%ac%e7%a6%ae"
+    }
+   ],
+   "keywords": [
+    "梁傑財",
+    "梁杰財",
+    "梁案",
+    "募款",
+    "川普習近平通話",
+    "恩平",
+    "陳沖",
+    "陳嵐",
+    "成人起訴"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "美軍軟件平台發現中企代碼，阿里華為涉入",
+   "category": "美中關係",
+   "summary": "路透報道美國空軍「一號平台」部分程序含中國企業發布的軟件代碼，涉及阿里、華為。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "美軍軟件平台發現中企代碼 阿里華為涉入",
+     "u": "https://www.ntdtv.com/b5/2026/12/11/a104158191.html"
+    }
+   ],
+   "keywords": [
+    "一號平台",
+    "Platform One",
+    "美國空軍",
+    "阿里",
+    "華為",
+    "中企代碼",
+    "開源軟件",
+    "路透"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "寧波北侖工廠大火爆炸，3死33傷",
+   "category": "中國社會",
+   "summary": "浙江寧波北侖工廠起火爆炸，延燒逾12小時，造成3死33傷。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "寧波工廠大爆炸傷亡慘重 燒傷者太多醫院裝不下",
+     "u": "https://www.ntdtv.com/b5/2026/12/11/a104158231.html"
+    },
+    {
+     "t": "寧波北侖工廠起火爆炸 工人燒傷赤裸逃生",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104158127.html"
+    },
+    {
+     "t": "浙江寧波廠房猛烈惡火！延燒逾12小時釀3死33傷",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669955"
+    }
+   ],
+   "keywords": [
+    "寧波",
+    "北侖",
+    "寧波大火",
+    "工廠爆炸",
+    "3死33傷",
+    "工廠起火",
+    "燒傷"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "湖北原省長王曉東被「雙開」",
+   "category": "中國政局",
+   "summary": "湖北原省長王曉東被開除黨籍和公職。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "湖北原省長王曉東被「雙開」",
+     "u": null
+    }
+   ],
+   "keywords": [
+    "王曉東",
+    "湖北省長",
+    "雙開",
+    "湖北",
+    "落馬",
+    "打虎",
+    "疫情省長"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "成龍對梁傑財之死沉默，繼谷愛凌後被逼發聲",
+   "category": "華人社區",
+   "summary": "成龍對梁傑財之死沉默，繼谷愛凌後被網民逼迫發聲。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "成龍對梁傑財之死沉默 繼谷愛凌後被逼發聲",
+     "u": "https://www.worldjournal.com/wj/story/121233/9933755?googsrc=ai-uk"
+    }
+   ],
+   "keywords": [
+    "成龍",
+    "梁傑財",
+    "梁杰財",
+    "谷愛凌",
+    "被逼發聲",
+    "表態",
+    "名人"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "新聞連結",
+   "kind": "headline_group",
+   "code": null,
+   "title": "習近平被頻繁實名舉報，哈爾濱訪民向中紀委舉報",
+   "category": "中國政局",
+   "summary": "哈爾濱訪民向中紀委舉報習近平，被指實名舉報頻繁。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "習近平被頻繁實名舉報 哈爾濱訪民向中紀委舉報習",
+     "u": "https://www.secretchina.com/news/gb/2026/12/11/1108702.html"
+    }
+   ],
+   "keywords": [
+    "習近平",
+    "實名舉報",
+    "哈爾濱",
+    "訪民",
+    "中紀委",
+    "舉報習近平"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-08",
+ "kind": "nextday",
+ "title": "2026-12-08 節目隔天追蹤報告（審核版）",
+ "src": "82903be5c4bf",
+ "data_time": "",
+ "points": [
+  {
+   "tone": "watch",
+   "text": "前一天 10 支主節目：正常 4 支、待觀察 4 支、異常 2 支。需要頻道經理先看異常和待觀察的節目。"
+  },
+  {
+   "tone": "good",
+   "text": "方偉時間、天亮論政下播後複查轉為正常，早安中國仍待觀察。"
+  },
+  {
+   "tone": "bad",
+   "text": "靖遠開講、真觀點仍異常；改動時間都未知，措施效果無法判定。"
+  }
+ ],
+ "programs": [
+  {
+   "ch": "dayu",
+   "ratio": 1.79,
+   "verdict": "正常",
+   "tone": "good",
+   "same_age_24h": "",
+   "age_now": "3.3",
+   "ctr": "12.3%",
+   "note": "直播，沒改",
+   "manager_note": ""
+  },
+  {
+   "ch": "fangwei",
+   "ratio": 0.76,
+   "verdict": "待觀察",
+   "tone": "watch",
+   "same_age_24h": "",
+   "age_now": "0.77",
+   "ctr": "13.0%",
+   "note": "直播，改標題並測試；下播後複查 0.9，改判正常",
+   "manager_note": ""
+  },
+  {
+   "ch": "zaoan",
+   "ratio": 0.84,
+   "verdict": "待觀察",
+   "tone": "watch",
+   "same_age_24h": "",
+   "age_now": "0.9",
+   "ctr": "16.4%",
+   "note": "直播，標題改過",
+   "manager_note": ""
+  },
+  {
+   "ch": "zhenguandian",
+   "ratio": 0.3,
+   "verdict": "異常（28 天）",
+   "tone": "bad",
+   "same_age_24h": "",
+   "age_now": "0.5",
+   "ctr": "8.1%",
+   "note": "錄播，測試",
+   "manager_note": ""
+  },
+  {
+   "ch": "jingyuan",
+   "ratio": 0.29,
+   "verdict": "異常",
+   "tone": "bad",
+   "same_age_24h": "",
+   "age_now": "0.31",
+   "ctr": "7.7%",
+   "note": "直播，改標題並測試",
+   "manager_note": ""
+  },
+  {
+   "ch": "tianliang",
+   "ratio": 0.84,
+   "verdict": "待觀察",
+   "tone": "watch",
+   "same_age_24h": "",
+   "age_now": "0.77",
+   "ctr": "12.3%",
+   "note": "直播，改標題並測試；下播後複查 1.12，改判正常",
+   "manager_note": ""
+  },
+  {
+   "ch": "xinwen",
+   "ratio": 1,
+   "verdict": "正常",
+   "tone": "good",
+   "same_age_24h": "",
+   "age_now": "0.84",
+   "ctr": "12.6%",
+   "note": "錄播，測試",
+   "manager_note": ""
+  },
+  {
+   "ch": "fangfei",
+   "ratio": 1.02,
+   "verdict": "正常",
+   "tone": "good",
+   "same_age_24h": "",
+   "age_now": "0.77",
+   "ctr": "7.4%",
+   "note": "直播，測試",
+   "manager_note": ""
+  },
+  {
+   "ch": "weiyu",
+   "ratio": 2.37,
+   "verdict": "正常",
+   "tone": "good",
+   "same_age_24h": "",
+   "age_now": "4.49",
+   "ctr": "10.4%",
+   "note": "錄播，改標題並測試",
+   "manager_note": ""
+  },
+  {
+   "ch": "chaguan",
+   "ratio": 0.73,
+   "verdict": "待觀察",
+   "tone": "watch",
+   "same_age_24h": "",
+   "age_now": "0.8",
+   "ctr": "20.2%",
+   "note": "錄播，換縮圖並測試",
+   "manager_note": ""
+  }
+ ],
+ "actions": [
+  {
+   "what": "方偉、早安、靖遠、天亮、薇羽",
+   "change": "標題改過",
+   "result": "無法判定"
+  },
+  {
+   "what": "靖遠、天亮、新聞看點、方菲、薇羽",
+   "change": "A/B 測試",
+   "result": "尚未判出。目前份額：靖遠 53.8%／46.2%；天亮 33.6%／34.4%／32.0%；新聞看點 34.5%／30.9%／34.6%；方菲 50.5%／49.5%；薇羽 50.9%／49.1%；已跑多久後台沒給"
+  },
+  {
+   "what": "方偉、方偉（非主節目）、真觀點、茶館",
+   "change": "A/B 測試",
+   "result": "已結束：方偉組2 55.0%、方偉（非主節目）組1 59.1%、真觀點組1 37.4%、茶館組3 39.3% 勝出"
+  },
+  {
+   "what": "老北京茶館",
+   "change": "第二天換縮圖",
+   "result": "無法判定"
+  }
+ ],
+ "rereads": [
+  {
+   "ch": "fangwei",
+   "views": "12.7K→41.9K",
+   "ctr": "13.0%→10.4%"
+  },
+  {
+   "ch": "zhenguandian",
+   "views": "9,075→3.6萬",
+   "ctr": "8.1%→7.0%"
+  },
+  {
+   "ch": "jingyuan",
+   "views": "14.8K→22.6K",
+   "ctr": "7.7%→7.4%"
+  },
+  {
+   "ch": "tianliang",
+   "views": "25.7K→55.9K",
+   "ctr": "12.3%→14.2%"
+  },
+  {
+   "ch": "xinwen",
+   "views": "33.1K→73.8K",
+   "ctr": "12.6%→11.2%"
+  },
+  {
+   "ch": "fangfei",
+   "views": "6.1K→21.3K",
+   "ctr": "7.4%→6.4%"
+  },
+  {
+   "ch": "weiyu",
+   "views": "16.1K→70.5K",
+   "ctr": "10.4%→9.6%"
+  },
+  {
+   "ch": "chaguan",
+   "views": "14.8K→45.0K",
+   "ctr": "20.2%→16.5%"
+  }
+ ],
+ "advice": [],
+ "notes": [
+  "10 個頻道都有主節目；另有非主節目，系統不判定；Shorts 15 支，系統不判定。"
+ ],
+ "gaps": [
+  "10 支主節目都還沒滿 24 小時；改動時間未知：方偉、早安、靖遠、天亮、薇羽、茶館 12/8",
+  "測試開始時間後台沒給；真觀點、新聞看點、方菲 12/8 兩小時記錄兩個分頁數字不一致、未核對；展示次數用總覽分頁數字",
+  "Studio 重讀這次沒抓：大宇、早安 12/8",
+  "非主節目兩小時記錄與重讀這次沒抓"
+ ]
+}

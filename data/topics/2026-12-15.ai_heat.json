@@ -1,0 +1,773 @@
+{
+ "date": "2026-12-15",
+ "kind": "ai_heat",
+ "doc_title": "2026-12-15-全網熱度選題早報.docx",
+ "doc_src": "10fe2054e012",
+ "legend": null,
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "G20海湖莊園川習紅毯同框，休戰將延長",
+   "category": "美中關係",
+   "summary": "習近平與特朗普海湖莊園紅毯同框、年內第四次會面，特朗普稱會延長貿易休戰，峰會恐無聯合宣言。",
+   "angle": "紅毯熱鬧vs人權議題消失；一船石油能否拆掉中俄伊能源鏈；盧比奧王毅零互動；峰會會不會開天窗。",
+   "title_ideas": [
+    "紅毯、保溫杯和一船石油：川習第四次見面誰得了裡子？",
+    "盧比奧對王毅看都不看一眼"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 9.6",
+   "heat": "X「習近平+G20/海湖莊園」24小時80,045條vs17,569（+356%），近4小時11,892。",
+   "risk": "會談具體成果未見官方公布；零關稅說法須以新華社原文核實；無聯合宣言只是預判；晚宴地點有兩種說法。",
+   "links": [
+    {
+     "t": "世界日報：習特海湖莊園晚宴",
+     "u": "https://www.worldjournal.com/wj/story/124279/9940716"
+    },
+    {
+     "t": "世界日報：川習會",
+     "u": "https://www.worldjournal.com/wj/story/124279/9940713"
+    },
+    {
+     "t": "文學城轉BBC中文：G20",
+     "u": "https://www.wenxuecity.com/news/2026/12/15/126867383.html"
+    },
+    {
+     "t": "中央社：盧比奧王毅",
+     "u": "https://www.cna.com.tw/news/acn/202612150060.aspx"
+    },
+    {
+     "t": "自由時報：川習會",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5673171"
+    },
+    {
+     "t": "大紀元：川習會",
+     "u": "https://www.epochtimes.com/b5/26/12/15/n14907264.htm"
+    },
+    {
+     "t": "BBC中文：G20議題梳理",
+     "u": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad"
+    },
+    {
+     "t": "大紀元：議員聯署促釋放黎智英",
+     "u": "https://www.epochtimes.com/b5/26/12/15/n14907263.htm"
+    }
+   ],
+   "keywords": [
+    "習近平",
+    "特朗普",
+    "川普",
+    "海湖莊園",
+    "川習會",
+    "貿易休戰",
+    "盧比奧",
+    "王毅",
+    "G20"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "英偉達暫停對華出貨，350億大單生變",
+   "category": "科技",
+   "summary": "路透稱英偉達暫停對華多款合規AI芯片出貨，350億美元訂單生變；盧特尼克12/17參院作證。",
+   "angle": "峰會桌上握手、桌下斷貨；黃仁勳缺席晚宴與斷貨只能並列；阿里高管關聯企業被牽出走私案。",
+   "title_ideas": [
+    "350億美元訂單喊停：英偉達對中國突然剎車",
+    "黃仁勳為何缺席海湖莊園晚宴？"
+   ],
+   "suggest": "推薦頻道 A、C、D",
+   "score": "綜合分 8.3",
+   "heat": "X近24小時697條vs74（+842%）；中央社、世界日報、財新多家報道。",
+   "risk": "暫停原因和期限未說明；黃仁勳缺席為單一來源；阿里不得寫成涉案；暫停出貨為據報。",
+   "links": [
+    {
+     "t": "中央社：英偉達暫停對華出貨",
+     "u": "https://www.cna.com.tw/news/aopl/202612150159.aspx"
+    },
+    {
+     "t": "世界日報：英偉達暫停出貨",
+     "u": "https://www.worldjournal.com/wj/story/121208/9941331"
+    },
+    {
+     "t": "萬維：英偉達對華芯片",
+     "u": "https://m.creaders.net/news/page/1430880"
+    },
+    {
+     "t": "世界日報：阿里延伸報道",
+     "u": "https://www.worldjournal.com/wj/story/121339/9941964"
+    },
+    {
+     "t": "中央社：盧特尼克參院作證",
+     "u": "https://www.cna.com.tw/news/aopl/202612150111.aspx"
+    },
+    {
+     "t": "新唐人：黃仁勳缺席晚宴",
+     "u": "https://www.ntdtv.com/b5/2026/12/15/a104159260.html"
+    },
+    {
+     "t": "中央社：美擴大出口管制",
+     "u": "https://www.cna.com.tw/news/acn/202612150123.aspx"
+    },
+    {
+     "t": "財新：出口管制",
+     "u": "https://www.caixin.com/2026-12-15/102515611.html"
+    }
+   ],
+   "keywords": [
+    "英偉達",
+    "輝達",
+    "黃仁勳",
+    "AI芯片",
+    "盧特尼克",
+    "出口管制",
+    "350億",
+    "字節"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "梁傑財案庭審：17歲被告按成人審",
+   "category": "華人社區",
+   "summary": "梁傑財案開庭，17歲被告留成人庭、不認罪、不得保釋，請願超20萬人聯署。",
+   "angle": "監控逐幀還原；鬧著玩辯詞和未成年暴力的司法底線；12/17另兩名被告開庭。",
+   "title_ideas": [
+    "律師說是鬧著玩：梁傑財案監控曝光",
+    "17歲少年為何要按成人審？"
+   ],
+   "suggest": "推薦頻道 A、B",
+   "score": "綜合分 7.9",
+   "heat": "X「梁傑財」24小時169,725條vs134,212（+26%），近4小時12,488。",
+   "risk": "善款破1,238萬美元未獨立核實；請願人數以Change.org為準；監控畫面血腥須打碼。",
+   "links": [
+    {
+     "t": "文學城：梁傑財案庭審",
+     "u": "https://www.wenxuecity.com/news/2026/12/15/126867381.html"
+    },
+    {
+     "t": "看中國：梁傑財案庭審",
+     "u": "https://www.secretchina.com/news/gb/2026/12/15/1108841.html"
+    }
+   ],
+   "keywords": [
+    "梁傑財",
+    "Jacky Liang",
+    "布魯克林",
+    "地鐵",
+    "成人庭",
+    "不得保釋",
+    "請願",
+    "17歲"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "高市早苗G20當面警告習近平",
+   "category": "國際",
+   "summary": "高市早苗在G20先握手慰問，再在全會警告不容武力改變現狀；新華社視頻遮擋高市面部。",
+   "angle": "先禮後兵；中日關係冷到鏡頭裡；中方聯大呼籲警惕歪曲侵略歷史（暗指日本為解讀）。",
+   "title_ideas": [
+    "握完手就開批：高市早苗當面給習近平劃紅線",
+    "新華社為何把高市早苗的臉擋住？"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 7.7",
+   "heat": "X相關關鍵詞（含日文）24小時39,520條vs6,797（+481%），口徑偏寬。",
+   "risk": "發言原話以日方發布為準；遮臉是帖主判斷；當面慰問地震為據報。",
+   "links": [
+    {
+     "t": "聯合新聞網：高市早苗G20",
+     "u": "https://udn.com/news/story/7331/9941004"
+    },
+    {
+     "t": "世界日報：高市早苗習近平",
+     "u": "https://www.worldjournal.com/wj/story/121257/9941272"
+    },
+    {
+     "t": "看中國：高市早苗新華社",
+     "u": "https://www.secretchina.com/news/gb/2026/12/15/1108831.html"
+    }
+   ],
+   "keywords": [
+    "高市早苗",
+    "習近平",
+    "新華社",
+    "G20",
+    "武力改變現狀",
+    "中日關係",
+    "遮臉",
+    "日本首相"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "神韻藝術團紐約總部遭聯邦搜查",
+   "category": "華人社區",
+   "summary": "BBC中文報道美國執法部門搜查神韻藝術團，無人被捕；王志安相關視頻近88萬觀看。",
+   "angle": "聯邦執法和宗教自由的邊界；搜查原因做已知和未知梳理；兩種敘事對照；搜查對巡演影響。",
+   "title_ideas": [
+    "神韻總部被搜查：聯邦到底在查什麼？（未經證實）"
+   ],
+   "suggest": "推薦頻道 A、B",
+   "score": "綜合分 7.0",
+   "heat": "王志安視頻觀看875,757（12/15 06:18），為今天中文政治新聞頻道最高單片。",
+   "risk": "搜查日期、勞動法、童工記錄均為律師或轉述說法；官方未公布調查方向，無人被起訴。",
+   "links": [
+    {
+     "t": "BBC中文：神韻藝術團遭搜查",
+     "u": "https://www.bbc.com/zhongwen/articles/c8g469ev4d14o/simp"
+    },
+    {
+     "t": "文學城：神韻搜查",
+     "u": "https://www.wenxuecity.com/news/2026/12/14/-126866312.html"
+    },
+    {
+     "t": "阿波羅網：神韻突襲搜查",
+     "u": "https://www.aboluowang.com/2026/1212/2469445.html"
+    },
+    {
+     "t": "新唐人：神韻搜查報道",
+     "u": "https://www.ntdtv.com/b5/2026/12/15/a104159174.html"
+    },
+    {
+     "t": "新唐人：神韻搜查報道二",
+     "u": "https://www.ntdtv.com/b5/2026/12/14/a104159115.html"
+    },
+    {
+     "t": "新唐人：神韻巡演",
+     "u": "https://www.ntdtv.com/b5/2026/12/15/a104159206.html"
+    }
+   ],
+   "keywords": [
+    "神韻",
+    "法輪功",
+    "搜查",
+    "王志安",
+    "龍泉寺",
+    "童工",
+    "聯邦執法",
+    "巡演"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "伊朗下令美艦入線即開火",
+   "category": "國際",
+   "summary": "伊朗宣布美艦進入設定距離即開火；WSJ還原油輪Tara Gas兩度遇襲。",
+   "angle": "特朗普在G20談伊朗之際德黑蘭劃隱形紅線；海灣油氣航運的人命代價。",
+   "title_ideas": [
+    "伊朗畫下開火線，美艦還進不進？"
+   ],
+   "suggest": "推薦頻道 C、A",
+   "score": "綜合分 6.9",
+   "heat": "X相關關鍵詞近24小時695條vs4，口徑偏窄；代表帖瀏覽235,752。",
+   "risk": "未見實際交火報道；WSJ只讀到標題摘要。",
+   "links": [
+    {
+     "t": "WSJ：油輪遭伊朗兩度襲擊12小時",
+     "u": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3"
+    }
+   ],
+   "keywords": [
+    "伊朗",
+    "美艦",
+    "開火",
+    "油輪",
+    "Tara Gas",
+    "霍爾木茲",
+    "美伊戰事",
+    "德黑蘭"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "會寧地震後續：死亡增至62人",
+   "category": "中國社會",
+   "summary": "會寧5.8級地震後續，報道稱死亡增至至少62人，嚴寒中安置，海外媒體稱官方禁越級求助。",
+   "angle": "有村莊遲遲無救援（村民單方說法）；紅毯vs災民雪夜露宿；土坯房和全面脫貧；餘震預告。",
+   "title_ideas": [
+    "紅毯那晚，會寧災民在雪裡過夜",
+    "5.8級為何死了62人？"
+   ],
+   "suggest": "推薦頻道 A、B",
+   "score": "綜合分 6.8",
+   "heat": "X「甘肅/會寧+地震」24小時2,209條vs1,511（+46%）；競品TVB 7,785。",
+   "risk": "至少62死等為新唐人轉述，以官方最新通報為準；禁止越級求助來自大紀元村民採訪。",
+   "links": [
+    {
+     "t": "光明網轉央視：地震救援",
+     "u": "https://m.gmw.cn/2026-12/14/content_1304594766.htm"
+    }
+   ],
+   "keywords": [
+    "會寧",
+    "甘肅地震",
+    "5.8級",
+    "土坯房",
+    "地震",
+    "脫貧",
+    "餘震",
+    "遇難"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "傳丁薛祥被調查：高層整肅傳聞",
+   "category": "中國政局",
+   "summary": "阿波羅稱丁薛祥被調查，大紀元系稱21大前整肅或波及政治局委員；均未經證實。",
+   "angle": "只能做整肅傳聞彙編並標註傳聞，以官方人事調整為錨點。",
+   "title_ideas": [
+    "丁薛祥失蹤四天？北京高層傳聞再起（未經證實）"
+   ],
+   "suggest": "推薦頻道 A",
+   "score": "綜合分 6.1",
+   "heat": "X「丁薛祥」24小時87條vs90（-3%），最近12小時62條vs25，總量小。",
+   "risk": "無官方通報；丁薛祥被調查為單一匿名來源；兩名中央委員調整只見新唐人。",
+   "links": [
+    {
+     "t": "阿波羅網：丁薛祥",
+     "u": "https://www.aboluowang.com/2026/1215/2470483.html"
+    },
+    {
+     "t": "大紀元：21大前整肅",
+     "u": "https://www.epochtimes.com/b5/26/12/15/n14907572.htm"
+    },
+    {
+     "t": "新唐人：高層整肅傳聞",
+     "u": "https://www.ntdtv.com/b5/2026/12/14/a104159155.html"
+    },
+    {
+     "t": "新唐人：中央委員職務調整",
+     "u": "https://www.ntdtv.com/b5/2026/12/15/a104159263.html"
+    }
+   ],
+   "keywords": [
+    "丁薛祥",
+    "整肅",
+    "政治局委員",
+    "21大",
+    "蔡奇",
+    "高層傳聞",
+    "第一副總理",
+    "阿波羅"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "國民黨敗選後內鬥加財務危機",
+   "category": "台灣",
+   "summary": "國民黨選後盧朱人馬與黨主席鄭麗文衝突，傳黨工薪水恐發不出，鄭擬抵押自宅貸款。",
+   "angle": "敗選後錢袋和路線雙重危機，親中路線還撐得住嗎；民眾黨黃國昌窗口歇業。",
+   "title_ideas": [
+    "黨工薪水都發不出？國民黨的天崩開局"
+   ],
+   "suggest": "推薦頻道 A",
+   "score": "綜合分 6.0",
+   "heat": "X「鄭麗文」24小時166條vs141（+18%），熱度偏低；競品新聞面對面150,899。",
+   "risk": "鄭麗文抵押自宅貸款、黨工薪水發不出均為台媒轉述，未證實。",
+   "links": [],
+   "keywords": [
+    "國民黨",
+    "鄭麗文",
+    "盧秀燕",
+    "朱立倫",
+    "黨工薪水",
+    "九合一",
+    "敗選",
+    "黃國昌"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "英相首會習近平，歐盟收緊對華防線",
+   "category": "國際",
+   "summary": "英國首相柏南首會習近平，李強明年1月訪英；歐洲同時收緊對華經貿防線。",
+   "angle": "英國鋪紅毯、歐盟築高牆，北京在歐洲的拉英打歐。",
+   "title_ideas": [
+    "英國鋪紅毯、歐盟築高牆"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 5.6",
+   "heat": "中央社、聯合新聞網、世界日報有報道；X討論量待補。",
+   "risk": "世界日報稱李強為副總理，職稱存疑不採用；NYT、法廣只讀到標題摘要。",
+   "links": [
+    {
+     "t": "中央社：英相首會習近平",
+     "u": "https://www.cna.com.tw/news/aopl/202612150153.aspx"
+    },
+    {
+     "t": "聯合新聞網：習近平歐洲外交",
+     "u": "https://udn.com/news/story/7331/9941307"
+    },
+    {
+     "t": "世界日報：李強訪英",
+     "u": "https://www.worldjournal.com/wj/story/121339/9941428"
+    },
+    {
+     "t": "NYT：歐洲第二次中國衝擊",
+     "u": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+    }
+   ],
+   "keywords": [
+    "柏南",
+    "英國首相",
+    "李強",
+    "訪英",
+    "歐盟",
+    "第二次中國衝擊",
+    "歐洲製造",
+    "習近平"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "中國11月經濟數據遜預期",
+   "category": "中國經濟",
+   "summary": "11月社零僅增0.5%，前11個月固定資產投資降8.9%，出口是唯一亮點。",
+   "angle": "習近平G20大談反保護主義、國內消費見底；直接給老百姓發錢能否救消費。",
+   "title_ideas": [
+    "零售只增0.5%：中國消費冷到什麼程度？"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 5.5",
+   "heat": "X「China retail sales」24小時308條vs108（+185%）；中英關鍵詞698條vs97（+620%）。",
+   "risk": "具體數字須對照國家統計局原文，目前只來自大紀元轉述和zerohedge引述快訊。",
+   "links": [
+    {
+     "t": "大紀元：11月經濟數據遜預期",
+     "u": "https://www.epochtimes.com/b5/26/12/15/n14907348.htm"
+    }
+   ],
+   "keywords": [
+    "社零",
+    "社會消費品零售",
+    "固定資產投資",
+    "國家統計局",
+    "11月數據",
+    "消費",
+    "經濟數據",
+    "零售額"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "臺海線索組：雙城論壇與無人機禁中國製",
+   "category": "台灣",
+   "summary": "雙城論壇上海副市長抵臺、美民調保臺意願降、USCC建議設台灣民主韌性倡議、國軍無人機禁中國製等。",
+   "angle": "可補台灣題偏少。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 A",
+   "score": "5.4",
+   "heat": "主流媒體多家報道。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "雙城論壇",
+    "保臺意願",
+    "USCC",
+    "台灣民主韌性",
+    "無人機",
+    "賴清德",
+    "宗教統戰",
+    "國軍"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "Olivia Kim Quinn遭休班CBP人員槍殺",
+   "category": "華人社區",
+   "summary": "Olivia Kim Quinn遭休班CBP人員槍殺，亞裔遇害連發。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 B、A",
+   "score": "5.4",
+   "heat": "X 10,898條，+77%。",
+   "risk": "雨傘視頻真偽未經證實。",
+   "links": [],
+   "keywords": [
+    "Olivia Kim Quinn",
+    "CBP",
+    "亞裔遇害",
+    "槍殺",
+    "休班",
+    "移民執法"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "英偉達允許亞馬遜延期一年付款",
+   "category": "財經",
+   "summary": "英偉達允許亞馬遜延期一年付款，引發循環融資質疑（FT轉述）。",
+   "angle": "AI泡沫隱憂。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 D",
+   "score": "5.4",
+   "heat": "X 528條，+1,409%。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "英偉達",
+    "輝達",
+    "亞馬遜",
+    "延期付款",
+    "循環融資",
+    "AI泡沫"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "英國首次點名俄FSB國家級網攻",
+   "category": "國際",
+   "summary": "英國首次點名俄羅斯FSB發動國家級網絡攻擊，已降溫。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 C",
+   "score": "5.0",
+   "heat": "X 1,084條，+98%，已降溫。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "英國",
+    "俄羅斯",
+    "FSB",
+    "網攻",
+    "網絡攻擊",
+    "國家級"
+   ]
+  },
+  {
+   "n": 16,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "主播說朱熹，抖音商家被禁播90天",
+   "category": "中國社會",
+   "summary": "主播說朱熹，抖音商家被禁播90天，李老師帖瀏覽328,577。",
+   "angle": "審查荒誕。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 B、A",
+   "score": "4.9",
+   "heat": "李老師帖瀏覽328,577。",
+   "risk": "誅習是網友推測。",
+   "links": [],
+   "keywords": [
+    "朱熹",
+    "抖音",
+    "禁播",
+    "主播",
+    "審查",
+    "誅習"
+   ]
+  },
+  {
+   "n": 17,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "WSJ：中國擴建沙漠無人機實驗室",
+   "category": "美中關係",
+   "summary": "WSJ衛星圖像調查稱中國擴建沙漠無人機作戰實驗室（馬蘭怪獸）。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 C、A",
+   "score": "4.9",
+   "heat": null,
+   "risk": "單一來源、僅標題摘要。",
+   "links": [],
+   "keywords": [
+    "無人機",
+    "馬蘭",
+    "沙漠",
+    "作戰實驗室",
+    "衛星圖像",
+    "WSJ"
+   ]
+  },
+  {
+   "n": 18,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "中科院再除名院士，饒毅炮轟",
+   "category": "中國政局",
+   "summary": "中科院再除名院士，饒毅炮轟院士制度，今年14名兩院院士被除名。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 A、B",
+   "score": "4.7",
+   "heat": null,
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "中科院",
+    "院士",
+    "除名",
+    "饒毅",
+    "院士制度",
+    "兩院院士"
+   ]
+  },
+  {
+   "n": 19,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "華中罕見暴雪凍雨，湖北多地停課",
+   "category": "中國社會",
+   "summary": "華中罕見暴雪凍雨，湖北多地停課。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 B、A",
+   "score": "4.2",
+   "heat": null,
+   "risk": "航班取消、應急響應三級只見彙整，未經證實。",
+   "links": [],
+   "keywords": [
+    "暴雪",
+    "凍雨",
+    "湖北",
+    "停課",
+    "華中",
+    "寒潮"
+   ]
+  },
+  {
+   "n": 20,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "紐約JFK機場兩機地面相撞",
+   "category": "國際",
+   "summary": "紐約JFK機場兩架飛機地面相撞，X新起1,581條。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 B",
+   "score": "4.2",
+   "heat": "X新起1,581條。",
+   "risk": "傷亡和機型以官方為準。",
+   "links": [],
+   "keywords": [
+    "JFK",
+    "紐約機場",
+    "飛機相撞",
+    "地面相撞",
+    "肯尼迪機場"
+   ]
+  },
+  {
+   "n": 21,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "北京海淀GTA風加油站被迫拆招牌",
+   "category": "中國社會",
+   "summary": "北京海淀GTA風加油站被迫拆招牌，樣本小。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 B",
+   "score": "3.7",
+   "heat": null,
+   "risk": "拆除原因未見官方通報。",
+   "links": [],
+   "keywords": [
+    "海淀",
+    "GTA",
+    "加油站",
+    "招牌",
+    "拆除"
+   ]
+  },
+  {
+   "n": 22,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "加拿大外國影響力登記冊列中國企業",
+   "category": "國際",
+   "summary": "加拿大外國影響力登記冊登記六項涉中國企業（新唐人單一來源）。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 A",
+   "score": "3.7",
+   "heat": null,
+   "risk": "新唐人單一來源。",
+   "links": [],
+   "keywords": [
+    "加拿大",
+    "外國影響力",
+    "登記冊",
+    "中國企業",
+    "統戰"
+   ]
+  },
+  {
+   "n": 23,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "廣州國企食堂招聘繳社保到手僅2520",
+   "category": "中國社會",
+   "summary": "廣州國企食堂招聘：不繳社保到手4,200元，繳社保只剩2,520元。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "推薦頻道 B",
+   "score": "待補",
+   "heat": "X近24小時僅14條，量很小。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "廣州",
+    "國企",
+    "食堂",
+    "社保",
+    "招聘",
+    "到手工資"
+   ]
+  }
+ ]
+}

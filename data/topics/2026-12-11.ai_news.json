@@ -1,0 +1,1102 @@
+{
+ "date": "2026-12-11",
+ "kind": "ai_news",
+ "doc_title": "news_report_2026-12-11.docx",
+ "doc_src": "83bf5cd94084",
+ "legend": null,
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "頭條",
+   "kind": "deep_dive",
+   "code": "頭條",
+   "title": "政府向你要錢，和政府欠你錢",
+   "category": "中國社會",
+   "summary": "城鄉居民醫保催繳、助學貸款找父母、甘肅鎮政府欠款四年，對照政府催你繳與欠你錢。",
+   "angle": "「政府向你要錢，和政府欠你錢」：基層派6,470通電話催繳醫保，欠商戶44萬米麵錢四年，賣地少收7,700億，缺口從老百姓身上補。",
+   "title_ideas": [
+    "催你交醫保像電詐園區，欠你米麵錢一拖四年"
+   ],
+   "suggest": "民生向頻道頭條；白山畫面適合短影音先發；12/31前可追一集",
+   "score": "15/15",
+   "heat": "醫保僅一支115訂閱速覽帶過；甘肅、助學貸款兩組關鍵詞皆0，YouTube上沒人做",
+   "risk": "白山、長沙為網友影片、原帖未找；醫保名義自願，用「催繳」不說「強制」；甘肅「4小時還清」只見微博詞條。",
+   "links": [
+    {
+     "t": "催繳醫保如同催債 陸社區人員自嘲像「園區」",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104158088.html"
+    },
+    {
+     "t": "甘肅一鎮政府拖欠44萬餘元米麵款逾四年",
+     "u": "https://www.epochtimes.com/b5/26/12/10/n14904550.htm"
+    },
+    {
+     "t": "中央經濟工作會議在北京舉行（兜牢基層三保）",
+     "u": "https://china.caixin.com/2026-12-10/102514068.html"
+    },
+    {
+     "t": "X｜李老師：吉林白山社區催繳醫保像在園區",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131006012710695367"
+    },
+    {
+     "t": "X｜李老師：長沙某村召開醫保催繳緊火會",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131343254419558896"
+    },
+    {
+     "t": "X｜李老師：助學貸款找父母和小學校長催還",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131252644207587777"
+    },
+    {
+     "t": "X｜李老師：賣地和相關稅收少收近7,700億",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131292903334973774"
+    }
+   ],
+   "keywords": [
+    "醫保催繳",
+    "城鄉居民醫保",
+    "白山",
+    "園區",
+    "助學貸款",
+    "鎮政府欠款",
+    "米麵款",
+    "賣地收入",
+    "醫保"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "模組 A0 搶先題",
+   "kind": "deep_dive",
+   "code": "A0-1",
+   "title": "年底打工人第三集：倒下的騎手與時薪4塊保安",
+   "category": "中國社會",
+   "summary": "湘潭美團騎手送單途中倒地不治、鐵嶺官方招聘保安時薪約4元，另有多地討薪。",
+   "angle": "「年關打工人」第三集：送單倒下的騎手、官方招聘時薪4塊的保安、旗杆上的「發工資」，對照經濟會議提了十幾次「就業」。",
+   "title_ideas": [
+    "送單途中倒下的騎手，時薪4塊的保安：中國年底打工人"
+   ],
+   "suggest": "民生向頻道；和前兩天打工人題接成系列",
+   "score": "15/15",
+   "heat": "湘潭僅一支速覽帶過；鐵嶺保安為0；泛題大學生當保安已有蛋小黃一支",
+   "risk": "騎手家庭與考核細節為網友說法；死因無官方說法，不說「累死」；重慶影片未寫具體企業。",
+   "links": [
+    {
+     "t": "X｜李老師：湘潭美團騎手送單途中倒地",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131227471978680611"
+    },
+    {
+     "t": "X｜李老師：鐵嶺官方招聘物業保安時薪4塊多",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131237546067742958"
+    },
+    {
+     "t": "X｜David Zhang：重慶國企工地旗杆喇叭喊發工資",
+     "u": "https://twitter.com/DavidZhang360/status/2131286139109519773"
+    },
+    {
+     "t": "X｜李老師：自貢職業技術學院教職工拉橫幅討薪",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131287869897711811"
+    },
+    {
+     "t": "X｜李老師：濰坊昌樂高速護欄項目欠農民工工資",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131071444041834971"
+    },
+    {
+     "t": "YouTube｜蛋小黃：大學生畢業當保安",
+     "u": "https://www.youtube.com/watch?v=GuPI5j6cWKI"
+    }
+   ],
+   "keywords": [
+    "美團騎手",
+    "湘潭",
+    "騎手倒地",
+    "保安",
+    "時薪4塊",
+    "討薪",
+    "拖欠工資",
+    "打工人",
+    "外賣員"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "模組 A0 搶先題",
+   "kind": "deep_dive",
+   "code": "A0-2",
+   "title": "浙大撤基督教研究中心，聖誕續集",
+   "category": "中國社會",
+   "summary": "浙江大學撤銷30多年歷史的基督教與跨文化研究中心，佛教中心改名儒家與心學中心。",
+   "angle": "「從拆聖誕樹到撤研究中心」：街上拆樹、大學撤中心、網上關評論區，同一週三地做同一件事；接昨天頭條成「今年聖誕」系列。",
+   "title_ideas": [
+    "浙大撤掉30年的基督教研究中心：今年聖誕，從拆樹到拆學問"
+   ],
+   "suggest": "時政評論＋宗教自由向頻道；聖誕前系列",
+   "score": "12/15",
+   "heat": "簡繁兩組關鍵詞皆0，沒人做",
+   "risk": "浙大官網通知未打開；「新人報到之後」暗指習近平是李老師解讀，播出說「網友暗諷」。",
+   "links": [
+    {
+     "t": "宗教學術空間收窄？浙江大學撤銷基督教研究中心",
+     "u": "https://udn.com/news/story/7332/9933993"
+    },
+    {
+     "t": "浙大撤基督教研究中心 港媒：引發對宗教學術空間擔憂",
+     "u": "https://www.cna.com.tw/news/acn/202612110042.aspx"
+    },
+    {
+     "t": "X｜李老師：「新人報到之後」1.1萬讚",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131146959658381729"
+    },
+    {
+     "t": "X｜李老師：懷念「經濟上行期的聖誕節」",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131177145104027751"
+    }
+   ],
+   "keywords": [
+    "浙江大學",
+    "浙大",
+    "基督教研究中心",
+    "聖誕",
+    "洋節",
+    "新人報到",
+    "宗教自由",
+    "王陽明"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "模組 A0 搶先題",
+   "kind": "deep_dive",
+   "code": "A0-3",
+   "title": "卸載反詐組件20分鐘後反詐中心來電",
+   "category": "科技",
+   "summary": "網友卸載運營商組件約20分鐘後接到標為「國家反詐中心」的來電，要他裝回去。",
+   "angle": "「你手機裡住著誰」：卸載組件21分鐘後被叫裝回去，加上學校上網管理、B站不能踩、小粉紅被禁言，管的是所有人。只講查不教破解。",
+   "title_ideas": [
+    "卸載反詐組件20分鐘，「國家反詐中心」打來：裝回去"
+   ],
+   "suggest": "科技＋時政頻道；適合短影音",
+   "score": "13/15",
+   "heat": "僅一支速覽帶過與一支技術向拆包影片，「卸載20分鐘就來電」角度沒人做",
+   "risk": "僅網友自述加截圖，原帖未找；來電是否官方、是否因果無法證實；不要教觀眾卸載系統組件。",
+   "links": [
+    {
+     "t": "X｜李老師：卸載反詐組件約20分鐘後接到反詐來電",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131267737418944649"
+    },
+    {
+     "t": "X｜李老師：學校斷網安裝上網行為管理設備",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131131851943137491"
+    },
+    {
+     "t": "X｜李老師：B站習近平影片只能點讚看不到踩",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131016079392829597"
+    },
+    {
+     "t": "X｜李老師：B站習近平惡搞影片被下架",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131348267816657269"
+    },
+    {
+     "t": "X｜李老師：中新社B站「小心今後拉清單」",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131197273170391524"
+    },
+    {
+     "t": "X｜李老師：小粉紅維尼熊影片下留言被禁言30天",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131162054102839746"
+    },
+    {
+     "t": "YouTube｜大齡老猿：拆包分析鴻蒙OS反詐組件",
+     "u": "https://www.youtube.com/watch?v=xUzu4NgySI4"
+    }
+   ],
+   "keywords": [
+    "反詐組件",
+    "國家反詐中心",
+    "反詐",
+    "卸載",
+    "SystemHelper",
+    "手機預裝",
+    "上網行為管理",
+    "手機監控"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "模組 A",
+   "kind": "deep_dive",
+   "code": "A-1",
+   "title": "寧波北侖大火3死33傷，AI預警「全覆蓋」",
+   "category": "中國社會",
+   "summary": "寧波北侖廠房起火致3死33傷，當地8月才稱高風險企業AI火情預警「全覆蓋」。",
+   "angle": "「30秒發現、1分鐘預警」：8月政績文與12月3死33傷並置；問廠在不在名單、系統響沒響、響了誰在看。",
+   "title_ideas": [
+    "「AI預警全覆蓋」四個月後，寧波一場火燒死3人、燒傷33人"
+   ],
+   "suggest": "時政＋民生頻道",
+   "score": "11/15",
+   "heat": "爆炸本身已有多支；「AI預警全覆蓋」角度為0",
+   "risk": "8月應急局文章未打開；不能說系統沒響，只能問；傷者畫面需處理。",
+   "links": [
+    {
+     "t": "寧波工廠爆炸！工人燒傷近乎全裸逃生",
+     "u": "https://udn.com/news/story/7332/9934097"
+    },
+    {
+     "t": "寧波北侖工廠起火爆炸 工人燒傷赤裸逃生",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104158127.html"
+    },
+    {
+     "t": "X｜李老師：北侖火災3死33傷，曾稱AI預警全覆蓋",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131338201554112568"
+    },
+    {
+     "t": "X｜李老師：寧波德業科技廠房爆炸起火",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131023628921627071"
+    },
+    {
+     "t": "YouTube｜新聞第一線：寧波工業區劇烈爆燃",
+     "u": "https://www.youtube.com/watch?v=FyInBH8M0AE"
+    },
+    {
+     "t": "YouTube｜香港01：寧波一廠房發生爆炸起火",
+     "u": "https://www.youtube.com/watch?v=Efz8UZYgjzM"
+    },
+    {
+     "t": "YouTube｜VERTEX：Ningbo工廠火災",
+     "u": "https://www.youtube.com/watch?v=MUv-B5ukxys"
+    }
+   ],
+   "keywords": [
+    "寧波",
+    "北侖",
+    "寧波大火",
+    "AI預警",
+    "火情預警",
+    "珍珠棉",
+    "德業科技",
+    "3死33傷",
+    "工廠爆炸"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "模組 A",
+   "kind": "deep_dive",
+   "code": "A-2",
+   "title": "梁案：家屬拿不到護照，川普打給習近平",
+   "category": "華人社區",
+   "summary": "川普稱為讓家屬赴美奔喪曾致電習近平；家屬卡在護照；另有余金案與12/12遊行。",
+   "angle": "「護照在誰手裡」：美國簽證兩三天批了，卡住的是中國護照；抖音審核梁的照片，微博卻天天推梁家眼淚。",
+   "title_ideas": [
+    "梁傑財的家人拿不到護照，川普只好打給習近平"
+   ],
+   "suggest": "做過梁案的頻道第二週角度；趕在12/12遊行或12/18入殮前發",
+   "score": "12/15",
+   "heat": "梁案主線已做滿；「家屬拿不到護照」只有江峰奧妙一支碰到",
+   "risk": "川普原話未逐字核對；LT視界所稱新出入境規定未找到；余金嫌犯被捕次數說法不一，不給具體數字。",
+   "links": [
+    {
+     "t": "中國移民廚師紐約遇害 川普稱曾與習近平談及此案",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669544"
+    },
+    {
+     "t": "川普痛批梁案少年嫌犯 致電習近平助家屬奔喪",
+     "u": "https://www.worldjournal.com/wj/story/124279/9933685"
+    },
+    {
+     "t": "梁杰財後事：12.18入殮 兒子將赴美參加葬禮",
+     "u": "https://www.wenxuecity.com/news/2026/12/10/126861931.html"
+    },
+    {
+     "t": "紐約62歲華女遭入室姦殺 凶嫌被捕60次均獲釋",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104157944.html"
+    },
+    {
+     "t": "川普簽令 將未成年暴力罪犯視同成年人起訴",
+     "u": "https://www.epochtimes.com/b5/26/12/10/n14904780.htm"
+    },
+    {
+     "t": "X｜李老師：川普為家屬赴美奔喪親自打電話給習近平",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131262704002154499"
+    },
+    {
+     "t": "X｜LT視界：為何還需習近平批准？",
+     "u": "https://twitter.com/ltshijie/status/2131111601956892787"
+    },
+    {
+     "t": "YouTube｜新聞第一線：川普一紙政令＋韓裔英雄聲援遭拒",
+     "u": "https://www.youtube.com/watch?v=4fJENdDH-4c"
+    }
+   ],
+   "keywords": [
+    "梁傑財",
+    "梁杰財",
+    "護照",
+    "川普習近平",
+    "奔喪",
+    "余金",
+    "抖音審核",
+    "家屬",
+    "梁案"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B1",
+   "title": "湖北原省長王曉東被雙開",
+   "category": "中國政局",
+   "summary": "疫情時任湖北省長的王曉東被雙開，今晚微博第2名；雙開通報原文未抓到。",
+   "angle": "通報裡有沒有提疫情；若一字不提，「疫情時的省長被開除」本身就是題。",
+   "title_ideas": [],
+   "suggest": "時政頻道今晚做",
+   "score": null,
+   "heat": "剛出，僅佐藤鵬一支（查時11次）",
+   "risk": "通報以中紀委原文為準；朱昌杰僅見一支小號標題。",
+   "links": [
+    {
+     "t": "王曉東被查（2026/5/17）",
+     "u": "https://www.thepaper.cn/newsDetail_forward_33190642"
+    },
+    {
+     "t": "王曉東被查：40歲成副省級幹部，曾任湖北省長",
+     "u": "https://m.jiemian.com/article/14439479.html"
+    },
+    {
+     "t": "YouTube｜佐藤鵬：王曉東與朱昌杰被雙開",
+     "u": "https://www.youtube.com/watch?v=7vG3gkfRrzk"
+    }
+   ],
+   "keywords": [
+    "王曉東",
+    "湖北省長",
+    "雙開",
+    "朱昌杰",
+    "全國政協常委",
+    "疫情",
+    "新疆公安廳長"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B2",
+   "title": "中央經濟工作會議通稿：就業提12次",
+   "category": "中國經濟",
+   "summary": "通稿就業提12次、AI對就業衝擊首次寫入、共同富裕五年後重回。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "不單做；頭條頻道可用「兜牢基層三保」接醫保催繳",
+   "score": null,
+   "heat": "已有李軍工作室27,157次等多支",
+   "risk": null,
+   "links": [
+    {
+     "t": "中央經濟工作會議在北京舉行 習近平發表重要講話",
+     "u": "https://www.news.cn/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"
+    },
+    {
+     "t": "陸中央經濟工作會議召開 六大重點部署一次看",
+     "u": "https://udn.com/news/story/7333/9932764"
+    },
+    {
+     "t": "X｜向陽：習近平罕見地沒有粉飾太平",
+     "u": "https://twitter.com/TheXiangYang/status/2131269335494558058"
+    },
+    {
+     "t": "X｜蔡慎坤：仍然缺乏實質性舉措",
+     "u": "https://twitter.com/cskun1989/status/2131217058079846641"
+    },
+    {
+     "t": "YouTube｜李軍工作室：李強再成第一方隊",
+     "u": "https://www.youtube.com/watch?v=worJ2lomsuc"
+    },
+    {
+     "t": "YouTube｜江森哲：共同富裕",
+     "u": "https://www.youtube.com/watch?v=Je8uk3Dt7og"
+    },
+    {
+     "t": "YouTube｜明鏡火拍：就業提12次",
+     "u": "https://www.youtube.com/watch?v=et27xwoeyf8"
+    }
+   ],
+   "keywords": [
+    "中央經濟工作會議",
+    "經濟工作會議",
+    "共同富裕",
+    "就業",
+    "三保",
+    "轉移支付",
+    "李強",
+    "2027經濟"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B3",
+   "title": "習近平12/13–16赴邁阿密出席G20",
+   "category": "美中關係",
+   "summary": "中國外交部宣布習近平赴邁阿密出席G20，今年第二次赴美，川習有望第四度會晤。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "僑團歡迎角度續用；12/12發預告",
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：外交部宣布習近平赴邁阿密出席G20",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131302969605787814"
+    },
+    {
+     "t": "G20峰會邁阿密下周登場 謝鋒：中美元首有望第四度會晤",
+     "u": "https://www.stheadline.com/china-politics/3646437/G20%E5%B3%B0%E6%9C%83%E9%82%81%E9%98%BF%E5%AF%86%E4%B8%8B%E5%91%A8%E7%99%BB%E5%A0%B4-%E8%AC%9D%E9%8B%92%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%9C%89%E6%9C%9B%E5%B9%B4%E5%85%A7%E7%AC%AC%E5%9B%9B%E5%BA%A6%E6%9C%83%E6%99%A4"
+    },
+    {
+     "t": "川普、習近平即將四度會面",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669475"
+    }
+   ],
+   "keywords": [
+    "習近平",
+    "G20",
+    "邁阿密",
+    "川習會",
+    "特習會",
+    "謝鋒",
+    "貿易休戰",
+    "赴美"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B4",
+   "title": "山東陽谷供暖延誤20多天，10多萬人挨凍",
+   "category": "中國社會",
+   "summary": "陽谷縣因新舊供暖企業銜接延誤供暖20多天，官員稱「不可抗力」，焦點訪談曝光。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "可放進頭條當旁證",
+   "score": null,
+   "heat": "人民報已做（查時5,837次）",
+   "risk": null,
+   "links": [
+    {
+     "t": "山東一地供暖延誤致逾10萬人挨凍 官員稱不可抗力",
+     "u": "https://www.zaobao.com.sg/news/china/story20261210-10135272"
+    },
+    {
+     "t": "YouTube｜人民報：河南高中生多吃一碗飯＋山東挨凍",
+     "u": "https://www.youtube.com/watch?v=X69zquSQvLc"
+    },
+    {
+     "t": "YouTube｜好看新聞：山東陽谷供暖嚴重延誤",
+     "u": "https://www.youtube.com/watch?v=_qWw-oerlzY"
+    }
+   ],
+   "keywords": [
+    "陽谷",
+    "山東供暖",
+    "供暖延誤",
+    "挨凍",
+    "不可抗力",
+    "聊城",
+    "焦點訪談",
+    "取暖費"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B5",
+   "title": "回頭交代：珠海華發",
+   "category": "中國經濟",
+   "summary": "珠海華發12/11已被新聞第一線放進節目，和寧波大火同一集。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "YouTube｜新聞第一線：寧波爆燃＋華發債務危機",
+     "u": "https://www.youtube.com/watch?v=FyInBH8M0AE"
+    }
+   ],
+   "keywords": [
+    "珠海華發",
+    "華發",
+    "華發債務",
+    "債務危機",
+    "房企",
+    "新聞第一線"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B5",
+   "title": "回頭交代：黃仁勳十天三次赴眾院作證",
+   "category": "美國",
+   "summary": "黃仁勳12/10第三次赴眾院情報委員會閉門作證，10天3次；大台已做滿。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": "已有大台做滿，不單做",
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "10天3次尖銳質詢 黃仁勳再赴眾院閉門聽證會",
+     "u": "https://www.cna.com.tw/news/aopl/202612110008.aspx"
+    }
+   ],
+   "keywords": [
+    "黃仁勳",
+    "輝達",
+    "英偉達",
+    "眾議院",
+    "閉門作證",
+    "情報委員會",
+    "聽證會"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "模組 B",
+   "kind": "deep_dive",
+   "code": "B5",
+   "title": "回頭交代：煙台科技學院師生互扇耳光",
+   "category": "中國社會",
+   "summary": "煙台科技學院師生互扇耳光，今晚微博第8名，老師稱還遭學生掐脖子，仍在發酵。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "煙台科技學院",
+    "師生互扇",
+    "互扇耳光",
+    "掐脖子",
+    "煙台",
+    "老師被打"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "模組 C",
+   "kind": "deep_dive",
+   "code": "C",
+   "title": "遊行前夕質疑：盛雪與LT視界稱中共動員",
+   "category": "華人社區",
+   "summary": "盛雪、LT視界質疑12/12全球近90場梁傑財遊行集會是中共動員組織，皆未給具體證據。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "兩人都沒給出具體證據，只當線索。",
+   "links": [
+    {
+     "t": "X｜盛雪：高度懷疑12/12近90場遊行是中共動員",
+     "u": "https://twitter.com/ShengXue_ca/status/2131300716543463630"
+    },
+    {
+     "t": "X｜LT視界：中共接管兩場聲援集會",
+     "u": "https://twitter.com/ltshijie/status/2131113539872194611"
+    }
+   ],
+   "keywords": [
+    "盛雪",
+    "LT視界",
+    "梁傑財",
+    "梁杰財",
+    "遊行",
+    "中共動員",
+    "統戰",
+    "12/12遊行"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "模組 C",
+   "kind": "deep_dive",
+   "code": "C",
+   "title": "傳前雲南省委書記王寧被調查",
+   "category": "中國政局",
+   "summary": "Edwin Chiang連發稱前雲南省委書記王寧被調查、處於質詢階段，未證實。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "未證實，等官方通報對照。",
+   "links": [
+    {
+     "t": "X｜Edwin Chiang：前雲南省委書記王寧被調查（未證實）",
+     "u": "https://twitter.com/EdwinHChiang/status/2131304851963539524"
+    }
+   ],
+   "keywords": [
+    "王寧",
+    "雲南省委書記",
+    "中紀委",
+    "Edwin Chiang",
+    "民主新青年",
+    "落馬",
+    "被調查"
+   ]
+  },
+  {
+   "n": 16,
+   "section": "模組 C",
+   "kind": "deep_dive",
+   "code": "C",
+   "title": "上海民企被爆要求員工上交護照",
+   "category": "中國社會",
+   "summary": "網友投稿稱上海一家民營百貨企業要求員工上交護照，與「護照在誰手裡」同一條線。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "網友投稿，未證實。",
+   "links": [
+    {
+     "t": "X｜SSXWDP：上海民企要求員工上交護照（網友投稿）",
+     "u": "https://twitter.com/SSXWDP/status/2131052328673243348"
+    }
+   ],
+   "keywords": [
+    "上交護照",
+    "護照",
+    "上海民企",
+    "百貨企業",
+    "員工護照",
+    "收護照"
+   ]
+  },
+  {
+   "n": 17,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "寒冬裡的人：深圳露宿與駐馬店裹塑料袋老人",
+   "category": "中國社會",
+   "summary": "深圳字節大樓前有人雨天露宿、橋底過夜處被拆；駐馬店老人裹滿塑料袋禦寒。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：深圳字節大樓前雨天露宿",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131192242417365479"
+    },
+    {
+     "t": "X｜李老師：駐馬店老人裹滿塑料袋禦寒",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131242571238179315"
+    }
+   ],
+   "keywords": [
+    "露宿",
+    "深圳",
+    "字節跳動",
+    "駐馬店",
+    "塑料袋",
+    "寒冬",
+    "流浪"
+   ]
+  },
+  {
+   "n": 18,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "雄安新區招聘會數萬人冒雨排隊",
+   "category": "中國經濟",
+   "summary": "雄安12/5大型招聘會數萬人冒雨排隊數小時進不去，會後還有企業丟棄簡歷。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "雄安招聘會數萬人冒雨排隊 求職者嘆工作難找",
+     "u": "https://www.epochtimes.com/b5/26/12/9/n14904156.htm"
+    }
+   ],
+   "keywords": [
+    "雄安",
+    "招聘會",
+    "冒雨排隊",
+    "求職",
+    "丟棄簡歷",
+    "就業難"
+   ]
+  },
+  {
+   "n": 19,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "外派非洲員工拿到假簽證被拘禁9天",
+   "category": "中國社會",
+   "summary": "小紅書網友稱外派非洲的員工拿到公司給的假簽證，被拘禁9天。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：外派非洲拿到假簽證被拘禁9天",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131297952408785133"
+    }
+   ],
+   "keywords": [
+    "外派非洲",
+    "假簽證",
+    "拘禁",
+    "小紅書",
+    "非洲",
+    "勞務"
+   ]
+  },
+  {
+   "n": 20,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "官媒「請4休9」，網友回「請248休365」",
+   "category": "中國社會",
+   "summary": "官媒中國經濟網推元旦「請4休9」話題，網友回「我直接請248休365天」。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：官媒請4休9，網友請248休365",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131026151112147305"
+    }
+   ],
+   "keywords": [
+    "請4休9",
+    "元旦",
+    "請248休365",
+    "中國經濟網",
+    "放假",
+    "調休"
+   ]
+  },
+  {
+   "n": 21,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "韶山新規：未經批准不得在紀念地集會",
+   "category": "中國政局",
+   "summary": "韶山新規禁止未經批准在紀念地掛橫幅、集會、遊行，離毛澤東誕辰12/26只剩兩週。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：韶山紀念地新規",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131086544467599745"
+    }
+   ],
+   "keywords": [
+    "韶山",
+    "毛澤東",
+    "毛澤東誕辰",
+    "紀念地",
+    "新規",
+    "集會"
+   ]
+  },
+  {
+   "n": 22,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "東莞虎門工廠被強拆，勝訴後遭跟蹤",
+   "category": "中國社會",
+   "summary": "東莞虎門一家工廠被強拆，法院判違法，當事人稱勝訴後被跟蹤騷擾。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：東莞廠房強拆被判違法",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131056344283431097"
+    }
+   ],
+   "keywords": [
+    "東莞",
+    "虎門",
+    "強拆",
+    "工廠強拆",
+    "違法",
+    "跟蹤騷擾"
+   ]
+  },
+  {
+   "n": 23,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "甲亢哥深圳佔道拍攝被外賣小哥怒斥",
+   "category": "中國社會",
+   "summary": "甲亢哥在深圳佔道拍攝，被趕單的外賣小哥當場怒斥。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "X｜李老師：甲亢哥佔道拍攝，外賣小哥怒斥",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131313043690967228"
+    }
+   ],
+   "keywords": [
+    "甲亢哥",
+    "Speed",
+    "深圳",
+    "外賣小哥",
+    "佔道",
+    "直播"
+   ]
+  },
+  {
+   "n": 24,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "交通事件：高鐵門夾人拖行與小米SU7拖行",
+   "category": "中國社會",
+   "summary": "婁底南站女子衣服被高鐵門夾住遭拖行；另有影片顯示女子掛在小米SU7車外被拖行。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "驚悚！中國女掛車外遭小米SU7拖行",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104157893.html"
+    }
+   ],
+   "keywords": [
+    "婁底南站",
+    "高鐵拖行",
+    "小米SU7",
+    "SU7",
+    "拖行",
+    "高鐵"
+   ]
+  },
+  {
+   "n": 25,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "經濟：恒大債權申報1.2兆與奶茶店年減5萬家",
+   "category": "中國經濟",
+   "summary": "恒大破產案債權申報1.2兆元、貨幣資金僅3.8億；大陸奶茶店一年淨減逾5萬家。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "恒大破產案 債權申報1.2兆元人民幣 貨幣資金僅3.8億",
+     "u": "https://udn.com/news/story/7333/9932642"
+    },
+    {
+     "t": "大陸茶飲品牌年末促銷 奶茶店年淨減逾5萬家",
+     "u": "https://www.epochtimes.com/b5/26/12/10/n14904700.htm"
+    }
+   ],
+   "keywords": [
+    "恒大",
+    "恒大破產",
+    "債權申報",
+    "奶茶店",
+    "奶茶",
+    "茶飲",
+    "倒閉"
+   ]
+  },
+  {
+   "n": 26,
+   "section": "備選池",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "山東藝考：考生天生長睫毛被要求剪掉",
+   "category": "中國社會",
+   "summary": "山東藝考考生天生的長睫毛被要求剪掉，網民批矯枉過正。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "山東藝考｜考生天生睫毛太長遭剪掉",
+     "u": "https://www.stheadline.com/realtime-china/3646422/%E5%B1%B1%E6%9D%B1%E8%97%9D%E8%80%83%E8%80%83%E7%94%9F%E5%A4%A9%E7%94%9F%E7%9D%AB%E6%AF%9B%E5%A4%AA%E9%95%B7%E9%81%AD%E5%89%AA%E6%8E%89-%E7%B6%B2%E6%B0%91%E6%89%B9%E7%9F%AF%E6%9E%89%E9%81%8E%E6%AD%A3%E6%9C%89%E7%89%87"
+    }
+   ],
+   "keywords": [
+    "山東藝考",
+    "藝考",
+    "睫毛",
+    "長睫毛",
+    "考生",
+    "剪睫毛"
+   ]
+  },
+  {
+   "n": 27,
+   "section": "排除建議",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "「00後士兵向上級開槍」「共軍欠薪嘩變」傳聞",
+   "category": "中國政局",
+   "summary": "新唐人、阿波羅、看中國的爆料，無時間地點部隊番號，無法核實。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "建議排除：「爆料」「傳」，無法核實。",
+   "links": [
+    {
+     "t": "【新聞直擊】向上級開槍！00後士兵反了（無法核實）",
+     "u": "https://www.ntdtv.com/b5/2026/12/10/a104157975.html"
+    }
+   ],
+   "keywords": [
+    "00後士兵",
+    "向上級開槍",
+    "共軍欠薪",
+    "退役士兵",
+    "嘩變",
+    "新聞直擊"
+   ]
+  },
+  {
+   "n": 28,
+   "section": "排除建議",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "「華春瑩被坐實為美國間諜」「王毅捲入間諜風波」",
+   "category": "中國政局",
+   "summary": "萬維、阿波羅的說法沒有任何來源。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "建議排除：沒有任何來源。",
+   "links": [],
+   "keywords": [
+    "華春瑩",
+    "王毅",
+    "美國間諜",
+    "間諜風波",
+    "萬維",
+    "阿波羅"
+   ]
+  },
+  {
+   "n": 29,
+   "section": "排除建議",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "「習訪美名單曝光，政庇後一律可回國」",
+   "category": "中國政局",
+   "summary": "阿波羅稱中共通知習訪美名單上的人政庇後一律可回國，昨天也出現過，沒有出處。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "建議排除：沒有出處。",
+   "links": [
+    {
+     "t": "習訪美名單都曝出來了！傳中共通知：政庇後一律可以回國（無出處）",
+     "u": "https://www.aboluowang.com/2026/1210/2468758.html"
+    }
+   ],
+   "keywords": [
+    "習訪美名單",
+    "政庇",
+    "習近平訪美",
+    "名單曝光",
+    "可以回國"
+   ]
+  },
+  {
+   "n": 30,
+   "section": "排除建議",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "甲亢哥對梁傑財「不屑一顧」說法",
+   "category": "華人社區",
+   "summary": "李老師貼出影片裡甲亢哥回了「RIP Jacky」，與「不屑一顧」說法對不上。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "建議排除：與影片內容對不上。",
+   "links": [
+    {
+     "t": "X｜李老師：甲亢哥看到梁杰財照片回RIP Jacky",
+     "u": "https://twitter.com/whyyoutouzhele/status/2131036211481661465"
+    }
+   ],
+   "keywords": [
+    "甲亢哥",
+    "Speed",
+    "梁傑財",
+    "梁杰財",
+    "RIP Jacky",
+    "不屑一顧"
+   ]
+  }
+ ]
+}

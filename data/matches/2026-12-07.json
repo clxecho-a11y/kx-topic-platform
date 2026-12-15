@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-07",
+ "by": "claude-review-srt",
+ "episodes": {
+  "Col_1PAHDdo": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1207e07",
+    "sure": false
+   },
+   {
+    "id": "1207e08",
+    "sure": false
+   }
+  ],
+  "851NViYu9mE": [
+   {
+    "id": "1207e08",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1207e07",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ],
+  "6dudTJkieVQ": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1207e07",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ],
+  "bwSq3R7nZb8": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "xQHeXXgpogc": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1207e03",
+    "sure": false,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "6FyKDcQFpnU": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1207e02",
+    "sure": false,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "vCq2ZcSqy8E": [
+   {
+    "id": "1207e07",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "RPca8_JJR24": [
+   {
+    "id": "1207e01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ]
+ }
+}

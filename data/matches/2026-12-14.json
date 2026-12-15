@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-14",
+ "by": "claude-review-srt",
+ "episodes": {
+  "ljzCbovYDLs": [
+   {
+    "id": "1214h01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n08",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "2fh-sdAdogE": [
+   {
+    "id": "1214h04",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n13",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214h01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1214n08",
+    "sure": false,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1214n19",
+    "sure": true,
+    "segs": [
+     2
+    ]
+   }
+  ],
+  "P5kCCy5P7UM": [
+   {
+    "id": "1214h14",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n20",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "sfYXz9ncnQo": [
+   {
+    "id": "1214h03",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n06",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1214h04",
+    "sure": true,
+    "segs": [
+     2
+    ]
+   },
+   {
+    "id": "1214n13",
+    "sure": false,
+    "segs": [
+     2
+    ]
+   }
+  ],
+  "QYFVEvyeFdA": [
+   {
+    "id": "1214h01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n08",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n19",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ],
+  "j17bH-FRW_I": [],
+  "ELFxYigSd3k": [],
+  "LqXo1FuRPL4": [
+   {
+    "id": "1214h14",
+    "sure": false,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1214n20",
+    "sure": false,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "4vlJO7uQ7XI": [
+   {
+    "id": "1214h01",
+    "sure": true
+   },
+   {
+    "id": "1214n08",
+    "sure": true
+   }
+  ],
+  "h3l1x2r_kfY": [
+   {
+    "id": "1214h01",
+    "sure": true,
+    "segs": [
+     3
+    ]
+   },
+   {
+    "id": "1214n08",
+    "sure": false,
+    "segs": [
+     3
+    ]
+   },
+   {
+    "id": "1214h03",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1214n01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ]
+ }
+}

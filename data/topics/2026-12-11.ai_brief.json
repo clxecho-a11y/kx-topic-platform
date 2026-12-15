@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-11",
+ "kind": "ai_brief",
+ "doc_title": "2026-12-11_选题简报.pdf",
+ "doc_src": "7914ee59e12a",
+ "legend": "組別A/B/C（文件未定義）；各條列出適合的頻道，如A組方偉時間等、B組橫河評論等、C組大時局",
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "習近平赴邁阿密出席G20，第四次川習會",
+   "category": "美中關係",
+   "summary": "中方證實習近平出席邁阿密G20；川普稱會前延長美中貿易休戰，川習今年第四度見面。",
+   "angle": "特習第四次見面，北京和華盛頓各自要什麼。",
+   "title_ideas": [
+    "中國領導人據報道周日飛美國，預計和特朗普今年第四次見面，貿易戰要停火多久？"
+   ],
+   "suggest": "A組：方偉時間、新聞看點李沐陽；B組：橫河評論；C組：大時局",
+   "score": null,
+   "heat": "35家媒體／47條報道；X檢索278帖",
+   "risk": "會面日期與議程官方未公布，寫「預計」。",
+   "links": [
+    {
+     "t": "中央社：習近平赴邁阿密出席G20",
+     "u": "https://www.cna.com.tw/news/acn/202612110157.aspx"
+    },
+    {
+     "t": "澎湃：習近平出席G20",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34676048"
+    },
+    {
+     "t": "聯合早報：習近平G20",
+     "u": "https://www.zaobao.com.sg/news/china/story20261211-10140129"
+    }
+   ],
+   "keywords": [
+    "習近平",
+    "G20",
+    "邁阿密",
+    "川習會",
+    "特習會",
+    "貿易休戰",
+    "謝鋒",
+    "川普",
+    "特朗普"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "中央經濟工作會議定調2027：擴內需、就業優先",
+   "category": "中國經濟",
+   "summary": "會議12/9–10舉行，通稿把擴大內需和就業優先放突出位置，提到降準降息等工具。",
+   "angle": "用普通家庭的收入、找工作和房貸來對照會議口號。",
+   "title_ideas": [
+    "中國明年經濟怎麼過？官方把「找工作」放到最前面"
+   ],
+   "suggest": "A組：早安中國、方偉時間；B組：薇羽看世間",
+   "score": null,
+   "heat": "X檢索1036帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "聯合早報：中央經濟工作會議",
+     "u": "https://www.zaobao.com.sg/news/china/story20261210-10135791"
+    },
+    {
+     "t": "中央社：經濟工作會議",
+     "u": "https://www.cna.com.tw/news/acn/202612100351.aspx"
+    },
+    {
+     "t": "BBC中文：就業成最大關切",
+     "u": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad"
+    }
+   ],
+   "keywords": [
+    "中央經濟工作會議",
+    "經濟工作會議",
+    "擴內需",
+    "就業優先",
+    "降準降息",
+    "2027經濟",
+    "二十一大"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "梁傑財遇害續：川普致電習近平為家屬辦簽證",
+   "category": "華人社區",
+   "summary": "川普稱就梁傑財遇害與習近平通話，約14–15名家屬獲簽證赴美奔喪，並簽行政令推動未成年重犯按成年人起訴。",
+   "angle": "一樁命案牽出中美兩邊的制度對照。",
+   "title_ideas": [
+    "紐約華人廚師遇害，美國總統親自打電話給中國領導人"
+   ],
+   "suggest": "A組：方偉時間、早安中國；B組：珍Talk",
+   "score": null,
+   "heat": "X檢索197帖；LT視界單帖約386讚",
+   "risk": "「需習近平批准」是X帳號的說法，不能當事實寫。",
+   "links": [
+    {
+     "t": "路透：川普稱與習近平談梁傑財案",
+     "u": "https://www.reuters.com/world/us/trump-says-he-spoke-xi-about-killing-chinese-immigrant-chef-2026-12-10/"
+    },
+    {
+     "t": "南華早報：川普致電習近平加快簽證",
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3377665/trump-calls-xi-fast-tracks-visas-family-slain-chinese-chef-jacky-liang"
+    }
+   ],
+   "keywords": [
+    "梁傑財",
+    "梁杰財",
+    "Jacky Liang",
+    "川普習近平通話",
+    "奔喪",
+    "簽證",
+    "成年人起訴",
+    "梁案"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "打虎連發：劉洪建傳被查、朱昌杰被開除黨籍",
+   "category": "中國政局",
+   "summary": "網傳前雲南省委副書記劉洪建被調查（官方未通報）；新疆原副主席朱昌杰被開除黨籍；孟慶豐被查續議。",
+   "angle": "二十一大前的人事清洗地圖。",
+   "title_ideas": [
+    "中國又一批高官出事，昆明前一把手傳被帶走"
+   ],
+   "suggest": "A組：天亮論政、新聞看點李沐陽；B組：橫河評論；C組：大時局",
+   "score": null,
+   "heat": "劉洪建458帖；朱昌杰11帖；孟慶豐24帖",
+   "risk": "劉洪建一節只能寫「網傳」；12/7昆明信息港還報道他出席活動。",
+   "links": [
+    {
+     "t": "澎湃：朱昌杰被開除黨籍",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34677376"
+    },
+    {
+     "t": "X｜Edwin Chiang：劉洪建被調查",
+     "u": "https://x.com/EdwinHChiang/status/2131305300674421232"
+    },
+    {
+     "t": "X｜尚書：孟慶豐續議",
+     "u": "https://x.com/shangshu1111/status/2131193006791504332"
+    }
+   ],
+   "keywords": [
+    "劉洪建",
+    "朱昌杰",
+    "孟慶豐",
+    "打虎",
+    "雲南",
+    "昆明",
+    "公安部",
+    "落馬",
+    "二十一大"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "BBC臥底：花23萬為孩子買「鐵飯碗」是騙局",
+   "category": "中國社會",
+   "summary": "BBC中文臥底一年多，稱就業中介以國企鐵飯碗為誘餌騙畢業生，有家庭花約23萬人民幣買崗位。",
+   "angle": "從一個家庭的23萬元看青年就業困局。",
+   "title_ideas": [
+    "花23萬元給孩子買「鐵飯碗」，結果是騙局"
+   ],
+   "suggest": "A組：早安中國、老北京茶館；B組：薇羽看世間",
+   "score": null,
+   "heat": "X檢索26帖",
+   "risk": "BBC原文未打開，「數千人、上億元」寫作「據BBC調查」。",
+   "links": [
+    {
+     "t": "看中國：BBC臥底鐵飯碗騙局",
+     "u": "https://www.secretchina.com/news/gb/2026/12/11/1108684.html"
+    },
+    {
+     "t": "X｜李老師：BBC鐵飯碗調查",
+     "u": "https://x.com/whyyoutouzhele/status/2131323102508536036"
+    }
+   ],
+   "keywords": [
+    "鐵飯碗",
+    "BBC",
+    "臥底調查",
+    "國企",
+    "就業中介",
+    "買工作",
+    "畢業生",
+    "青年失業"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "吳克群、明道赴中國文聯大會，「罰再多都願意」",
+   "category": "台灣",
+   "summary": "台灣藝人吳克群、明道以代表身分出席中國文聯、作協大會，吳克群稱罰再多都願意，陸委會稱可能處置。",
+   "angle": "中共文藝統戰怎麼拉台灣藝人。",
+   "title_ideas": [
+    "台灣歌手去北京當「代表」，說罰多少都願意，台灣政府要處罰"
+   ],
+   "suggest": "A組：方偉時間、方菲時間；B組：珍Talk",
+   "score": null,
+   "heat": "X檢索22帖；單帖約166讚",
+   "risk": null,
+   "links": [
+    {
+     "t": "中央社：吳克群文聯大會",
+     "u": "https://www.cna.com.tw/news/aipl/202612110127.aspx"
+    },
+    {
+     "t": "X｜watchoutTW",
+     "u": "https://x.com/watchoutTW/status/2131328944263877110"
+    }
+   ],
+   "keywords": [
+    "吳克群",
+    "明道",
+    "文聯",
+    "作協",
+    "陸委會",
+    "卓榮泰",
+    "邱議瑩",
+    "統戰",
+    "罰再多我都願意"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "雙城論壇：上海市台辦正副主任未獲准來台",
+   "category": "台灣",
+   "summary": "台北上海雙城論壇12/16舉行，上海市台辦主任金梅、副主任李驍東未獲准，陸委會「不講理由」。",
+   "angle": "一場城市論壇背後的統戰與反統戰。",
+   "title_ideas": [
+    "上海官員來台北開會，管台灣事務的兩位官員被擋在門外"
+   ],
+   "suggest": "A組：方偉時間、靖遠開講",
+   "score": null,
+   "heat": "X檢索44帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "NOWnews：雙城論壇",
+     "u": "https://www.nownews.com/news/6899804"
+    },
+    {
+     "t": "聯合新聞網：雙城論壇",
+     "u": "https://udn.com/news/story/7331/9932643"
+    },
+    {
+     "t": "中央社：雙城論壇",
+     "u": "https://www.cna.com.tw/news/acn/202612110081.aspx"
+    }
+   ],
+   "keywords": [
+    "雙城論壇",
+    "上海市台辦",
+    "金梅",
+    "李驍東",
+    "陸委會",
+    "蔣萬安",
+    "盧山",
+    "國台辦"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "寧波北侖廠房大火近13小時，3死33傷",
+   "category": "中國社會",
+   "summary": "寧波北侖廠房起火，堆放珍珠棉等易燃物，延燒近13小時，3死33傷，涉事人員被控制。",
+   "angle": "又一場工廠大火，安全生產為何年年出事。",
+   "title_ideas": [
+    "浙江工廠大火燒了一整夜，3人罹難、30多人受傷"
+   ],
+   "suggest": "A組：早安中國、新聞看點李沐陽",
+   "score": null,
+   "heat": "澎湃、新華網等多家報道；X未單獨計數",
+   "risk": null,
+   "links": [
+    {
+     "t": "澎湃：寧波北侖廠房大火",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34675178"
+    },
+    {
+     "t": "新華網：寧波北侖火災",
+     "u": "https://www.xinhuanet.com/20261211/783fadc442fd41dea4108d9c3a51fb04/c.html"
+    },
+    {
+     "t": "自由時報：寧波廠房大火",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669955"
+    }
+   ],
+   "keywords": [
+    "寧波",
+    "北侖",
+    "寧波大火",
+    "珍珠棉",
+    "3死33傷",
+    "工廠大火",
+    "安全生產"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "DeepSeek擬以2500億美元估值在上海上市",
+   "category": "科技",
+   "summary": "路透稱DeepSeek考慮約2500億美元估值IPO，最快2月初遞件，最早2027年中掛牌。",
+   "angle": "中國AI拿什麼撐2500億美元。",
+   "title_ideas": [
+    "中國最火的AI公司要上市，身價喊到2500億美元"
+   ],
+   "suggest": "A組：方菲時間、真觀點；B組：薇羽看世間",
+   "score": null,
+   "heat": "X檢索1725帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "路透：DeepSeek擬IPO估值2500億美元",
+     "u": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+    },
+    {
+     "t": "TNW：DeepSeek 250bn IPO",
+     "u": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters"
+    }
+   ],
+   "keywords": [
+    "DeepSeek",
+    "深度求索",
+    "IPO",
+    "上市",
+    "2500億美元",
+    "估值",
+    "中國AI",
+    "上海上市"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "英偉達續：中企在美租算力繞過芯片禁令",
+   "category": "科技",
+   "summary": "中企尋求在美國租用英偉達芯片算力繞開出口管制；黃仁勳再赴眾院閉門作證的說法待核實。",
+   "angle": "芯片禁令的新漏洞。",
+   "title_ideas": [
+    "買不到美國AI芯片，中國公司改成「租」"
+   ],
+   "suggest": "A組：靖遠開講、天亮論政；B組：薇羽看世間",
+   "score": null,
+   "heat": "X檢索算力237帖、黃仁勳國會577帖",
+   "risk": "黃仁勳「承認判斷失當」等說法來自雷達匯總，寫前要核對原文。",
+   "links": [
+    {
+     "t": "中央社：中企租算力",
+     "u": "https://www.cna.com.tw/news/acn/202612110132.aspx"
+    }
+   ],
+   "keywords": [
+    "英偉達",
+    "輝達",
+    "黃仁勳",
+    "算力",
+    "芯片禁令",
+    "出口管制",
+    "租算力",
+    "Vera Rubin",
+    "閉門作證"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "政府關門倒數：參院表決眾院版臨時撥款",
+   "category": "美國",
+   "summary": "參院12/9未能推進自己的撥款包後，轉向眾院344–74通過的臨時撥款（延至3月中），今天11:45am程序表決。",
+   "angle": "中午投票結果出來後可當天追。",
+   "title_ideas": [
+    "美國政府今晚午夜會不會停擺？參議院中午投票"
+   ],
+   "suggest": "A組：新聞看點李沐陽；B組：橫河評論",
+   "score": null,
+   "heat": "X檢索1977帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "News Tribune：Senate turns to House",
+     "u": "https://www.newstribune.com/news/2026/dec/11/shutdown-risk-ebbs-as-senate-turns-to-house/"
+    },
+    {
+     "t": "The Hill：Senate set vote on shutdown",
+     "u": "https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/"
+    }
+   ],
+   "keywords": [
+    "政府關門",
+    "停擺",
+    "臨時撥款",
+    "參議院",
+    "眾議院",
+    "圖恩",
+    "撥款法案",
+    "午夜"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "12",
+   "title": "眾院213–208第四次通過伊朗戰爭權力決議",
+   "category": "美國",
+   "summary": "眾院以213比208通過決議，要求川普結束對伊朗軍事行動，4名共和黨人倒戈。",
+   "angle": "國會和總統的戰爭權力之爭。",
+   "title_ideas": [
+    "美國眾議院第四次投票叫特朗普停手伊朗戰爭"
+   ],
+   "suggest": "A組：天亮論政；C組：大時局",
+   "score": null,
+   "heat": "X檢索983帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "中央社：眾院伊朗決議",
+     "u": "https://www.cna.com.tw/news/aopl/202612110029.aspx"
+    },
+    {
+     "t": "聯合新聞網：眾院伊朗戰爭權力",
+     "u": "https://udn.com/news/story/6809/9933580"
+    }
+   ],
+   "keywords": [
+    "伊朗",
+    "戰爭權力",
+    "眾議院",
+    "213比208",
+    "川普",
+    "停手伊朗戰爭",
+    "決議"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "13",
+   "title": "白宮空白總統相框，範斯與魯比奧暗中較勁",
+   "category": "美國",
+   "summary": "白宮掛出空白總統相框引發接班聯想，Politico稱範斯與魯比奧「冷戰」。",
+   "angle": "MAGA接班人兩條路線。",
+   "title_ideas": [
+    "特朗普之後誰接班？副總統和國務卿暗中較勁"
+   ],
+   "suggest": "A組：真觀點；B組：珍Talk",
+   "score": null,
+   "heat": "3家媒體／5條報道",
+   "risk": "「明年初離職」指誰，寫前要核對自由時報原文。",
+   "links": [
+    {
+     "t": "Politico：Vance and Rubio's cold war",
+     "u": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652"
+    },
+    {
+     "t": "自由時報：白宮接班",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5669966"
+    }
+   ],
+   "keywords": [
+    "範斯",
+    "萬斯",
+    "魯比奧",
+    "盧比奧",
+    "接班",
+    "2028",
+    "空白相框",
+    "白宮"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "三、其他高爭議新聞",
+   "kind": "deep_dive",
+   "code": "14",
+   "title": "AI融資恐慌疊加聯準會加息，全球股市比特幣大跌",
+   "category": "財經",
+   "summary": "韓股收跌逾5%、比特幣跌近5%至約4.67萬美元，川普稱聯準會「在扼殺市場」。",
+   "angle": "AI泡沫和加息雙殺。",
+   "title_ideas": [
+    "全球股市和比特幣一起大跌，特朗普怪美聯儲"
+   ],
+   "suggest": "A組：方菲時間；B組：薇羽看世間",
+   "score": null,
+   "heat": "比特幣相關5905帖；沃什／加息1066帖",
+   "risk": "與科技安全事件的因果「原因未證實」。",
+   "links": [
+    {
+     "t": "CoinDesk：比特幣跌近5%",
+     "u": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+    },
+    {
+     "t": "韓聯社：韓股收跌",
+     "u": "https://en.yna.co.kr/view/AEN20261211005851320"
+    },
+    {
+     "t": "路透：加息顯示川普對聯準會影響力減弱",
+     "u": "https://www.reuters.com/business/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank-2026-12-10/"
+    }
+   ],
+   "keywords": [
+    "比特幣",
+    "韓股",
+    "KOSPI",
+    "聯準會",
+    "加息",
+    "沃什",
+    "AI泡沫",
+    "股市大跌",
+    "美聯儲"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "四、其他／科技",
+   "kind": "deep_dive",
+   "code": "15",
+   "title": "Anthropic更新風險報告，阿莫代批科技領袖不懂AI風險",
+   "category": "科技",
+   "summary": "Anthropic把「自動化AI研發」風險由「低」調為「不確定」，阿莫代批評科技領袖誤解AI風險。",
+   "angle": "AI失控風險從科幻變成公司公告。",
+   "title_ideas": [
+    "AI公司自己說：我們的AI會不會自己改進自己，已經說不準了"
+   ],
+   "suggest": "A組：真觀點；B組：中事解碼",
+   "score": null,
+   "heat": "4家媒體／9條報道；6家／8條",
+   "risk": "「Model 7」「延後預訓練」細節以Anthropic原文為準。",
+   "links": [
+    {
+     "t": "Anthropic：風險報告更新",
+     "u": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+     "t": "路透：阿莫代稱科技領袖誤解AI風險",
+     "u": "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+    }
+   ],
+   "keywords": [
+    "Anthropic",
+    "阿莫代",
+    "Amodei",
+    "AI風險",
+    "風險報告",
+    "自動化AI研發",
+    "黃仁勳",
+    "祖克柏",
+    "扎克伯格"
+   ]
+  },
+  {
+   "n": 16,
+   "section": "四、其他／科技",
+   "kind": "deep_dive",
+   "code": "16",
+   "title": "微軟緊急修補被利用的IIS零日漏洞",
+   "category": "科技",
+   "summary": "微軟在例行補丁日兩天後緊急發布IIS嚴重漏洞的帶外補丁，漏洞已遭攻擊。",
+   "angle": "可併入「中國黑客攻擊台灣三大政黨」一起講資安。",
+   "title_ideas": [
+    "微軟緊急修補正在被黑客利用的漏洞"
+   ],
+   "suggest": "A組：靖遠開講",
+   "score": null,
+   "heat": "路透、CyberScoop等報道；X未單獨計數",
+   "risk": "英國企業警示的發出機構未核實。",
+   "links": [
+    {
+     "t": "路透：微軟緊急修補遭攻擊漏洞",
+     "u": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+    },
+    {
+     "t": "CyberScoop：IIS緊急補丁",
+     "u": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/"
+    }
+   ],
+   "keywords": [
+    "微軟",
+    "IIS",
+    "零日漏洞",
+    "緊急補丁",
+    "資安",
+    "駭客",
+    "網頁伺服器",
+    "漏洞"
+   ]
+  }
+ ]
+}

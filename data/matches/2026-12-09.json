@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-09",
+ "by": "claude-review-srt",
+ "episodes": {
+  "Ajys33DbxD8": [],
+  "I5_cKiIIX7U": [
+   {
+    "id": "1208e07",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1208e01",
+    "sure": true,
+    "segs": [
+     3
+    ]
+   }
+  ],
+  "0xA-fA9IxW4": [
+   {
+    "id": "1208e01",
+    "sure": true,
+    "segs": [
+     1,
+     4
+    ]
+   }
+  ],
+  "jMGLBNW6Blg": [
+   {
+    "id": "1208e07",
+    "sure": true
+   }
+  ],
+  "kbknV91jVeg": [
+   {
+    "id": "1208e01",
+    "sure": true,
+    "segs": [
+     2
+    ]
+   }
+  ],
+  "YOUT-j9BJyA": [
+   {
+    "id": "1208e01",
+    "sure": true,
+    "segs": [
+     2
+    ]
+   }
+  ],
+  "WpoCMcp7FPc": [],
+  "w6sk8MCNbok": [
+   {
+    "id": "1208e01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   }
+  ],
+  "_j7oYnTE0e4": [],
+  "D30Ii2f2oEk": []
+ }
+}

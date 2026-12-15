@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-02",
+ "kind": "editor",
+ "doc_title": "12/2 選題",
+ "doc_src": "8b031440d25c",
+ "legend": null,
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "黃仁勳國會聽證要點與司法部傳票",
+   "category": "美國",
+   "summary": "議員轉述聽證要點：黃仁勳承認與黃樂有多次關係、頻說不記得；司法部向輝達發傳票。",
+   "angle": "聽證十點：承認與黃樂多次發生關係、稱與Megaspeed業務無關、刪除與川普的部分訊息、捐2500萬給白宮舞廳、H200獲批、萬斯致電董事會。",
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "芯片是否轉運中國、是否NVIDIA晶片，細節仍有爭議，等待筆錄確認。",
+   "links": [
+    {
+     "t": "美司法部向英偉達發出傳票",
+     "u": "https://news.creaders.net/china/2026/12/01/3074460.html"
+    },
+    {
+     "t": "黃仁勳11小時馬拉松約談反覆跳針這2句",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5660373"
+    },
+    {
+     "t": "美國會閉門約談黃仁勳！延至11小時才結束",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5660300"
+    },
+    {
+     "t": "眾議院外委會（黃仁勳案情披露）",
+     "u": "https://x.com/HouseForeign"
+    },
+    {
+     "t": "聽證要點整理貼文",
+     "u": "https://x.com/santoulang/status/2127974524654350485"
+    }
+   ],
+   "keywords": [
+    "黃仁勳",
+    "黃仁勲",
+    "輝達",
+    "英偉達",
+    "黃樂",
+    "聽證",
+    "司法部",
+    "傳票"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "中國公民金迪涉充當中國政府代理人",
+   "category": "美中關係",
+   "summary": "金迪9月在底特律機場被查，被指2022至2026年未申報為中國政府代理人，以北京智庫作掩護。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "USA_China_Talk 貼文",
+     "u": "https://x.com/USA_China_Talk/status/2128084260951347279?a=Bhgwc0_w-T_Q2vH_1Kc&s=20"
+    }
+   ],
+   "keywords": [
+    "金迪",
+    "代理人",
+    "中國情報",
+    "底特律",
+    "智庫",
+    "間諜",
+    "海關"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "習近平高規格接待金正恩",
+   "category": "國際",
+   "summary": "習近平夫婦盛大歡迎金正恩，提朝中關係「三個不會改變」，金與正首度列席。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "【禁聞】習近平高規格接待金正恩 專家析背後盤算",
+     "u": "https://www.ntdtv.com/b5/2026/12/01/a104155311.html"
+    },
+    {
+     "t": "習近平伉儷盛大歡迎金正恩 拋「三個不會改變」",
+     "u": "https://www.worldjournal.com/wj/story/121339/9915577"
+    },
+    {
+     "t": "G20川習會前 金正恩訪中為習近平添籌碼",
+     "u": "https://www.worldjournal.com/wj/story/121339/9915579"
+    },
+    {
+     "t": "習近平夫婦與金正恩夫婦中南海茶敘",
+     "u": "https://news.mingpao.com/ins/%e5%85%a9%e5%b2%b8/article/20261202/s00004/1796191875225/%e9%87%91%e6%ad%a3%e6%81%a9%e8%a8%aa%e8%8f%af-%e7%bf%92%e8%bf%91%e5%b9%b3%e5%a4%ab%e5%a9%a6%e8%88%87%e9%87%91%e6%ad%a3%e6%81%a9%e5%a4%ab%e5%a9%a6%e4%b8%ad%e5%8d%97%e6%b5%b7%e8%8c%b6%e6%95%98"
+    },
+    {
+     "t": "金與正首度列席金習峰會",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5660528"
+    },
+    {
+     "t": "北韓獲中俄撐腰 累積對美籌碼",
+     "u": "https://news.ltn.com.tw/news/world/paper/1780727"
+    }
+   ],
+   "keywords": [
+    "金正恩",
+    "訪華",
+    "金與正",
+    "朝中關係",
+    "三個不會改變",
+    "中南海",
+    "北韓",
+    "朝鮮",
+    "川習會"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "陳吉寧落馬與朱德誕辰座談會",
+   "category": "中國政局",
+   "summary": "陳吉寧落馬後，胡海峰陪同王滬寧現身；朱德誕辰140周年座談會七常委出席。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "老領導陳吉寧落馬 胡海峰陪同王滬寧現身",
+     "u": "https://www.epochtimes.com/gb/26/12/2/n14899192.htm"
+    },
+    {
+     "t": "紀念朱德誕辰140周年座談會，七常委出席",
+     "u": "https://politics.people.com.cn/n1/2026/1202/c1024-40843970.html?utm_source=chatgpt.com"
+    },
+    {
+     "t": "朱德誕辰座談會 紅二代齊聚、胡春華現身",
+     "u": "https://news.creaders.net/china/2026/12/01/3074353.html"
+    }
+   ],
+   "keywords": [
+    "陳吉寧",
+    "落馬",
+    "朱德",
+    "座談會",
+    "王滬寧",
+    "胡春華",
+    "七常委",
+    "紅二代"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "微短劇專項治理：AI漫劇大整頓",
+   "category": "中國社會",
+   "summary": "12月1日微短劇專項治理推進會召開，多地廣電部門與抖音、快手等平台負責人參加。",
+   "angle": null,
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": null,
+   "links": [
+    {
+     "t": "王巨派安貼文",
+     "u": "https://x.com/wangjupaian/status/2128011602414985583?a=V_MyPCZRmXKgkAFfhKk&s=20"
+    }
+   ],
+   "keywords": [
+    "AI漫劇",
+    "微短劇",
+    "專項治理",
+    "短劇",
+    "整頓",
+    "抖音",
+    "廣電",
+    "紅果"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "選題",
+   "kind": "headline_group",
+   "code": null,
+   "title": "沈曉明被查、王莉霞判無期",
+   "category": "中國政局",
+   "summary": "兩天兩名省部級高官：沈曉明官宣被查、王莉霞被判無期，判決都提到檢舉揭發他人。",
+   "angle": "被他們檢舉的是誰判決沒寫；沈曉明與陳吉寧都做過上海市委書記，有無關係官方沒說。",
+   "title_ideas": [],
+   "suggest": null,
+   "score": null,
+   "heat": null,
+   "risk": "兩人有沒有關係官方沒說，可以當問題提，不能當事實講。",
+   "links": [
+    {
+     "t": "轉述政經魯社長爆料：沈曉明被曝落馬",
+     "u": "https://twitter.com/reporterxiaowu/status/2127750353919873498"
+    },
+    {
+     "t": "Edwin Chiang：沈曉明被調查",
+     "u": "https://twitter.com/EdwinHChiang/status/2127676842836660426"
+    },
+    {
+     "t": "蔡慎坤：幾個月前給沈曉明卜過卦",
+     "u": "https://twitter.com/cskun1989/status/2127756924573909318"
+    },
+    {
+     "t": "杜文：王莉霞一審無期",
+     "u": "https://twitter.com/duwen2023/status/2128072677277532514"
+    },
+    {
+     "t": "1.44億的省長判無期",
+     "u": "https://twitter.com/EdwinHChiang/status/2128086788225011786"
+    },
+    {
+     "t": "內蒙前主席王莉霞被判無期 官方指其咬出他人",
+     "u": "https://www.epochtimes.com/b5/26/12/2/n14899454.htm"
+    }
+   ],
+   "keywords": [
+    "沈曉明",
+    "王莉霞",
+    "陳吉寧",
+    "落馬",
+    "無期",
+    "死緩",
+    "檢舉揭發",
+    "省委書記"
+   ]
+  }
+ ]
+}

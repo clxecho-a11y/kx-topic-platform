@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-11",
+ "by": "claude-review-srt",
+ "episodes": {
+  "MX76c9N9OCU": [
+   {"id": "1211b14", "sure": true}
+  ],
+  "Q5wdlE6saaw": [
+   {"id": "1211e01", "sure": true, "segs": [0]},
+   {"id": "1211e05", "sure": false, "segs": [0]},
+   {"id": "1211b06", "sure": true, "segs": [2]}
+  ],
+  "NC8oarIsf6w": [
+   {"id": "1211n12", "sure": true, "segs": [0]},
+   {"id": "1210e01", "sure": true, "segs": [0]},
+   {"id": "1211b03", "sure": true, "segs": [1]},
+   {"id": "1211e01", "sure": true, "segs": [1]},
+   {"id": "1211b13", "sure": false, "segs": [2]}
+  ],
+  "zqaHOoLQ48A": [
+   {"id": "1211b01", "sure": true},
+   {"id": "1211n09", "sure": true}
+  ],
+  "YD1BZaFYlOg": [
+   {"id": "1210e08", "sure": true, "segs": [0]},
+   {"id": "1211b02", "sure": true, "segs": [1]},
+   {"id": "1211n08", "sure": true, "segs": [1]},
+   {"id": "1210e05", "sure": true, "segs": [1]},
+   {"id": "1210e04", "sure": true, "segs": [2]}
+  ],
+  "rwsrckgceW0": [
+   {"id": "1210e05", "sure": true, "segs": [0]},
+   {"id": "1211b02", "sure": false, "segs": [0]},
+   {"id": "1211n08", "sure": false, "segs": [0]},
+   {"id": "1211b03", "sure": true, "segs": [1]},
+   {"id": "1211e01", "sure": true, "segs": [1]}
+  ],
+  "dNiAcVXVPzM": [
+   {"id": "1210e05", "sure": true, "segs": [0]},
+   {"id": "1211b13", "sure": false, "segs": [1]},
+   {"id": "1211n12", "sure": true, "segs": [2]},
+   {"id": "1210e01", "sure": true, "segs": [2]}
+  ],
+  "qz2TRrx9t84": [
+   {"id": "1211e06", "sure": true, "segs": [2]},
+   {"id": "1211n27", "sure": true, "segs": [2]}
+  ],
+  "bQE-JKCOG_w": [
+   {"id": "1211b03", "sure": true, "segs": [0]},
+   {"id": "1211e01", "sure": true, "segs": [0]},
+   {"id": "1210e08", "sure": true, "segs": [0]},
+   {"id": "1211n14", "sure": false, "segs": [0]},
+   {"id": "1211n12", "sure": false, "segs": [1]},
+   {"id": "1210e01", "sure": false, "segs": [1]}
+  ],
+  "kx_Ft3vQ7zI": [
+   {"id": "1210e07", "sure": false, "segs": [0]}
+  ]
+ }
+}

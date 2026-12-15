@@ -1,0 +1,526 @@
+{
+ "date": "2026-12-14",
+ "kind": "ai_heat",
+ "doc_title": "2026-12-14-全網熱度選題早報.docx",
+ "doc_src": "109107aafea7",
+ "legend": null,
+ "note": null,
+ "topics": [
+  {
+   "n": 1,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "習近平抵邁阿密G20，川普未接機",
+   "category": "美中關係",
+   "summary": "習近平抵邁阿密出席G20，特朗普未親自接機，白宮壓低習特會期待，當晚先見歐盟領導人。",
+   "angle": "接機規格對比北京APEC排場，看第四次習特會誰求誰；中歐同一場會面兩套說法；AI、核軍控對話卡在哪。",
+   "title_ideas": [
+    "沒有紅毯的邁阿密：習近平這次為何沒人接？",
+    "習特會前夜，白宮先給期待潑冷水"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 8.4",
+   "heat": "X中文24小時7,890條vs前24小時3,857（+105%）；英文13,845vs2,911（+376%）；競品TVB 31,996。",
+   "risk": "接機者身分、12/15設宴說法未證實；FT、NYT、WSJ、彭博只讀到標題，具體內容待核實正文。",
+   "links": [
+    {
+     "t": "BBC中文：習近平抵邁阿密",
+     "u": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/simp"
+    },
+    {
+     "t": "FT：AI對話停滯",
+     "u": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+    },
+    {
+     "t": "NYT：核軍控分歧",
+     "u": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html"
+    },
+    {
+     "t": "WSJ：各國領袖湧向佛州",
+     "u": "https://www.wsj.com/world/world-leaders-descend-on-trumps-florida-resorts-with-few-deals-lined-up-9f22d687"
+    },
+    {
+     "t": "彭博：習近平與歐盟領導人會談",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance"
+    },
+    {
+     "t": "FT：中歐會見",
+     "u": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e"
+    },
+    {
+     "t": "NYT：中歐貿易摩擦",
+     "u": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+    },
+    {
+     "t": "法廣：馮德萊恩科斯塔會見習近平",
+     "u": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261214-%E5%86%AF%E5%BE%B7%E8%8E%B1%E6%81%A9-%E7%A7%91%E6%96%AF%E5%A1%94%E4%BC%9A%E8%A7%81%E4%B9%A0%E8%BF%91%E5%B9%B3-%E5%91%BC%E5%90%81%E6%94%AF%E6%8C%81%E9%80%9A%E5%BE%80%E4%B9%8C%E5%85%8B%E5%85%B0%E5%92%8C%E5%B9%B3%E7%9A%84%E5%8F%AF%E4%BF%A1%E8%B7%AF%E5%BE%84"
+    }
+   ],
+   "keywords": [
+    "習近平",
+    "邁阿密",
+    "G20",
+    "習特會",
+    "川習會",
+    "川普",
+    "特朗普",
+    "接機"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "伊朗稱襲科威特美軍基地",
+   "category": "國際",
+   "summary": "伊朗稱以導彈無人機打擊科威特美軍基地，特朗普稱可能對伊朗轉入進攻並警告古巴。",
+   "angle": "海灣美軍基地成新靶子；G20主場變戰情室；戰事推高歐洲通脹。",
+   "title_ideas": [
+    "伊朗把戰火燒到科威特，特朗普：可能一次解決",
+    "G20開幕夜，白宮談的是戰爭"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 8.3",
+   "heat": "X「Iran Kuwait strike」2,786條vs189（+1374%）；代表帖瀏覽26萬。",
+   "risk": "打擊目標、彈藥數量、損失均為伊朗單方說法；搜索線只有單一中文來源；特朗普否決國防法案說法未核實。",
+   "links": [
+    {
+     "t": "文學城：伊朗襲科威特",
+     "u": "https://www.wenxuecity.com/news/2026/12/14/126866221.html"
+    },
+    {
+     "t": "WSJ：伊福下調德國增長預期",
+     "u": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c"
+    }
+   ],
+   "keywords": [
+    "伊朗",
+    "科威特",
+    "美軍基地",
+    "特朗普",
+    "川普",
+    "古巴",
+    "美伊戰爭",
+    "G20"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "甘肅會寧5.8級地震遇難逾60人",
+   "category": "中國社會",
+   "summary": "甘肅會寧5.8級地震，遇難升至60人以上，習近平在美國作指示，搜救遇嚴寒降雪。",
+   "angle": "5.8級為何死傷這麼重（房屋抗震、通報節奏）；寒冬安置與次生災害；領導人在海外遙控救災。",
+   "title_ideas": [
+    "5.8級為何死了60多人？會寧地震的追問",
+    "零下嚴寒中的搜救"
+   ],
+   "suggest": "推薦頻道 A、B",
+   "score": "綜合分 8.1",
+   "heat": "X中文「地震+會寧/西吉/甘肅」1,604條vs6；英文3,718vs0。",
+   "risk": "遇難人數各家不一（新華37+2、BBC中文61、NYT 62），以官方最新通報為準；民間視頻倒塌地點未核實。",
+   "links": [
+    {
+     "t": "新華網：習近平對地震作指示",
+     "u": "https://www.news.cn/politics/leaders/20261214/0590471b05a544ada5c9aa02f7cecee6/c.html"
+    },
+    {
+     "t": "BBC中文：會寧地震61死",
+     "u": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/simp"
+    },
+    {
+     "t": "NYT：中國甘肅地震至少62死",
+     "u": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+    }
+   ],
+   "keywords": [
+    "會寧",
+    "甘肅地震",
+    "5.8級",
+    "地震",
+    "土坯房",
+    "西吉",
+    "遇難",
+    "白銀"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "梁傑財案擴散：特朗普謝習放家屬",
+   "category": "華人社區",
+   "summary": "特朗普在G20感謝習近平放梁傑財家屬出境，休斯頓亞裔持槍集會，倫敦萬人遊行，抖音封聲援直播。",
+   "angle": "一條人命如何變成中美元首間的人情籌碼；華人從悼念走向持槍自衛；北京為何既放家屬又封聲援直播。",
+   "title_ideas": [
+    "特朗普謝習近平：梁傑財案成了外交籌碼？",
+    "從紐約到休斯頓，華人拿起了槍"
+   ],
+   "suggest": "推薦頻道 A、B",
+   "score": "綜合分 7.4",
+   "heat": "X「梁傑財/Jacky Liang」24小時127,637條vs156,400（-18%，高位回落）；休斯頓集會+375%。",
+   "risk": "約14名家屬為福克斯轉述；鄭爽現身遊行、抖音封直播未獨立證實；嫌犯為未成年人，只用已披露內容。",
+   "links": [
+    {
+     "t": "大紀元：梁傑財案",
+     "u": "https://www.epochtimes.com/b5/26/12/14/n14906426.htm"
+    },
+    {
+     "t": "新唐人：梁傑財案",
+     "u": "https://www.ntdtv.com/b5/2026/12/14/a104158997.html"
+    },
+    {
+     "t": "看中國：梁傑財案",
+     "u": "https://www.secretchina.com/news/gb/2026/12/14/1108793.html"
+    },
+    {
+     "t": "財新：倫敦遊行圖集",
+     "u": "https://photos.caixin.com/2026-12-14/102515188.html"
+    },
+    {
+     "t": "聯合新聞網：梁傑財案",
+     "u": "https://udn.com/news/story/7332/9939629"
+    }
+   ],
+   "keywords": [
+    "梁傑財",
+    "Jacky Liang",
+    "休斯頓",
+    "持槍",
+    "布魯克林",
+    "家屬",
+    "抖音",
+    "習近平"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "Meta旗下三大平台全線當機",
+   "category": "科技",
+   "summary": "Instagram、Facebook、WhatsApp在多國同時無法使用，Downdetector報障激增。",
+   "angle": "一次當機暴露社交平台壟斷風險；海外華人依賴WhatsApp的通訊脆弱性。",
+   "title_ideas": [
+    "全球三十億人同時斷線：Meta怎麼了？"
+   ],
+   "suggest": "推薦頻道 D、B",
+   "score": "綜合分 6.3",
+   "heat": "X相關關鍵詞83,889條vs2,576（+3157%），近4小時約2,474條/小時。",
+   "risk": "未見Meta官方說明；「例行維護」為個別賬號說法；三十億人須核實用戶規模口徑後才可用。",
+   "links": [],
+   "keywords": [
+    "Meta",
+    "當機",
+    "Instagram",
+    "WhatsApp",
+    "Facebook",
+    "宕機",
+    "斷線",
+    "臉書"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "以色列啟動10·7調查並限期哈馬斯",
+   "category": "國際",
+   "summary": "以色列新總理艾森科特下令調查10·7安全失敗，並承諾限期摧毀或解除哈馬斯武裝。",
+   "angle": "以色列換帥後的路線轉向；加沙停火與哈馬斯解除武裝時間表。",
+   "title_ideas": [
+    "內塔尼亞胡時代的清算開始了？"
+   ],
+   "suggest": "推薦頻道 C",
+   "score": "綜合分 5.4",
+   "heat": "X「Eisenkot Hamas」943條vs764（+23%）；NYT、彭博、FT、法廣均有報道。",
+   "risk": "期限說法不一（法廣18個月內、轉述一年內）待核實；調查委員會組成待補；僅標題層面。",
+   "links": [
+    {
+     "t": "NYT：10·7調查",
+     "u": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+    },
+    {
+     "t": "彭博：艾森科特下令調查",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-14/eisenkot-orders-oct-7-probe-in-step-to-reverse-netanyahu-agenda"
+    },
+    {
+     "t": "FT：以色列10·7調查",
+     "u": "https://www.ft.com/content/685f636a-68dd-4207-8f8d-432f89b419d0"
+    },
+    {
+     "t": "法廣：以新政府承諾摧毀哈馬斯武裝",
+     "u": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261214-%E4%BB%A5%E6%96%B0%E6%94%BF%E5%BA%9C%E6%89%BF%E8%AF%BA18%E4%B8%AA%E6%9C%88%E5%86%85%E6%91%A7%E6%AF%81%E6%88%96%E8%A7%A3%E9%99%A4%E5%93%88%E9%A9%AC%E6%96%AF%E6%AD%A6%E8%A3%85%EF%BC%8C%E5%85%AB%E5%9B%BD%E6%95%A6%E4%BF%83%E4%BB%A5%E6%96%B9%E9%81%B5%E5%AE%88%E5%8A%A0%E6%B2%99%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE"
+    }
+   ],
+   "keywords": [
+    "以色列",
+    "艾森科特",
+    "10·7",
+    "哈馬斯",
+    "內塔尼亞胡",
+    "加沙",
+    "解除武裝",
+    "調查"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "AI債務破2000億美元，OpenAI IPO升溫",
+   "category": "財經",
+   "summary": "芯片抵押AI債務破2000億美元，OpenAI上市預期升溫，亞洲芯片股重挫。",
+   "angle": "AI泡沫的債務化風險；錢從哪來、風險在哪。",
+   "title_ideas": [
+    "2000億美元的AI債：泡沫還是新基建？"
+   ],
+   "suggest": "推薦頻道 D、C",
+   "score": "綜合分 5.4",
+   "heat": "FT、彭博、新唐人有報道；X討論量待補。",
+   "risk": "FT、彭博僅標題層面，金額和公司細節待核實正文；不作漲跌預測。",
+   "links": [
+    {
+     "t": "FT：AI債務",
+     "u": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
+    },
+    {
+     "t": "彭博：華爾街盯上OpenAI IPO",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-eyes-openai-ipo-after-us-listings-hit-258-billion-record"
+    },
+    {
+     "t": "彭博：Anthropic股價下跌",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model"
+    },
+    {
+     "t": "新唐人：AI與芯片股",
+     "u": "https://www.ntdtv.com/b5/2026/12/14/a104158994.html"
+    }
+   ],
+   "keywords": [
+    "AI債務",
+    "OpenAI",
+    "IPO",
+    "AI泡沫",
+    "芯片股",
+    "Anthropic",
+    "2000億",
+    "估值"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "普京稱薩爾馬特導彈進入戰鬥值班",
+   "category": "國際",
+   "summary": "G20前夕普京宣布薩爾馬特洲際導彈戰鬥值班，同時拉夫羅夫赴邁阿密出席峰會。",
+   "angle": "俄羅斯一手外交、一手核威懾。",
+   "title_ideas": [
+    "拉夫羅夫到邁阿密，普京亮出撒旦2"
+   ],
+   "suggest": "推薦頻道 C",
+   "score": "綜合分 5.3",
+   "heat": "X「Sarmat+Putin」1,188條vs280（+324%）；代表帖瀏覽46,371。",
+   "risk": "出自普京講話轉述，未讀到俄方原文，具體內容未經證實。",
+   "links": [],
+   "keywords": [
+    "普京",
+    "普丁",
+    "薩爾馬特",
+    "撒旦2",
+    "洲際導彈",
+    "拉夫羅夫",
+    "核威懾",
+    "俄羅斯"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "微軟全球服務中斷波及印度機場",
+   "category": "科技",
+   "summary": "微軟全球服務中斷，官方稱已修復，但印度多地機場值機和航班受影響；可與Meta當機合併。",
+   "angle": "美國科技巨頭單點故障拖垮全球交通，談關鍵基礎設施依賴風險；可與Meta當機合併。",
+   "title_ideas": [
+    "一夜兩場大當機：Meta和微軟暴露了什麼？"
+   ],
+   "suggest": "推薦頻道 D、B",
+   "score": "綜合分 5.3",
+   "heat": "X「Microsoft outage」24小時15,873條vs285（+5469%），高峰約6:15。",
+   "risk": "官方已修復為X線轉述；宕機原因和影響範圍未經證實。",
+   "links": [],
+   "keywords": [
+    "微軟",
+    "Microsoft",
+    "宕機",
+    "當機",
+    "印度機場",
+    "Azure",
+    "服務中斷",
+    "單點故障"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "熱度排行",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "假日本人賬號攻擊高市早苗露餡",
+   "category": "國際",
+   "summary": "自稱日本人的X賬號攻擊高市早苗，卻把名字拼成中文拼音Gaoshi Zaomiao，被疑為網軍。",
+   "angle": "一個拼音暴露的網軍，看對日認知戰。",
+   "title_ideas": [
+    "Gaoshi Zaomiao：一個拼音出賣的網軍"
+   ],
+   "suggest": "推薦頻道 A、C",
+   "score": "綜合分 5.2",
+   "heat": "X相關關鍵詞593條vs0（新出現）；代表帖瀏覽158,528。",
+   "risk": "賬號是否為中國背景屬推斷，未經證實。",
+   "links": [],
+   "keywords": [
+    "高市早苗",
+    "Gaoshi Zaomiao",
+    "網軍",
+    "認知戰",
+    "假日本人",
+    "拼音",
+    "大外宣",
+    "日本首相"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "河南養殖戶因豬價低打死數百頭小豬",
+   "category": "中國社會",
+   "summary": "河南養殖戶因豬價低迷打死數百頭小豬，單帖瀏覽108,792。",
+   "angle": "豬周期下的農民絕望。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 B",
+   "score": "4.7",
+   "heat": "單帖瀏覽108,792。",
+   "risk": "事件時間地點未經證實。",
+   "links": [],
+   "keywords": [
+    "豬價",
+    "養殖戶",
+    "小豬",
+    "河南",
+    "豬周期",
+    "打死小豬",
+    "農民"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "消費稅徵收環節後移，稅改促消費",
+   "category": "中國經濟",
+   "summary": "2027年起汽車、珠寶等消費稅改在零售環節徵收，新華網與彭博報道。",
+   "angle": "全國性政策，稅改促消費。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 B、C",
+   "score": "4.5",
+   "heat": "X無討論數據。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "消費稅",
+    "稅改",
+    "零售環節",
+    "促消費",
+    "汽車",
+    "珠寶",
+    "2027"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "真主黨支持者封鎖貝魯特機場路",
+   "category": "國際",
+   "summary": "真主黨支持者封鎖貝魯特機場路、在黎巴嫩央行插旗（補掃新增）。",
+   "angle": "伊朗代理人在黎巴嫩逼宮。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 C",
+   "score": "4.4",
+   "heat": "X 224條（+1079%）；兩帖約1.6萬瀏覽。",
+   "risk": "規模和央行是否被控制未經證實。",
+   "links": [],
+   "keywords": [
+    "真主黨",
+    "貝魯特",
+    "黎巴嫩",
+    "央行",
+    "機場路",
+    "伊朗代理人"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "BBC紀錄片《上岸》持續發酵",
+   "category": "中國社會",
+   "summary": "BBC紀錄片《上岸：千萬中國畢業生求職記》持續發酵，熱度降溫但青年就業有情緒。",
+   "angle": "青年就業話題有情緒。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 B",
+   "score": "4.3",
+   "heat": "熱度-25%；單帖瀏覽155,869。",
+   "risk": null,
+   "links": [],
+   "keywords": [
+    "上岸",
+    "BBC紀錄片",
+    "畢業生",
+    "求職",
+    "青年就業",
+    "千萬畢業生"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "附錄",
+   "kind": "deep_dive",
+   "code": null,
+   "title": "洛斯阿拉莫斯實驗室用中國製3D打印機",
+   "category": "美中關係",
+   "summary": "福克斯獨家稱洛斯阿拉莫斯核武實驗室使用中國製3D打印機（補掃新增）。",
+   "angle": "中美科技安全題，午間可再看。",
+   "title_ideas": [],
+   "suggest": "推薦頻道 A、D",
+   "score": "3.9",
+   "heat": "11條、瀏覽1,083，熱度未起。",
+   "risk": "數據外傳風險未經證實。",
+   "links": [],
+   "keywords": [
+    "洛斯阿拉莫斯",
+    "核武實驗室",
+    "3D打印機",
+    "中國製",
+    "福克斯",
+    "科技安全"
+   ]
+  }
+ ]
+}
