@@ -487,15 +487,6 @@ details.tv .olist{margin-top:4px}
 .tdes>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;font-size:13.5px;line-height:1.65;color:var(--ink2)}
 .tdes b{color:var(--ink);font-weight:700}
 .card.lav.rep h3,.card.butter.rep h3{font-size:15.5px;line-height:1.5}
-.card.arch{padding:8px}
-.r-arch{grid-template-columns:58px 84px 170px minmax(0,1fr) 84px;font-size:13.5px;color:var(--ink2)}
-.r-arch .ad b{display:block;font-size:15px;font-weight:800;color:var(--ink);line-height:1.2}
-.r-arch .ad small,.r-arch .at small{display:block;font-size:11.5px;color:var(--mute)}
-.r-arch .an b{font-size:17px;font-weight:800;color:var(--ink)}
-.r-arch .at{font-weight:700;color:var(--ink);min-width:0}
-.r-arch .at small{font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.r-arch .ap{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.55;font-size:13px}
-.r-arch.on{background:var(--soft)}
 
 .box.glass b{display:block;font-size:11.5px;color:var(--mute);font-weight:700}
 .more-row{display:flex;justify-content:center;margin-top:12px}
@@ -561,7 +552,6 @@ table.nd td .cell .tt{max-width:250px}
   .hero .val{font-size:44px}
   .chit{grid-template-columns:minmax(0,1fr)}.chit dl div{grid-template-columns:minmax(0,1fr);gap:0}
   .cmp{grid-template-columns:minmax(0,1fr)}.tdes>div{grid-template-columns:minmax(0,1fr);gap:0}
-  .r-arch{grid-template-columns:52px minmax(0,1fr) auto;gap:4px 12px}.r-arch .at{display:none}.r-arch .ap{grid-column:1/-1;order:5}.r-arch .an{font-size:12.5px}
   .segrow{grid-template-columns:minmax(0,1fr) 64px 40px}
   th.wrap,td.wrap{min-width:200px}td.wrap.wide{min-width:260px}
   .adv{grid-template-columns:minmax(0,1fr)}

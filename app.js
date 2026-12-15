@@ -529,10 +529,7 @@ function vReports() {
     ${r.scope ? `<p class="note scope"><b>怎麼算爆款</b>${esc(r.scope)}</p>` : ''}</section>
   <section class="card mt"><div class="h"><h2>爆款拆解</h2><span class="hint">按我方頻道看：對應的競品這一期紅了什麼、我方同期做了什麼、差在哪${S.ch ? `・只看${esc(chName(S.ch))}` : ''}</span></div>${compBody(r)}</section>
   ${compIdeas(r)}${compWriting(r)}
-  ${cav.length ? `<details class="tv"><summary>這份報告的限制（${cav.length}）</summary><ul class="olist dot">${cav.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}
-  <h2 class="sec">歷期競品拆解 <small>一週兩次，共 ${ds.length} 期・點一期看完整內容；頁面最上面的日期列和鍵盤 ← → 也可以換期</small></h2>
-  <section class="card arch"><div class="rows">${[...ds].reverse().map(x => { const q = REPD.competitor[x], t = hitTop(q), n = (q.hits || []).length, on = x === d;
-    return `<button type="button" class="row r-arch${on ? ' on' : ''}" data-go="cd=${x}"${on ? ' aria-current="true"' : ''}><span class="ad"><b>${md(x)}</b><small>${wk(x)}</small></span><span class="an"><b class="num">${n}</b> 支爆款</span><span class="at">${t ? `最高 ${(+t.mult).toFixed(2)} 倍<small>${esc(t.who || '')}</small>` : '—'}</span><span class="ap">${esc(q.points?.[0]?.text || '')}</span><span class="c">${on ? '<span class="chip dark">正在看</span>' : '<span class="chip line">看這一期</span>'}</span></button>`; }).join('')}</div></section>`;
+  ${cav.length ? `<details class="tv"><summary>這份報告的限制（${cav.length}）</summary><ul class="olist dot">${cav.map(x => `<li>${esc(x)}</li>`).join('')}</ul></details>` : ''}`;
 }
 
 /* ---------- 彈出視窗 ---------- */
