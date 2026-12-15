@@ -5,7 +5,7 @@
 網頁：https://clxecho-a11y.github.io/kx-topic-platform/
 
 - 純靜態網頁（`index.html`、`style.css`、`app.js`），資料在 `data/data.json`。
-- 資料每天更新一次，做法見 `docs/每日更新流程.md`。
+- 資料每天更新兩次（美東時間晚上 11 點、上午 11 點半），做法見 `docs/每日更新流程.md`。
 - 這個程式庫和網頁都是公開的，不放任何人的姓名、電郵、公司內部文件的連結。
 
 在本機看：
