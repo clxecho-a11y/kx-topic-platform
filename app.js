@@ -744,7 +744,7 @@ function render(soft) {
   $$('#nav a').forEach(a => { const on = a.dataset.tab === S.tab; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   placeInd();
   $('#title').textContent = TABS[S.tab].t; $('#subtitle').textContent = subtitle();
-  document.title = `${TABS[S.tab].t}｜選題追蹤平台`;
+  document.title = '選題追蹤平台'; // 瀏覽器分頁上的名字固定，不跟著分頁變（主管 2026-12-15 決定）
   $('#ch').value = S.ch;
   renderDates();
   const main = $('#main');
