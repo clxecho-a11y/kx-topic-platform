@@ -47,12 +47,12 @@ const SRC = {
   ai_brief: { s: 'AI 簡報', tile: 'mint', long: 'AI 選題簡報' },
 };
 const TABS = {
-  overview: { t: '總覽', dated: true },
+  overview: { t: '平台總覽', dated: true },
   topics: { t: '每日選題', dated: true },
   programs: { t: '頻道節目', dated: true },
   nextday: { t: '次日追蹤', dated: true },
   performance: { t: '選題成效', dated: true },
-  packaging: { t: '換標題縮圖', dated: true },
+  packaging: { t: '縮圖標題', dated: true },
   reports: { t: '競品拆解', dated: false, issues: true },
 };
 const DEF = { tab: 'overview', d: '', ch: '', src: '', st: '', q: '', range: '14', sort: 'ch', nd: 'next', o: '', cd: '', more: '' };
@@ -179,7 +179,7 @@ function nearest(d, pred) {
 }
 const jump = (d, label) => (d ? `<div><button type="button" class="btn ghost" data-go="d=${d}">${label} ${md(d)}（${wk(d)}）${ICON.arrow}</button></div>` : '');
 
-/* ---------- 分頁：總覽 ---------- */
+/* ---------- 分頁：平台總覽 ---------- */
 function vOverview() {
   const d = S.d, day = DAY[d], es = epsOn(d);
   const ts = topicsOn(d).filter(t => t.tier !== 'excluded');
@@ -328,7 +328,7 @@ function vPerformance() {
   <div class="foot-note"><b>怎麼讀這一頁</b>：比值＝節目判定時的觀看數 ÷ 這個頻道自己近期的基準，1.00 代表和平常一樣，0.90 以上算正常、0.70 以下算偏低。「對到選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核過；沒有字幕的節目只看得到標題，所以是下限。樣本只有 ${es.length} 集，數字差一點不代表有因果關係。</div>`;
 }
 
-/* ---------- 分頁：換標題縮圖 ---------- */
+/* ---------- 分頁：縮圖標題（換標題、換縮圖的紀錄） ---------- */
 const KIND = { title: ['標題', 'sky'], thumb: ['縮圖', 'lav'], ab: ['A/B', 'butter'] };
 function stepsHtml(e) {
   return `<div class="steps">${e.timeline.map(ev => { const k = KIND[ev.kind] || [ev.kind, '']; return `<div class="step"><time>${mdhm(ev.t, e.date)}</time><div><div class="what"><span class="chip ${k[1]}">${esc(k[0])}</span><b>${esc(ev.label || '')}</b>${ev.inferred ? '<span class="chip dash">推測</span>' : ''}${ev.ctr_b || ev.ctr_a ? `<span class="small muted">點擊率 ${esc(ev.ctr_b || '—')}<span class="arrow">→</span>${esc(ev.ctr_a || '還沒有讀數')}</span>` : ''}</div>${ev.before || ev.after ? diffHtml(ev.before, ev.after) : ''}</div></div>`; }).join('')}</div>`;
