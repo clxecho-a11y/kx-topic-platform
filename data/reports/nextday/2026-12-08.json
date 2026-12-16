@@ -7,22 +7,22 @@
  "points": [
   {
    "tone": "watch",
-   "text": "前一天 10 支主節目：正常 4 支、流量一般 4 支、異常 2 支。需要頻道經理先看異常和流量一般的節目。"
+   "text": "前一天 10 支主節目：流量正常 4 支、流量一般 4 支、流量偏低 2 支。需要頻道經理先看流量偏低和流量一般的節目。"
   },
   {
    "tone": "good",
-   "text": "方偉時間、天亮論政下播後複查轉為正常，早安中國仍流量一般。"
+   "text": "方偉時間、天亮論政下播後複查轉為流量正常，早安中國仍流量一般。"
   },
   {
    "tone": "bad",
-   "text": "靖遠開講、真觀點仍異常；改動時間都未知，措施效果無法判定。"
+   "text": "靖遠開講、真觀點仍流量偏低；改動時間都未知，措施效果無法判定。"
   }
  ],
  "programs": [
   {
    "ch": "dayu",
    "ratio": 1.79,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "3.3",
@@ -38,7 +38,7 @@
    "same_age_24h": "",
    "age_now": "0.77",
    "ctr": "13.0%",
-   "note": "直播，改標題並測試；下播後複查 0.9，改判正常",
+   "note": "直播，改標題並測試；下播後複查 0.9，改判流量正常",
    "manager_note": ""
   },
   {
@@ -55,7 +55,7 @@
   {
    "ch": "zhenguandian",
    "ratio": 0.3,
-   "verdict": "異常（28 天）",
+   "verdict": "流量偏低（28 天）",
    "tone": "bad",
    "same_age_24h": "",
    "age_now": "0.5",
@@ -66,7 +66,7 @@
   {
    "ch": "jingyuan",
    "ratio": 0.29,
-   "verdict": "異常",
+   "verdict": "流量偏低",
    "tone": "bad",
    "same_age_24h": "",
    "age_now": "0.31",
@@ -82,13 +82,13 @@
    "same_age_24h": "",
    "age_now": "0.77",
    "ctr": "12.3%",
-   "note": "直播，改標題並測試；下播後複查 1.12，改判正常",
+   "note": "直播，改標題並測試；下播後複查 1.12，改判流量正常",
    "manager_note": ""
   },
   {
    "ch": "xinwen",
    "ratio": 1,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "0.84",
@@ -99,7 +99,7 @@
   {
    "ch": "fangfei",
    "ratio": 1.02,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "0.77",
@@ -110,7 +110,7 @@
   {
    "ch": "weiyu",
    "ratio": 2.37,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "4.49",

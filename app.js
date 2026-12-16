@@ -216,7 +216,7 @@ function vOverview() {
   ${es.length ? `<div class="eps stagger">${es.map(epCard).join('')}</div>` : empty('這天還沒有節目資料', '監測資料只收各頻道的主節目。', jump(nearest(d, x => x.eps > 0), '最近有節目的一天'))}
   <div class="grid g-2e mt2">
     <section class="card"><div class="h"><h2>每天的選題：採用了多少</h2><span class="hint">單位：個選題・點柱子跳到那一天</span></div><div class="legend"><span><i style="background:var(--blue)"></i>已採用</span><span><i style="background:var(--rest)"></i>未採用</span></div><div class="viz" id="c-topics"></div>${tableView(['日期', '選題', '已採用', '採用率'], DATA.days.map(x => [md(x.date), x.topics, x.used, x.topics ? pct(x.used, x.topics) + '%' : '—']))}</section>
-    <section class="card"><div class="h"><h2>每天的節目：流量判定</h2><span class="hint">單位：集・每個頻道只和自己的基準比</span></div><div class="legend"><span><i style="background:var(--good)"></i>流量正常</span><span><i style="background:var(--warn)"></i>流量一般</span><span><i style="background:var(--bad)"></i>流量偏低</span><span><i style="background:var(--rest)"></i>未判定</span></div><div class="viz" id="c-verdict"></div>${tableView(['日期', '正常', '流量一般', '偏低', '未判定'], DATA.days.map(x => [md(x.date), x.v.ok, x.v.watch, x.v.low, x.v.na]))}</section>
+    <section class="card"><div class="h"><h2>每天的節目：流量判定</h2><span class="hint">單位：集・每個頻道只和自己的基準比</span></div><div class="legend"><span><i style="background:var(--good)"></i>流量正常</span><span><i style="background:var(--warn)"></i>流量一般</span><span><i style="background:var(--bad)"></i>流量偏低</span><span><i style="background:var(--rest)"></i>未判定</span></div><div class="viz" id="c-verdict"></div>${tableView(['日期', '流量正常', '流量一般', '流量偏低', '未判定'], DATA.days.map(x => [md(x.date), x.v.ok, x.v.watch, x.v.low, x.v.na]))}</section>
   </div>
   ${HOWTO}`;
 }
@@ -327,7 +327,7 @@ function vPerformance() {
     <section class="card"><div class="h"><h2>各頻道</h2><span class="hint">每個頻道只和自己比</span></div><div class="tbl-wrap"><table><thead><tr><th>頻道</th><th>節目</th><th>對到選題</th><th>流量判定</th><th>對到選題時</th><th>沒對到時</th></tr></thead><tbody>${chs.map(x => `<tr class="tap" data-go="ch=${esc(x.c.key)}" tabindex="0"><td><span class="cell">${ava(x.c.key)}<b>${esc(x.c.name)}</b></span></td><td>${x.n}</td><td>${x.m}</td><td><span style="display:inline-block;width:80px">${vbar(x.v)}</span></td><td>${ratio(x.rm)}</td><td>${ratio(x.ro)}</td></tr>`).join('')}</tbody></table></div></section>
     <section class="card"><div class="h"><h2>評分高但沒人做的題</h2><span class="hint">AI 報告給了分數、目前沒有節目對上</span></div>${missed.length ? `<div class="rows">${missed.map(t => `<button type="button" class="row" style="grid-template-columns:40px minmax(0,1fr) auto" data-topic="${esc(t.id)}"><span class="tile ${SRC[t.src]?.tile || 'soft'}">${esc((SRC[t.src]?.s || '').replace('AI ', ''))}</span><span style="min-width:0"><span class="t" style="display:block">${esc(t.title)}</span><span class="s" style="display:block">${md(t.date)}・${esc(t.cat)}</span></span><span class="chip line num">${esc(t.score)}</span></button>`).join('')}</div>` : empty('沒有', '這段期間有評分的選題都有節目做了，或文件沒有給評分。')}</section>
   </div>
-  <div class="foot-note"><b>怎麼讀這一頁</b>：比值＝節目判定時的觀看數 ÷ 這個頻道自己近期的基準，1.00 代表和平常一樣，0.90 以上算正常、0.70 以下算偏低。「對到選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核過；沒有字幕的節目只看得到標題，所以是下限。樣本只有 ${es.length} 集，數字差一點不代表有因果關係。</div>`;
+  <div class="foot-note"><b>怎麼讀這一頁</b>：比值＝節目判定時的觀看數 ÷ 這個頻道自己近期的基準，1.00 代表和平常一樣，0.90 以上算流量正常、0.70 到 0.90 之間算流量一般、0.70 以下算流量偏低。「對到選題」是拿成效回顧裡用字幕核對的題材（沒有回顧的日子用節目標題）去比對當天和前一天的選題，逐天覆核過；沒有字幕的節目只看得到標題，所以是下限。樣本只有 ${es.length} 集，數字差一點不代表有因果關係。</div>`;
 }
 
 /* ---------- 分頁：縮圖標題（換標題、換縮圖的紀錄） ---------- */
@@ -359,7 +359,7 @@ const REPD = { review: {}, nextday: {}, brief: {}, competitor: {} };
 const REPN = { review: '選題成效回顧', nextday: '節目隔天追蹤報告', brief: '當日流量報告', competitor: '競品內容與選題拆解' };
 const TONE = { good: 'ok', bad: 'low', watch: 'watch', info: 'na' };
 const pts = (list, max = 5) => (list?.length ? `<ul class="pts">${list.slice(0, max).map(p => `<li class="${TONE[p.tone] ? p.tone : 'info'}"><i>${ICON[TONE[p.tone] || 'na']}</i><span>${esc(p.text)}</span></li>`).join('')}</ul>` : '');
-const tonePill = p => { const v = String(p.verdict || '—'); return `<span class="st ${TONE[p.tone] || 'na'}" title="${esc(v)}">${ICON[TONE[p.tone] || 'na']}${esc(v.length > 9 ? v.slice(0, 8) + '…' : v)}</span>`; };
+const tonePill = p => { const v = String(p.verdict || '—'); return `<span class="st ${TONE[p.tone] || 'na'}" title="${esc(v)}">${ICON[TONE[p.tone] || 'na']}${esc(v.length > 12 ? v.slice(0, 11) + '…' : v)}</span>`; };
 const extras = p => (p.extra?.length ? `<small>${p.extra.slice(0, 4).map(x => esc(x.k) + ' ' + esc(x.v)).join('・')}</small>` : '');
 const names = keys => (keys || []).map(chName).join('、');
 function repHead(kind, r, sub = '') {

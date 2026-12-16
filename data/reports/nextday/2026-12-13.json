@@ -7,7 +7,7 @@
  "points": [
   {
    "tone": "bad",
-   "text": "9 支主節目中靖遠開講異常，大宇拍案驚奇和新聞看點流量一般，其餘正常或樣本不足。"
+   "text": "9 支主節目中靖遠開講流量偏低，大宇拍案驚奇和新聞看點流量一般，其餘流量正常或樣本不足。"
   },
   {
    "tone": "info",
@@ -65,7 +65,7 @@
   {
    "ch": "zhenguandian",
    "ratio": 1.2,
-   "verdict": "正常（28 天）",
+   "verdict": "流量正常（28 天）",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "",
@@ -86,7 +86,7 @@
   {
    "ch": "jingyuan",
    "ratio": 0.69,
-   "verdict": "異常（28 天）",
+   "verdict": "流量偏低（28 天）",
    "tone": "bad",
    "same_age_24h": "",
    "age_now": "",
@@ -107,7 +107,7 @@
   {
    "ch": "tianliang",
    "ratio": 1.16,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "",
@@ -160,7 +160,7 @@
   {
    "ch": "weiyu",
    "ratio": 1.13,
-   "verdict": "正常（28 天）",
+   "verdict": "流量正常（28 天）",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "",
@@ -181,7 +181,7 @@
   {
    "ch": "chaguan",
    "ratio": 0.9,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "",
    "age_now": "",

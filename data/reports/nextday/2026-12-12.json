@@ -7,11 +7,11 @@
  "points": [
   {
    "tone": "bad",
-   "text": "薇羽看世間官方比值 0.45（28 天）異常，全場最低。深查結論：展示和點閱率都低，點閱率比較弱。"
+   "text": "薇羽看世間官方比值 0.45（28 天）流量偏低，全場最低。深查結論：展示和點閱率都低，點閱率比較弱。"
   },
   {
    "tone": "watch",
-   "text": "天亮論政複查回升到 0.72，改判流量一般，A/B 已判出新標題勝出。大宇拍案驚奇仍是異常，A/B 還沒判出。"
+   "text": "天亮論政複查回升到 0.72，改判流量一般，A/B 已判出新標題勝出。大宇拍案驚奇仍是流量偏低，A/B 還沒判出。"
   },
   {
    "tone": "info",
@@ -22,7 +22,7 @@
   {
    "ch": "dayu",
    "ratio": 0.55,
-   "verdict": "異常",
+   "verdict": "流量偏低",
    "tone": "bad",
    "same_age_24h": "尚未到達",
    "age_now": "0.79",
@@ -33,7 +33,7 @@
   {
    "ch": "zaoan",
    "ratio": 1.1,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "尚未到達",
    "age_now": "1.06",
@@ -55,7 +55,7 @@
   {
    "ch": "tianliang",
    "ratio": 0.66,
-   "verdict": "異常",
+   "verdict": "流量偏低",
    "tone": "bad",
    "same_age_24h": "尚未到達",
    "age_now": "0.76",
@@ -77,7 +77,7 @@
   {
    "ch": "fangfei",
    "ratio": 1.8,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "尚未到達",
    "age_now": "1.54",
@@ -88,7 +88,7 @@
   {
    "ch": "weiyu",
    "ratio": 0.45,
-   "verdict": "異常（28 天）",
+   "verdict": "流量偏低（28 天）",
    "tone": "bad",
    "same_age_24h": "尚未到達",
    "age_now": "0.22",
@@ -99,7 +99,7 @@
   {
    "ch": "chaguan",
    "ratio": 1.33,
-   "verdict": "正常",
+   "verdict": "流量正常",
    "tone": "good",
    "same_age_24h": "尚未到達",
    "age_now": "1.32",

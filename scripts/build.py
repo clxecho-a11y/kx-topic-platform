@@ -303,20 +303,34 @@ def verdict_counts(eps):
 
 # ---------- 報告（四個資料夾） ----------
 
-# 報告裡的流量判定「待觀察」，放到網頁上一律寫成「流量一般」（主管 2026-12-15 決定）。
-# 整理報告時就該這樣寫；這裡再換一次，漏掉的也不會出現在網頁上。
-RENAME = {"待觀察": "流量一般"}
+# 流量判定的用字全網站統一（主管 2026-12-15、12-16 決定）：流量正常／流量一般／流量偏低。
+# 監測資料和報告原文寫的是 正常／待觀察／異常。整理報告時就該用統一的寫法；
+# 這裡再換一次，漏掉的也不會出現在網頁上。換過的字再換一次不會變。
+DAILY = {"brief", "nextday", "review"}      # 講流量判定的三種每日報告；競品報告的「正常」「異常」不是判定，不動
+KEEP = {"title", "url", "src", "date", "kind", "ch", "data_time"}   # 片名、網址這些欄位不動
+_TITLE = re.compile(r"(〈[^〉]*〉|《[^》]*》)")  # 文字裡引用的片名也不動
+_OK = re.compile(r"(?<!流量)(?<!不)正常(?!化|運作|播出|更新|發片|開播|上片|發揮)")
+_LOW = re.compile(r"(?<!重大)異常(?!高|低|多|少|值|亮相|動作)")
 
 
-def reword(o):
+def reword_text(s, daily=True):
+    s = s.replace("待觀察", "流量一般")
+    if not daily:
+        return s
+    parts = _TITLE.split(s)
+    for i in range(0, len(parts), 2):
+        t = parts[i].replace("流量異常", "流量偏低")
+        parts[i] = _LOW.sub("流量偏低", _OK.sub("流量正常", t))
+    return "".join(parts)
+
+
+def reword(o, daily=True, key=""):
     if isinstance(o, str):
-        for a, b in RENAME.items():
-            o = o.replace(a, b)
-        return o
+        return o if key in KEEP else reword_text(o, daily)
     if isinstance(o, list):
-        return [reword(x) for x in o]
+        return [reword(x, daily, key) for x in o]
     if isinstance(o, dict):
-        return {k: reword(v) for k, v in o.items()}
+        return {k: reword(v, daily, k) for k, v in o.items()}
     return o
 
 
@@ -327,7 +341,7 @@ def load_reports():
         for path in sorted(glob.glob(D("reports", kind, "2*.json")), reverse=True):
             r = load(path, None)
             if r:
-                items.append(reword(r))
+                items.append(reword(r, kind in DAILY))
         state = load(D("reports", kind, "_state.json"), None) or {}
         out[kind] = {"label": label, "state": state.get("state") or ("已接入" if items else "待接入"),
                      "note": state.get("note"), "items": items}

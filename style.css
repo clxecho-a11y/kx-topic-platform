@@ -433,7 +433,7 @@ td.wrap small{margin-top:3px;line-height:1.6}
 td.wrap .segwrap{margin:8px 0 2px;max-width:420px}
 td.wrap .seglist{color:var(--mute)}
 table.rt .cell{gap:8px;white-space:nowrap}
-table.rt .st{max-width:150px}
+table.rt .st{max-width:190px}
 table.idx td,table.idx th{text-align:left}
 table.idx td{white-space:normal}
 table.idx .chip{margin:2px 4px 2px 0}
