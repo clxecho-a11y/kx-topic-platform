@@ -224,11 +224,6 @@ button.row:active{transform:scale(.995)}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transform:scale(1.03);transition:opacity .5s,transform .8s var(--ease)}
 .thumb img.ok{opacity:1;transform:none}
 .ep:hover .thumb img.ok{transform:scale(1.035)}
-.thumb .tl,.thumb .tr,.thumb .bl,.thumb .br{position:absolute;display:flex;gap:6px}
-.thumb .tl{top:10px;left:10px}.thumb .tr{top:10px;right:10px}.thumb .bl{bottom:10px;left:10px}.thumb .br{bottom:10px;right:10px}
-.thumb .tag{height:24px;padding:0 9px;border-radius:99px;background:rgba(20,22,26,.78);color:#fff;font-size:11.5px;font-weight:700;display:inline-flex;align-items:center;gap:5px;backdrop-filter:blur(6px)}
-.thumb .tag.w{background:rgba(255,255,255,.92);color:var(--ink)}
-.thumb .tag svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 /* 到 YouTube 看原節目：縮圖是連結，滑過去出現播放鈕；文字連結用 .yl */
 a.thumb{display:block;cursor:pointer}
 .thumb .play{position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:rgba(20,22,26,.74);display:grid;place-items:center;
@@ -237,11 +232,13 @@ a.thumb{display:block;cursor:pointer}
 a.thumb:hover .play,a.thumb:focus-visible .play{opacity:1;transform:none}
 .mini-ep .thumb .play,.chg .thumb .play{width:32px;height:32px;margin:-16px 0 0 -16px}
 .mini-ep .thumb .play svg,.chg .thumb .play svg{width:14px;height:14px}
-@media (hover:none){.mini-ep .thumb .play,.chg .thumb .play{opacity:.92;transform:none}}
 .yl{display:inline-flex;align-items:center;gap:3px;font-size:11.5px;font-weight:700;color:var(--sky-ink);text-decoration:none;white-space:nowrap;vertical-align:baseline}
 .yl:hover{text-decoration:underline}
 .yl svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .ep .body{padding:14px 16px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.under{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+.under .sp{flex:1}
+.chg-l{display:grid;gap:8px;align-content:start;min-width:0}
 .ep .who{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mute)}
 .ep .who b{color:var(--ink);font-size:13.5px}
 .ep h3{font-size:14.5px;font-weight:700;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
@@ -544,7 +541,7 @@ table.nd td .cell .tt{max-width:250px}
   .g-hero,.g-3,.g-2e{grid-template-columns:minmax(0,1fr)}.g-hero.two{grid-template-columns:repeat(2,minmax(0,1fr))}
   .topics,.eps{grid-template-columns:minmax(0,1fr)}
   .r-topic{grid-template-columns:36px minmax(0,1fr) 70px}.r-topic .c.hide,.r-topic .hide{display:none}
-  .chg{grid-template-columns:minmax(0,1fr)}.chg .thumb{max-width:220px}
+  .chg{grid-template-columns:minmax(0,1fr)}.chg-l{max-width:220px}
   .ep-top{grid-template-columns:minmax(0,1fr)}
   dialog[open]{padding:0;place-items:end center}
   .sheet{border-radius:26px 26px 0 0;max-height:92dvh;width:100%}

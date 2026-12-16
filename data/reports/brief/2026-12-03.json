@@ -72,7 +72,7 @@
   {
    "ch": "tianliang",
    "ratio": 0.77,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "ctr": "14.5%",
    "recheck": "0.42，變成異常",
@@ -82,7 +82,7 @@
   {
    "ch": "xinwen",
    "ratio": 0.84,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "ctr": "17.9%",
    "recheck": "",

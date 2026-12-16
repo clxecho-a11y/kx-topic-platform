@@ -7,7 +7,7 @@
  "points": [
   {
    "tone": "info",
-   "text": "8 支主節目官方判定正常 4 支、待觀察 2 支、異常 2 支；天亮論政複查改判正常。"
+   "text": "8 支主節目官方判定正常 4 支、流量一般 2 支、異常 2 支；天亮論政複查改判正常。"
   },
   {
    "tone": "bad",
@@ -66,7 +66,7 @@
   {
    "ch": "tianliang",
    "ratio": 0.84,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "same_age_24h": "",
    "age_now": "0.8",
@@ -77,7 +77,7 @@
   {
    "ch": "xinwen",
    "ratio": 0.86,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "same_age_24h": "",
    "age_now": "0.77",

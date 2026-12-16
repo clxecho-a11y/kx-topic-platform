@@ -303,6 +303,23 @@ def verdict_counts(eps):
 
 # ---------- 報告（四個資料夾） ----------
 
+# 報告裡的流量判定「待觀察」，放到網頁上一律寫成「流量一般」（主管 2026-12-15 決定）。
+# 整理報告時就該這樣寫；這裡再換一次，漏掉的也不會出現在網頁上。
+RENAME = {"待觀察": "流量一般"}
+
+
+def reword(o):
+    if isinstance(o, str):
+        for a, b in RENAME.items():
+            o = o.replace(a, b)
+        return o
+    if isinstance(o, list):
+        return [reword(x) for x in o]
+    if isinstance(o, dict):
+        return {k: reword(v) for k, v in o.items()}
+    return o
+
+
 def load_reports():
     out = {}
     for kind, label in REPORT_KINDS:
@@ -310,7 +327,7 @@ def load_reports():
         for path in sorted(glob.glob(D("reports", kind, "2*.json")), reverse=True):
             r = load(path, None)
             if r:
-                items.append(r)
+                items.append(reword(r))
         state = load(D("reports", kind, "_state.json"), None) or {}
         out[kind] = {"label": label, "state": state.get("state") or ("已接入" if items else "待接入"),
                      "note": state.get("note"), "items": items}

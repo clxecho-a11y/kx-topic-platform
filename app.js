@@ -37,9 +37,10 @@ const ICON = {
 /* 到 YouTube 看原節目：每個出現具體節目的地方都要有。帶 data-yt 的連結開新分頁，不會打開節目視窗 */
 const ytAttr = id => `data-yt href="${yt(id)}" target="_blank" rel="noopener noreferrer"`;
 const ytLink = (id, label = 'YouTube') => `<a class="yl" ${ytAttr(id)} title="到 YouTube 看這集節目">${esc(label)}${ICON.ext}</a>`;
-const ytThumb = (id, title, inner = '', tag = true) => `<a class="thumb" ${ytAttr(id)} title="到 YouTube 看這集節目" aria-label="到 YouTube 看這集節目${title ? '：' + esc(title) : ''}">${img(id, '')}<span class="play" aria-hidden="true">${ICON.tri}</span>${inner}${tag ? `<span class="br"><span class="tag">YouTube${ICON.ext}</span></span>` : ''}</a>`;
-const VLAB = { ok: '流量正常', watch: '待觀察', low: '流量偏低', na: '未判定' };
-const VKEY = { '正常': 'ok', '待觀察': 'watch', '異常': 'low' };
+// 縮圖上不蓋任何標籤（判定、形式、YouTube 字樣都放縮圖下面），讓人看得到完整的縮圖；滑過去才出現播放鈕
+const ytThumb = (id, title) => `<a class="thumb" ${ytAttr(id)} title="到 YouTube 看這集節目" aria-label="到 YouTube 看這集節目${title ? '：' + esc(title) : ''}">${img(id, '')}<span class="play" aria-hidden="true">${ICON.tri}</span></a>`;
+const VLAB = { ok: '流量正常', watch: '流量一般', low: '流量偏低', na: '未判定' };
+const VKEY = { '正常': 'ok', '待觀察': 'watch', '流量一般': 'watch', '異常': 'low' }; // 監測資料寫「待觀察」，網頁一律顯示「流量一般」
 const SRC = {
   editor: { s: '編輯', tile: 'butter', long: '編輯選題' },
   ai_heat: { s: 'AI 熱度', tile: 'lav', long: 'AI 全網熱度早報' },
@@ -117,7 +118,7 @@ const scoreNum = s => { const m = /([\d.]+)\s*[\/／]\s*([\d.]+)/.exec(s || '');
 function vbar(v) {
   const tot = v.ok + v.watch + v.low + v.na;
   if (!tot) return '';
-  return `<span class="vbar" title="正常 ${v.ok}・待觀察 ${v.watch}・偏低 ${v.low}${v.na ? '・未判定 ' + v.na : ''}">${['ok', 'watch', 'low', 'na'].map(k => (v[k] ? `<i class="${k}" style="flex:${v[k]}"></i>` : '')).join('')}</span>`;
+  return `<span class="vbar" title="流量正常 ${v.ok}・流量一般 ${v.watch}・流量偏低 ${v.low}${v.na ? '・未判定 ' + v.na : ''}">${['ok', 'watch', 'low', 'na'].map(k => (v[k] ? `<i class="${k}" style="flex:${v[k]}"></i>` : '')).join('')}</span>`;
 }
 const countV = es => es.reduce((v, e) => (v[vkey(e)]++, v), { ok: 0, watch: 0, low: 0, na: 0 });
 function seg(key, cur, opts) {
@@ -152,8 +153,9 @@ function epCard(e, i) {
   const k = vkey(e), sure = e.topics.filter(m => m.sure), may = e.topics.filter(m => !m.sure);
   const next = e.reads.next, last = next || e.reads.h6 || e.reads.h2;
   return `<article class="ep" role="button" tabindex="0" data-ep="${esc(e.id)}" style="--i:${Math.min(i, 12)}" aria-label="${esc(chName(e.ch))}：${esc(e.title)}">
-    ${ytThumb(e.id, e.title, `<span class="tl"><span class="tag w">${esc(e.form || '')}・${hm(e.start)}</span></span>${e.changes ? `<span class="tr"><span class="tag">改動 ${e.changes} 次</span></span>` : ''}<span class="bl">${stPill(k)}</span>`)}
+    ${ytThumb(e.id, e.title)}
     <div class="body">
+      <div class="under">${stPill(k)}<span class="chip line">${esc(e.form || '')}・${hm(e.start)}</span>${e.changes ? `<span class="chip line">改動 ${e.changes} 次</span>` : ''}<span class="sp"></span>${ytLink(e.id)}</div>
       <div class="who">${ava(e.ch)}<b>${esc(chName(e.ch))}</b><span>${esc(e.series || '')}</span></div>
       <h3>${esc(e.title)}</h3>
       ${e.title_changed ? `<div class="was">最初標題：${esc(e.title_first)}</div>` : ''}
@@ -167,7 +169,7 @@ function epCard(e, i) {
     </div></article>`;
 }
 function miniEp(e) {
-  return `<div class="mini-ep" data-ep="${esc(e.id)}">${ytThumb(e.id, e.title, '', false)}
+  return `<div class="mini-ep" data-ep="${esc(e.id)}">${ytThumb(e.id, e.title)}
     <span class="mm"><button type="button" class="mb">${esc(e.title)}</button><small><span>${esc(chName(e.ch))}・${md(e.date)} ${hm(e.start)}・${esc(e.form || '')}</span>${ytLink(e.id)}</small></span>
     <span class="rt">${stPill(vkey(e))}<span class="small muted">比值 ${ratio(e.ratio)}</span></span></div>`;
 }
@@ -195,7 +197,7 @@ function vOverview() {
   return `<div class="grid g-hero stagger">
     <section class="card sky stat hero" style="--i:0"><div class="lab">選題採用・${md(d)}（${wk(d)}）</div>${hero}<div class="chart viz" id="c-spark" aria-label="每天被採用的選題數"></div></section>
     <button type="button" class="card lav stat tap" style="--i:1;text-align:left" data-go="tab=topics"><div class="lab">這天的選題</div><div class="val"><span data-count="${ts.length}">${ts.length}</span><small>個</small></div><p class="note">編輯 ${nEd}・AI ${ts.length - nEd}${day.excluded ? `・另有建議排除 ${day.excluded}` : ''}</p><div class="foot"><span class="ico">${ICON.layers}</span><span class="delta">${day.docs.length} 份文件</span></div></button>
-    <button type="button" class="card mint stat tap" style="--i:2;text-align:left" data-go="tab=programs"><div class="lab">這天的節目</div><div class="val"><span data-count="${es.length}">${es.length}</span><small>集</small></div><p class="note">正常 ${v.ok}・待觀察 ${v.watch}・偏低 ${v.low}${v.na ? `・未判定 ${v.na}` : ''}</p><div class="foot"><span class="ico">${ICON.play}</span><span class="delta">${es.filter(e => e.used).length} 集對到選題</span></div></button>
+    <button type="button" class="card mint stat tap" style="--i:2;text-align:left" data-go="tab=programs"><div class="lab">這天的節目</div><div class="val"><span data-count="${es.length}">${es.length}</span><small>集</small></div><p class="note">流量正常 ${v.ok}・流量一般 ${v.watch}・流量偏低 ${v.low}${v.na ? `・未判定 ${v.na}` : ''}</p><div class="foot"><span class="ico">${ICON.play}</span><span class="delta">${es.filter(e => e.used).length} 集對到選題</span></div></button>
     <button type="button" class="card butter stat tap" style="--i:3;text-align:left" data-go="tab=packaging"><div class="lab">換標題縮圖</div><div class="val"><span data-count="${chg}">${chg}</span><small>次</small></div><p class="note">${es.filter(e => e.changes).length} 集節目有改過標題、縮圖或做 A/B</p><div class="foot"><span class="ico">${ICON.image}</span><span class="delta">${es.filter(e => e.title_changed).length} 集換了標題</span></div></button>
   </div>
   <div class="grid g-2 mt stagger">
@@ -214,7 +216,7 @@ function vOverview() {
   ${es.length ? `<div class="eps stagger">${es.map(epCard).join('')}</div>` : empty('這天還沒有節目資料', '監測資料只收各頻道的主節目。', jump(nearest(d, x => x.eps > 0), '最近有節目的一天'))}
   <div class="grid g-2e mt2">
     <section class="card"><div class="h"><h2>每天的選題：採用了多少</h2><span class="hint">單位：個選題・點柱子跳到那一天</span></div><div class="legend"><span><i style="background:var(--blue)"></i>已採用</span><span><i style="background:var(--rest)"></i>未採用</span></div><div class="viz" id="c-topics"></div>${tableView(['日期', '選題', '已採用', '採用率'], DATA.days.map(x => [md(x.date), x.topics, x.used, x.topics ? pct(x.used, x.topics) + '%' : '—']))}</section>
-    <section class="card"><div class="h"><h2>每天的節目：流量判定</h2><span class="hint">單位：集・每個頻道只和自己的基準比</span></div><div class="legend"><span><i style="background:var(--good)"></i>流量正常</span><span><i style="background:var(--warn)"></i>待觀察</span><span><i style="background:var(--bad)"></i>流量偏低</span><span><i style="background:var(--rest)"></i>未判定</span></div><div class="viz" id="c-verdict"></div>${tableView(['日期', '正常', '待觀察', '偏低', '未判定'], DATA.days.map(x => [md(x.date), x.v.ok, x.v.watch, x.v.low, x.v.na]))}</section>
+    <section class="card"><div class="h"><h2>每天的節目：流量判定</h2><span class="hint">單位：集・每個頻道只和自己的基準比</span></div><div class="legend"><span><i style="background:var(--good)"></i>流量正常</span><span><i style="background:var(--warn)"></i>流量一般</span><span><i style="background:var(--bad)"></i>流量偏低</span><span><i style="background:var(--rest)"></i>未判定</span></div><div class="viz" id="c-verdict"></div>${tableView(['日期', '正常', '流量一般', '偏低', '未判定'], DATA.days.map(x => [md(x.date), x.v.ok, x.v.watch, x.v.low, x.v.na]))}</section>
   </div>
   ${HOWTO}`;
 }
@@ -256,7 +258,7 @@ function vPrograms() {
   return `<div class="grid g-4 stagger">
     <div class="card soft stat" style="--i:0"><div class="lab">節目</div><div class="val">${es.length}<small>集</small></div><p class="note">${have.size} 個頻道有主節目</p></div>
     <div class="card mint stat" style="--i:1"><div class="lab">對到選題</div><div class="val">${es.filter(e => e.used).length}<small>集</small></div><p class="note">${cm == null ? '節目內容對得上當天或前一天的選題' : `${cv.length} 集有字幕核對・平均 ${Math.round(cm)}% 的內容來自選題`}</p></div>
-    <div class="card sky stat" style="--i:2"><div class="lab">流量正常</div><div class="val">${v.ok}<small>集</small></div><p class="note">待觀察 ${v.watch}・偏低 ${v.low}${v.na ? '・未判定 ' + v.na : ''}</p></div>
+    <div class="card sky stat" style="--i:2"><div class="lab">流量正常</div><div class="val">${v.ok}<small>集</small></div><p class="note">流量一般 ${v.watch}・流量偏低 ${v.low}${v.na ? '・未判定 ' + v.na : ''}</p></div>
     <div class="card butter stat" style="--i:3"><div class="lab">換過標題</div><div class="val">${es.filter(e => e.title_changed).length}<small>集</small></div><p class="note">標題、縮圖、A/B 共改動 ${es.reduce((n, e) => n + e.changes, 0)} 次</p></div></div>
   <div class="eps stagger mt2">${es.map(epCard).join('')}</div>
   ${cv.length ? `<div class="legend mt"><span><i style="background:var(--blue)"></i>對到選題</span><span><i style="background:var(--rest)"></i>頻道自己的題材</span><span><i class="adsw"></i>廣告</span><span class="muted">卡片上的長條＝這集各段題材佔的比重</span></div>` : ''}
@@ -343,7 +345,7 @@ function vPackaging() {
     <div class="card lav stat" style="--i:2"><div class="lab">縮圖變動</div><div class="val">${n('thumb')}<small>次</small></div><p class="note">多數是 A/B 測試輪替（推測）</p></div>
     <div class="card mint stat" style="--i:3"><div class="lab">A/B 測試變動</div><div class="val">${n('ab')}<small>次</small></div><p class="note">${all.filter(e => e.ab && e.ab !== '沒有 A/B 測試').length} 集有做 A/B</p></div></div>`;
   if (!es.length) return head + `<div class="mt">${empty(`${md(d)}（${wk(d)}）沒有改動紀錄`, all.length ? '這天的節目沒有換過標題或縮圖。換標題縮圖的紀錄從 12/5 開始有。' : '這天沒有節目資料。', jump(nearest(d, x => x.changes > 0), '看最近有改動的一天'))}</div>`;
-  return head + `<div class="feed stagger mt2">${es.sort((a, b) => b.changes - a.changes).map((e, i) => `<div class="chg" style="--i:${Math.min(i, 10)}">${ytThumb(e.id, e.title, `<span class="bl">${stPill(vkey(e))}</span>`, false)}
+  return head + `<div class="feed stagger mt2">${es.sort((a, b) => b.changes - a.changes).map((e, i) => `<div class="chg" style="--i:${Math.min(i, 10)}"><div class="chg-l">${ytThumb(e.id, e.title)}<div class="under">${stPill(vkey(e))}</div></div>
     <div><div class="hd">${ava(e.ch)}<b>${esc(chName(e.ch))}</b><span>${esc(e.form || '')} ${hm(e.start)} 開播</span><span>比值 ${ratio(e.ratio)}</span>${e.ab && e.ab !== '沒有 A/B 測試' ? `<span class="chip butter">A/B ${esc(e.ab)}</span>` : ''}<span class="sp" style="flex:1"></span><a class="chip line" ${ytAttr(e.id)} title="到 YouTube 看這集節目">YouTube${ICON.ext}</a><button type="button" class="chip line" data-ep="${esc(e.id)}">完整紀錄</button></div>${stepsHtml(e)}${thumbsHtml(e)}</div></div>`).join('')}</div>
   <div class="foot-note"><b>這些紀錄怎麼來的</b>：監測系統每 30 分鐘左右看一次各節目的標題、縮圖和 YouTube 後台，發現不一樣就記一筆。「推測」表示系統只看到縮圖變了，判斷可能是 A/B 測試在輪替。點擊率是改動前、後最近一次後台讀數，受播出時間影響很大，不能直接當成改動的效果。縮圖的圖片從 12/15 開始每天存檔，之後換圖才看得到換前換後的圖。</div>`;
 }
@@ -680,7 +682,7 @@ function drawCharts() {
   const a = $('#c-topics'), b = $('#c-verdict'), sp = $('#c-spark');
   const useN = x => (S.ch ? topicsOn(x.date).filter(t => t.tier !== 'excluded' && uses(t).length).length : x.used);
   if (a) charts.push(() => colChart(a, [{ label: '已採用', color: css('--blue') }, { label: '未採用', color: css('--rest') }], DATA.days.map(x => ({ date: x.date, vals: [useN(x), x.topics - useN(x)] }))));
-  if (b) charts.push(() => colChart(b, [{ label: '流量正常', color: css('--good') }, { label: '待觀察', color: css('--warn') }, { label: '流量偏低', color: css('--bad') }, { label: '未判定', color: css('--rest') }], DATA.days.map(x => { const v = S.ch ? countV(epsOn(x.date)) : x.v; return { date: x.date, vals: [v.ok, v.watch, v.low, v.na] }; })));
+  if (b) charts.push(() => colChart(b, [{ label: '流量正常', color: css('--good') }, { label: '流量一般', color: css('--warn') }, { label: '流量偏低', color: css('--bad') }, { label: '未判定', color: css('--rest') }], DATA.days.map(x => { const v = S.ch ? countV(epsOn(x.date)) : x.v; return { date: x.date, vals: [v.ok, v.watch, v.low, v.na] }; })));
   if (sp) charts.push(() => spark(sp, DATA.days.map(x => ({ date: x.date, v: useN(x), n: x.topics }))));
   charts.forEach(f => f());
 }

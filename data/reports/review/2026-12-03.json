@@ -102,7 +102,7 @@
    ],
    "ratio": 0.77,
    "ratio28": 0.74,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "recheck": "2h 複查 0.42，屬異常區間",
    "note": "拼盤。對應選題報告：暫列部分，待驗收認定。"
@@ -124,7 +124,7 @@
    ],
    "ratio": 0.84,
    "ratio28": 1.08,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "recheck": "",
    "note": "對應選題報告：部分。"
@@ -172,7 +172,7 @@
    ],
    "ratio": 0.79,
    "ratio28": 0.89,
-   "verdict": "待觀察",
+   "verdict": "流量一般",
    "tone": "watch",
    "recheck": "",
    "note": "拼盤；23:40 轉送，23:30 判定。對應選題報告：部分，待驗收認定。"
