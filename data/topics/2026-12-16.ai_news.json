@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-16",
+  "kind": "ai_news",
+  "doc_title": "news_report_2026-12-16.docx",
+  "doc_src": "818429674458",
+  "legend": null,
+  "note": null,
+  "topics": [
+    {
+      "n": 1,
+      "section": "頭條",
+      "kind": "deep_dive",
+      "code": "頭條",
+      "title": "上海清空菜市場、惠州城管清攤打倒攤販",
+      "category": "中國社會",
+      "summary": "12/15 晚上海松江華億大農貿市場被強制清退，上樓頂抗議的商戶被帶走；同晚惠州大亞灣城管清攤，男子倒地、女攤販持刀架頸喊「只要一條活路」。",
+      "angle": "「連擺攤賣菜都不給活路」：正規開張一年的市場一聲整改就清場；惠州把攤販趕進收費點。兩段現場影片並排放。",
+      "title_ideas": [
+        "上樓頂抗議的商戶被帶走：上海一夜清空開業一年的菜市場",
+        "「只要一條活路」——惠州女攤販把刀架在自己脖子上"
+      ],
+      "suggest": "時政評論頻道頭條；民生向頻道可做「中國小攤販的冬天」",
+      "score": "切身度 14／15",
+      "heat": "YouTube 只有兩支一分鐘內搬運短片（1,167 次、60 次），還沒人做評論。",
+      "risk": "上海「數百警察保安」「商戶被帶走」「不給補償」都來自兩個 X 帳號，沒有媒體報道和官方通報；惠州「保護費」只是說明欄說法；「清理低端人口」沒有根據。",
+      "links": [
+        {
+          "t": "X 李老師：上海華億大農貿市場整改清退，警察與商戶對峙",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132886330355093555"
+        },
+        {
+          "t": "X 李老師：清退現場「再叫一聲就讓你上警車」",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132898487784145105"
+        },
+        {
+          "t": "X 昨天：上海強關市場，數百警察保安驅逐商戶",
+          "u": "https://twitter.com/YesterdayBigcat/status/2133045646290735265"
+        },
+        {
+          "t": "X 李老師：惠州大亞灣夜市城管清攤，男子倒地、女子持刀架頸",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132908548833337730"
+        },
+        {
+          "t": "新唐人：廣東城管打倒男攤販 女攤販以刀抵頸反抗",
+          "u": "https://www.ntdtv.com/b5/2026/12/15/a104159493.html"
+        },
+        {
+          "t": "YouTube Hed：上海華億大農貿市場商戶抗議清退",
+          "u": "https://www.youtube.com/watch?v=VxR_d-rnSYw"
+        },
+        {
+          "t": "YouTube 破幕推墙：惠州大亞灣城管毆打商販",
+          "u": "https://www.youtube.com/watch?v=-armYrQSWrc"
+        }
+      ],
+      "keywords": [
+        "華億",
+        "農貿市場",
+        "菜市場",
+        "松江",
+        "清退",
+        "惠州",
+        "大亞灣",
+        "城管",
+        "攤販",
+        "一條活路"
+      ]
+    },
+    {
+      "n": 2,
+      "section": "模組A0 搶先題",
+      "kind": "deep_dive",
+      "code": "A0-1",
+      "title": "外賣騎手問卷摸排「誰是主心骨」",
+      "category": "中國社會",
+      "summary": "12/15 網友曬出給外賣騎手的問卷，細問誰是「主心骨」、對停工聚集和聯合維權的看法；同期昆明外賣員與保安衝突，據報保安被勒死。",
+      "angle": "「問卷不問工資，問誰會帶頭」：不是調查民生，是在找帶頭人；再接昆明的「底層互害」。",
+      "title_ideas": [
+        "不問工資，問誰是「主心骨」：給外賣騎手的這份問卷在找什麼人？"
+      ],
+      "suggest": "時政評論頻道；也適合短影音逐題唸問卷",
+      "score": "切身度 12／15",
+      "heat": "兩次實測都只有一支 5 次的合集帶過一句；昆明外賣員有一支（91 次）。YouTube 上還沒人做。",
+      "risk": "問卷是誰發的、發給多少人不清楚，說「網友曬出的一份問卷」；昆明保安是否死亡只有新唐人和網傳影片，等警方通報。",
+      "links": [
+        {
+          "t": "X 李老師：外賣騎手問卷細緻摸排集體維權動向",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132856960240566515"
+        },
+        {
+          "t": "新唐人：昆明外賣員被鎖車 用數據線勒死保安",
+          "u": "https://www.ntdtv.com/b5/2026/12/15/a104159438.html"
+        },
+        {
+          "t": "YouTube 港村大叔：昆明同德廣場保安被外賣員數據線勒",
+          "u": "https://www.youtube.com/watch?v=aJkM7wXrTI4"
+        }
+      ],
+      "keywords": [
+        "外賣騎手",
+        "騎手",
+        "問卷",
+        "主心骨",
+        "維權",
+        "工會",
+        "昆明",
+        "外賣員",
+        "保安",
+        "底層互害"
+      ]
+    },
+    {
+      "n": 3,
+      "section": "模組A0 搶先題",
+      "kind": "deep_dive",
+      "code": "A0-2",
+      "title": "武漢宗教小程序：神職人員定位打卡、信徒互相舉報",
+      "category": "中國社會",
+      "summary": "NetAskari 報道武漢正開發「長江新區宗教信息服務系統」微信小程序：神職人員每天 GPS 打卡並上交參加者身份資料，信徒可舉報傳教和未登記聚會點。",
+      "angle": "「信仰要先打卡」：把宗教活動做成上班考勤，再讓信徒彼此舉報，監控從派出所搬進教堂和寺廟。",
+      "title_ideas": [
+        "牧師每天要定位打卡，信徒可以互相舉報：武漢的宗教小程序"
+      ],
+      "suggest": "時政評論頻道；宗教自由相關節目",
+      "score": "切身度 9／15",
+      "heat": "兩次實測 0 相關／空結果，YouTube 上還沒人做。",
+      "risk": "NetAskari 原文沒打開，細節照 X 帳號轉述；是否已上線、是否只在長江新區試點待確認，說「據調查網站報道」。",
+      "links": [
+        {
+          "t": "X 李老師：被嚴密監控的宗教：定位、打卡、相互舉報",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133087227525947558"
+        }
+      ],
+      "keywords": [
+        "宗教小程序",
+        "武漢",
+        "長江新區",
+        "神職人員",
+        "定位打卡",
+        "舉報",
+        "NetAskari",
+        "宗教",
+        "信徒"
+      ]
+    },
+    {
+      "n": 4,
+      "section": "模組A0 搶先題",
+      "kind": "deep_dive",
+      "code": "A0-3",
+      "title": "湖南醫專百名學生參觀後集體簽器官捐獻登記",
+      "category": "中國社會",
+      "summary": "據《株洲日報》，12/15 湖南中醫藥高等專科學校組織學生參觀生命科學館後，百名醫學生簽了器官捐獻志願登記表，網友質疑是否自願。",
+      "angle": "「自願的事，為什麼要組織？」只講事實和疑問；背景可帶美國國會器官移植相關法案，但不要直接連到強摘器官。",
+      "title_ideas": [
+        "參觀完就集體簽：一百名醫學生的器官捐獻登記表"
+      ],
+      "suggest": "時政評論頻道；適合短影音",
+      "score": "切身度 10／15",
+      "heat": "兩次實測 0 相關／空結果，YouTube 上還沒人做。",
+      "risk": "器官捐獻登記本身合法，不要暗示學生會被「摘器官」；《株洲日報》原文沒打開；眾議院 S.4009 表決結果沒查到，不要說已通過。",
+      "links": [
+        {
+          "t": "X 李老師：湖南百名醫學生簽署器官捐獻志願登記表",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133072127767031950"
+        }
+      ],
+      "keywords": [
+        "器官捐獻",
+        "醫學生",
+        "湖南中醫藥高等專科學校",
+        "株洲",
+        "登記表",
+        "自願",
+        "S.4009",
+        "器官"
+      ]
+    },
+    {
+      "n": 5,
+      "section": "模組A 民生題",
+      "kind": "deep_dive",
+      "code": "A-1",
+      "title": "「千萬不要勸任何人交社保」上熱搜，醫保法 1/1 施行",
+      "category": "中國社會",
+      "summary": "「千萬不要勸任何人交社保」12/15 上微博熱搜；《醫療保障法》2027/1/1 施行，寫明應當參加居民醫保。同週山東社保系統停機近 25 天、名創優品為社保爭議道歉、胡錫進「空耗醫保」挨罵。",
+      "angle": "「法律說應當參加，系統卻登不上」：交錢和報銷的規矩越寫越硬，老百姓的結論就是熱搜那句話。可從「1 月 1 日新法」切入。",
+      "title_ideas": [
+        "「千萬不要勸任何人交社保」：明年 1 月 1 日起，不交醫保算違法嗎？"
+      ],
+      "suggest": "沐陽看點續集；民生／財經向頻道",
+      "score": "切身度 14／15",
+      "heat": "醫保和胡錫進角度已有人做（蛋小黃 30,766、沐陽看點 12/12 10,844 等）；「熱搜＋1 月 1 日醫保法」組合還沒人做。",
+      "risk": "醫保法「應當參加」沒查到罰則，不要說「不交就罰款／違法」，標題用問句；虎嗅只看到摘要；12/16 熱搜榜上已無此詞；山東系統說「網友反映」。",
+      "links": [
+        {
+          "t": "X 李老師：網友集體吐槽山東升級後的社保系統",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133034382734544971"
+        },
+        {
+          "t": "大紀元：「千萬不要勸任何人交社保」上微博熱搜",
+          "u": "https://www.epochtimes.com/b5/26/12/15/n14907580.htm"
+        },
+        {
+          "t": "新唐人：「千萬別勸人交社保」沖上熱搜",
+          "u": "https://www.ntdtv.com/b5/2026/12/15/a104159329.html"
+        },
+        {
+          "t": "新華網：醫療保障法通過，2027 年 1 月 1 日起施行",
+          "u": "https://www.news.cn/politics/20260828/6a70759337ae4181803a2dfbebeb7738/c.html"
+        },
+        {
+          "t": "虎嗅：不交醫保，明年算違法嗎？",
+          "u": "https://www.huxiu.com/article/4914085.html?f=rss"
+        },
+        {
+          "t": "虎嗅：名創優品內卷不該卷掉員工的社保",
+          "u": "https://www.huxiu.com/article/4914072.html?f=rss"
+        },
+        {
+          "t": "人民報：胡錫進「別空耗醫保」點燃全網怒火",
+          "u": "https://www.renminbao.com/rmb/articles/2026/12/15/97555b.html"
+        },
+        {
+          "t": "YouTube 沐陽看點：催繳醫保如同催債！8300 萬人斷保背後",
+          "u": "https://www.youtube.com/watch?v=Qy1lGUjgSms"
+        },
+        {
+          "t": "YouTube 蛋小黄：胡錫進稱老人不應為痛苦續命消耗醫保",
+          "u": "https://www.youtube.com/watch?v=_T5FXni-L38"
+        }
+      ],
+      "keywords": [
+        "社保",
+        "交社保",
+        "醫保",
+        "醫療保障法",
+        "醫保法",
+        "斷保",
+        "胡錫進",
+        "名創優品",
+        "山東社保",
+        "個人養老金"
+      ]
+    },
+    {
+      "n": 6,
+      "section": "模組A 民生題",
+      "kind": "deep_dive",
+      "code": "A-2",
+      "title": "河北蠡縣合作社停止兌付，村民堵縣政府",
+      "category": "中國經濟",
+      "summary": "河北保定蠡縣長瑞合作社 12/13 起停止兌付，村民連續兩天聚集縣政府；據村民說涉及六個村兩三千戶、數億元，負責人去向不明。",
+      "angle": "接昨天的浙金做「爆雷從城市燒到農村」：城裡是國資交易所，村裡是合作社，共同點是政府都不出面。",
+      "title_ideas": [
+        "六個村的棺材本沒了：河北蠡縣合作社停兌，負責人不見了"
+      ],
+      "suggest": "民生／財經向頻道；時政頻道可和浙金合成一集",
+      "score": "切身度 12／15",
+      "heat": "只有一支 15 秒搬運現場（528 次）。",
+      "risk": "「兩三千戶、數億元」是一名村民說的，沒有官方數字；合作社性質不清楚，說「據村民說」。",
+      "links": [
+        {
+          "t": "X 李老師：蠡縣長瑞合作社兌付危機，村民聚集縣政府門前",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132875836990861757"
+        },
+        {
+          "t": "大紀元：河北蠡縣合作社爆雷 大批村民數億存款被套牢",
+          "u": "https://www.epochtimes.com/b5/26/12/15/n14907830.htm"
+        },
+        {
+          "t": "YouTube Hed：蠡縣長瑞合作社儲戶到縣政府維權",
+          "u": "https://www.youtube.com/watch?v=tZumNZ5ml7s"
+        }
+      ],
+      "keywords": [
+        "蠡縣",
+        "合作社",
+        "長瑞合作社",
+        "停止兌付",
+        "爆雷",
+        "保定",
+        "棺材本",
+        "村民",
+        "浙金"
+      ]
+    },
+    {
+      "n": 7,
+      "section": "模組A 民生題",
+      "kind": "deep_dive",
+      "code": "A-3",
+      "title": "病豬後續：打腎上腺素成潛規則，病豬肉疑進公安食堂",
+      "category": "中國社會",
+      "summary": "新唐人引大同法院判決書：屠宰場在屠宰前給生豬非法注射鹽酸腎上腺素；網友挖出涉事企業曾中標菸草公司、公安局等單位食堂。江蘇官媒四問，胡錫進稱是惡性事件。",
+      "angle": "「連胡錫進都說是惡性事件」：官媒開始追問，事情壓不住了；判決書寫的打腎上腺素說明不是一家廠的事。",
+      "title_ideas": [
+        "給豬打腎上腺素是「潛規則」？判決書寫出來的屠宰場"
+      ],
+      "suggest": "民生頻道",
+      "score": "切身度 11／15",
+      "heat": "「生豬 腎上腺素」0 相關；希望之聲 12/16 一集有病豬流入食堂一段（整支 4,389）。腎上腺素這條還沒人做。",
+      "risk": "中標不等於病豬肉進了食堂，播出要分開說；判決書原文沒看，照新唐人引述。",
+      "links": [
+        {
+          "t": "新唐人：給生豬打腎上腺素已成行業潛規則",
+          "u": "https://www.ntdtv.com/b5/2026/12/15/a104159478.html"
+        },
+        {
+          "t": "新唐人：哈爾濱病豬肉疑流入公安、國企內部食堂",
+          "u": "https://www.ntdtv.com/b5/2026/12/15/a104159331.html"
+        },
+        {
+          "t": "聯合新聞網：黑龍江宰銷瀕死豬 胡錫進：全國關切的惡性事件",
+          "u": "https://udn.com/news/story/7332/9943271"
+        }
+      ],
+      "keywords": [
+        "病豬",
+        "腎上腺素",
+        "病豬肉",
+        "哈爾濱",
+        "屠宰場",
+        "公安局食堂",
+        "瀕死病豬",
+        "胡錫進",
+        "食品安全"
+      ]
+    },
+    {
+      "n": 8,
+      "section": "模組B 高層與國際",
+      "kind": "deep_dive",
+      "code": "B1",
+      "title": "G20 閉幕：宣言含「反強迫勞動」，川習晚宴、高市 90 秒",
+      "category": "美中關係",
+      "summary": "12/15 G20 閉幕，《多拉爾宣言》據轉述寫明認可各國禁止強迫勞動商品，中國等 19 個成員支持；同日國際特赦指新疆反人類罪。川普談習留下晚宴、250 架波音、黃仁勳；高市與習交談約 90 秒。",
+      "angle": "「北京在反強迫勞動的宣言上簽字，同一天國際特赦說新疆是反人類罪」：簽了等於承認各國可以禁進口，那新疆棉、新疆光伏呢？",
+      "title_ideas": [
+        "習近平簽了反強迫勞動宣言？同一天特赦組織點名新疆"
+      ],
+      "suggest": "時政評論頻道",
+      "score": "切身度 8／15",
+      "heat": "「多拉爾宣言」已有澳洲看新聞（19,684）、TVB（4,104）等，都沒提強迫勞動這一條。",
+      "risk": "宣言原文沒找到，「強迫勞動」條款只有 X 帳號轉述，播出前要讀白宮原文；「19 個成員支持」也要對原文；高市問地震援助是她本人轉述。",
+      "links": [
+        {
+          "t": "X 李老師：G20 宣言出爐：中國背書限制強迫勞動商品進口",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133170276649120034"
+        },
+        {
+          "t": "X 李老師：高市早苗披露與習近平 90 秒對話",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133147626346610981"
+        },
+        {
+          "t": "X 美國之音：川普：本以為習會拒絕邀請，將促成中國再訂 250 架波音",
+          "u": "https://twitter.com/VOAChinese/status/2132922838675792383"
+        },
+        {
+          "t": "X 美國之音：川普：如果對黃仁勳太壞，他轉而為中國工作不是不可能",
+          "u": "https://twitter.com/VOAChinese/status/2133006610037445030"
+        },
+        {
+          "t": "大紀元：邁阿密 G20 峰會落幕 一文看懂《多拉爾宣言》",
+          "u": "https://www.epochtimes.com/b5/26/12/15/n14907810.htm"
+        },
+        {
+          "t": "聯合新聞網：國際特赦組織：大陸持續在新疆犯下反人類罪",
+          "u": "https://udn.com/news/story/7332/9941966"
+        },
+        {
+          "t": "中央社：川普：曾與習近平提到黃仁勳風波",
+          "u": "https://www.cna.com.tw/news/acn/202612160037.aspx"
+        },
+        {
+          "t": "中央社：高市早苗與習近平交談 90 秒",
+          "u": "https://www.cna.com.tw/news/aopl/202612163002.aspx"
+        },
+        {
+          "t": "YouTube 東方衛視：G20 閉幕，《多拉爾宣言》多了什麼、少了什麼",
+          "u": "https://www.youtube.com/watch?v=hhpZHRZ7rQg"
+        },
+        {
+          "t": "YouTube 澳洲看新聞：G20 兩天全盤點",
+          "u": "https://www.youtube.com/watch?v=ty36mWtfXx8"
+        }
+      ],
+      "keywords": [
+        "G20",
+        "多拉爾宣言",
+        "強迫勞動",
+        "川習",
+        "晚宴",
+        "波音",
+        "高市早苗",
+        "90 秒",
+        "新疆",
+        "國際特赦"
+      ]
+    },
+    {
+      "n": 9,
+      "section": "微博熱搜",
+      "kind": "headline_group",
+      "code": null,
+      "title": "亳州網紅超市老闆娘辱罵送貨司機，市民圍堵、特警到場",
+      "category": "中國社會",
+      "summary": "安徽亳州超市老闆娘罵臨時停車的送貨司機，12/15 市民圍堵超市，大批特警到場；微博熱搜第 29 名。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：亳州網紅超市老闆辱罵送貨司機，門店遭市民圍堵",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132918615405986055"
+        }
+      ],
+      "keywords": [
+        "亳州",
+        "超市",
+        "送貨司機",
+        "圍堵",
+        "特警",
+        "停車糾紛"
+      ]
+    },
+    {
+      "n": 10,
+      "section": "上期追蹤點回顧",
+      "kind": "headline_group",
+      "code": null,
+      "title": "會寧地震：評論區仍有人求救，保險已賠付 85 宗",
+      "category": "中國社會",
+      "summary": "12/16 凌晨會寧縣融媒體評論區仍有人留言求救，說等不到救援物資；甘肅金融監管局稱截至 12/15 晚已賠付 85 宗、1,825.91 萬元，死亡救助最高 40 萬元。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": "「官方禁止越級求助」只見聚合站，原始出處沒找到。",
+      "links": [
+        {
+          "t": "X 李老師：會寧融媒體評論區仍有人求救",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132981529655841167"
+        },
+        {
+          "t": "星島頭條：甘肅會寧地震：災前政府已為每人買保險 最多賠 40 萬",
+          "u": "https://www.stheadline.com/realtime-china/3648529/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A758%E7%B4%9A%E5%9C%B0%E9%9C%87%E7%81%BD%E5%89%8D%E6%94%BF%E5%BA%9C%E5%B7%B2%E7%82%BA%E6%AF%8F%E4%BA%BA%E8%B2%B7%E4%BF%9D%E9%9A%AA-%E6%9C%80%E5%A4%9A%E8%B3%A040%E8%90%AC"
+        },
+        {
+          "t": "阿波羅新聞網（聚合站）：甘肅地震：官方禁越級求助",
+          "u": "https://www.aboluowang.com/2026/1215/2470699.html"
+        }
+      ],
+      "keywords": [
+        "會寧",
+        "甘肅地震",
+        "求救",
+        "救援物資",
+        "保險",
+        "越級求助"
+      ]
+    },
+    {
+      "n": 11,
+      "section": "上期追蹤點回顧",
+      "kind": "headline_group",
+      "code": null,
+      "title": "天津機場註銷護照：已有人做",
+      "category": "中國社會",
+      "summary": "12/14 搶先題。王劍 12/16 發了「一週註銷 300 多本」的短片（查時 8,453 次），已經有人做。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 王劍：傳天津機場一週註銷 300 多本護照",
+          "u": "https://twitter.com/wongkim728/status/2133099300196610131"
+        },
+        {
+          "t": "YouTube 王劍每日觀察：謹慎回國！傳天津機場一週註銷 300 多本護照",
+          "u": "https://www.youtube.com/watch?v=JckFhzcE78A"
+        }
+      ],
+      "keywords": [
+        "天津機場",
+        "註銷護照",
+        "護照",
+        "限制出境",
+        "王劍"
+      ]
+    },
+    {
+      "n": 12,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "雲南曲靖編外人員五個月沒發工資，多省網友曬欠薪",
+      "category": "中國經濟",
+      "summary": "曲靖一名編外人員說五個月沒發工資，「問就是財政沒錢」；雲南、山西、廣西、河北網友跟著曬欠薪，有人說 18 個月沒發。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：曲靖編外人員五個月沒發工資",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133019286843113909"
+        }
+      ],
+      "keywords": [
+        "曲靖",
+        "編外人員",
+        "欠薪",
+        "沒發工資",
+        "財政沒錢"
+      ]
+    },
+    {
+      "n": 13,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "玩梗「麥麥蛋撻」，微博帳號以涉時政有害信息被封",
+      "category": "中國社會",
+      "summary": "網友玩梗「麥當勞熱乎乎的麥麥蛋撻」，微博帳號以「涉時政有害信息」被封，可接上期的「朱熹」。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：玩梗「麥麥蛋撻」，微博被封",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132833051638140975"
+        }
+      ],
+      "keywords": [
+        "麥麥蛋撻",
+        "麥當勞",
+        "微博被封",
+        "玩梗",
+        "有害信息"
+      ]
+    },
+    {
+      "n": 14,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "國行蘋果 AI 上線，照片裡的五星紅旗消除不了",
+      "category": "科技",
+      "summary": "國行蘋果 AI 上線，網友說照片裡有五星紅旗，連路人都消除不了。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：國行蘋果 AI 上線，五星紅旗消除不了",
+          "u": "https://twitter.com/whyyoutouzhele/status/2133004185146712454"
+        }
+      ],
+      "keywords": [
+        "蘋果 AI",
+        "國行",
+        "五星紅旗",
+        "消除",
+        "蘋果"
+      ]
+    },
+    {
+      "n": 15,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "河北邯鄲曲周約 4,500 畝耕地被強徵",
+      "category": "中國社會",
+      "summary": "河北邯鄲曲周縣約 4,500 畝耕地被強徵，村民說沒簽任何協議。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：邯鄲曲周約 4,500 畝耕地遭強徵",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132913581817790772"
+        }
+      ],
+      "keywords": [
+        "邯鄲",
+        "曲周",
+        "耕地",
+        "強徵",
+        "徵地"
+      ]
+    },
+    {
+      "n": 16,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "貨車司機交 5 萬赴德打工，工作簽變學習簽",
+      "category": "中國社會",
+      "summary": "貨車司機交 5 萬元赴德國打工，工作簽變學習簽，拒付尾款後駕照被扣。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：貨車司機交 5 萬赴德打工，工作簽變學習簽",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132996629267698147"
+        }
+      ],
+      "keywords": [
+        "貨車司機",
+        "德國打工",
+        "工作簽",
+        "學習簽",
+        "駕照被扣"
+      ]
+    },
+    {
+      "n": 17,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "上海機場防爆保安兼職「早班」長達 20 小時",
+      "category": "中國社會",
+      "summary": "上海一兼職群招機場防爆保安，「早班」長達 20 小時。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": null,
+      "links": [
+        {
+          "t": "X 李老師：機場防爆保安「早班」20 小時",
+          "u": "https://twitter.com/whyyoutouzhele/status/2132845639780409558"
+        }
+      ],
+      "keywords": [
+        "防爆保安",
+        "機場保安",
+        "兼職",
+        "20 小時",
+        "上海機場"
+      ]
+    },
+    {
+      "n": 18,
+      "section": "備選池",
+      "kind": "headline_group",
+      "code": null,
+      "title": "黃仁勳：國會檢視閉門證詞，輝達暫停對華供應部分晶片",
+      "category": "美中關係",
+      "summary": "紐時說黃仁勳在國會閉門聽證承認與更多外籍人士有性關係，國會在檢視證詞；英偉達暫停向中國客戶供應多款符合出口管制的晶片。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "",
+      "score": null,
+      "heat": null,
+      "risk": "台灣和美國媒體都在大做，不是空白題。",
+      "links": [
+        {
+          "t": "中央社：紐時：黃仁勳認與更多外籍人士有性關係 國會檢視證詞",
+          "u": "https://www.cna.com.tw/news/aopl/202612160041.aspx"
+        },
+        {
+          "t": "法廣：英偉達暫停向中國客戶供應多款符合出口管制規定的 AI 晶片",
+          "u": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261215-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9A%82%E5%81%9C%E5%90%91%E4%B8%AD%E5%9B%BD%E5%AE%A2%E6%88%B7%E4%BE%9B%E5%BA%94%E5%A4%9A%E6%AC%BE%E7%AC%A6%E5%90%88%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A7%84%E5%AE%9A%E7%9A%84ai%E8%8A%AF%E7%89%87"
+        }
+      ],
+      "keywords": [
+        "黃仁勳",
+        "英偉達",
+        "輝達",
+        "聽證",
+        "晶片",
+        "出口管制",
+        "停供"
+      ]
+    },
+    {
+      "n": 19,
+      "section": "排除建議",
+      "kind": "headline_group",
+      "code": null,
+      "title": "丁薛祥被查傳言（建議排除）",
+      "category": "中國政局",
+      "summary": "上期已排除。江峰做了一集（查時 126,544 次），但仍沒有任何來源；推上說法互相矛盾。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "建議直接排除",
+      "score": null,
+      "heat": null,
+      "risk": "沒有任何來源。",
+      "links": [
+        {
+          "t": "X Chiu Fong：「丁今天已經出現了」",
+          "u": "https://twitter.com/Mr2hourslater/status/2133153175318475238"
+        },
+        {
+          "t": "X Edwin Chiang：「丁薛祥的麻煩不會小」",
+          "u": "https://twitter.com/EdwinHChiang/status/2133157544659128326"
+        },
+        {
+          "t": "YouTube 江峰時刻：丁薛祥危機直逼常委會",
+          "u": "https://www.youtube.com/watch?v=q3Ycpvh7jMA"
+        }
+      ],
+      "keywords": [
+        "丁薛祥",
+        "被查",
+        "常委",
+        "傳言",
+        "江峰"
+      ]
+    },
+    {
+      "n": 20,
+      "section": "排除建議",
+      "kind": "headline_group",
+      "code": null,
+      "title": "「習近平病了？G20 再度劇烈咳嗽」（建議排除）",
+      "category": "中國政局",
+      "summary": "只有畫面，往健康上推沒有根據。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "建議直接排除",
+      "score": null,
+      "heat": null,
+      "risk": "沒有根據。",
+      "links": [
+        {
+          "t": "X 大紀元爆料平台：「習近平病了？G20 峰會再度劇烈咳嗽」",
+          "u": "https://twitter.com/china_epoch/status/2132900283143328186"
+        }
+      ],
+      "keywords": [
+        "習近平病了",
+        "咳嗽",
+        "健康",
+        "G20 咳嗽"
+      ]
+    },
+    {
+      "n": 21,
+      "section": "排除建議",
+      "kind": "headline_group",
+      "code": null,
+      "title": "上海清市場是「新市委書記清理低端人口」（建議排除）",
+      "category": "中國政局",
+      "summary": "推主個人評論，沒有根據；頭條只講事件本身。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "建議直接排除",
+      "score": null,
+      "heat": null,
+      "risk": "沒有根據。",
+      "links": [
+        {
+          "t": "X 亚军&王歪嘴：新市委書記「清低端人口」（個人評論）",
+          "u": "https://twitter.com/yajunwwz/status/2133113360011128908"
+        }
+      ],
+      "keywords": [
+        "低端人口",
+        "新市委書記",
+        "上海市委書記",
+        "清理"
+      ]
+    },
+    {
+      "n": 22,
+      "section": "排除建議",
+      "kind": "headline_group",
+      "code": null,
+      "title": "南京、成都、廣西中學食堂、廣播社、家委會新聞（建議排除）",
+      "category": "中國社會",
+      "summary": "涉及未成年人，不列題。",
+      "angle": null,
+      "title_ideas": [],
+      "suggest": "建議直接排除",
+      "score": null,
+      "heat": null,
+      "risk": "涉及未成年人。",
+      "links": [],
+      "keywords": [
+        "中學食堂",
+        "廣播社",
+        "家委會",
+        "南京",
+        "成都",
+        "廣西"
+      ]
+    }
+  ]
+}

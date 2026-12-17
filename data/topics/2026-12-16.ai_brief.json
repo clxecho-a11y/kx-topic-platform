@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-16",
+  "kind": "ai_brief",
+  "doc_title": "2026-12-16_800_选题简报.pdf",
+  "doc_src": "004012cb6bab",
+  "legend": "組別A/B/C（文件未定義）；各條列出適合的頻道與主持",
+  "note": "8:00 檔。第 1 條有一個來源網址在文件裡斷行不完整，未收。",
+  "topics": [
+    {
+      "n": 1,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "1",
+      "title": "特習會落幕：新華社稱川普願多賣芯片、對台政策不變",
+      "category": "美中關係",
+      "summary": "川普與習近平在邁阿密 G20 期間會面並在 Doral 晚宴，會談近 3 小時。新華社稱川普願多出口芯片、不支持台獨；美方未詳細說明，台灣外交部稱是認知操作。",
+      "angle": "「不支持台獨」「願多賣芯片」只出自中方讀稿，美方是否認可？三小時晚宴為何沒有簽署文件？",
+      "title_ideas": [
+        "美中元首吃了 3 小時晚飯，北京說美國答應多賣芯片、不挺台獨，美國沒吭聲"
+      ],
+      "suggest": "A 組：方偉時間（中方單方面放話的套路）、天亮論政（芯片換什麼）；B 組：薇羽看世間；C 組：大時局。主持：方偉、章天亮",
+      "score": null,
+      "heat": "X 討論量 3577 帖（特朗普＋習近平）、1584 帖（＋芯片）、752 帖（＋台灣）；媒體報道 11–21 家",
+      "risk": "中方說法美方未證實。",
+      "links": [
+        {
+          "t": "南華早報：習川晚宴談芯片出口與台灣",
+          "u": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways"
+        },
+        {
+          "t": "CNBC：美國將向中國出口更多芯片",
+          "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "t": "彭博：G20 成果包括美中芯片合作",
+          "u": "https://www.bloomberg.com/news/newsletters/2026-12-16/g20-wins-include-us-china-chip-cooperation-after-private-dinner"
+        },
+        {
+          "t": "美聯社：川普、習近平 G20",
+          "u": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
+        }
+      ],
+      "keywords": [
+        "特習會",
+        "川習會",
+        "晚宴",
+        "芯片",
+        "晶片",
+        "台獨",
+        "對台政策",
+        "新華社",
+        "認知操作",
+        "G20"
+      ]
+    },
+    {
+      "n": 2,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "2",
+      "title": "川普談黃仁勳風波：「別把他逼去中國」；輝達暫停對華部分芯片",
+      "category": "美中關係",
+      "summary": "川普稱曾向習近平提起黃仁勳風波、力挺黃仁勳，警告別把他逼去中國。路透稱英偉達暫停向中國客戶供應部分合規 AI 芯片；華爾街日報稱中國軍方仍在訂購英偉達芯片。",
+      "angle": "總統介入私人公司人事是否越界；停供與「願多賣芯片」說法互相矛盾。",
+      "title_ideas": [
+        "美國總統親自替英偉達老闆說話：別逼他跑去中國"
+      ],
+      "suggest": "A 組：天亮論政、靖遠開講；B 組：薇羽看世間。主持：唐靖遠、陳薇羽",
+      "score": null,
+      "heat": "X 討論量 999 帖（黃仁勳＋特朗普）、100 帖（英偉達＋中國＋出口）",
+      "risk": "英偉達未證實停供。",
+      "links": [
+        {
+          "t": "聯合新聞網：川普談黃仁勳風波",
+          "u": "https://udn.com/news/story/125066/9943259"
+        },
+        {
+          "t": "紐約時報：黃仁勳、英偉達與川普",
+          "u": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+        },
+        {
+          "t": "華爾街日報：中國軍方訂購英偉達芯片",
+          "u": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6"
+        }
+      ],
+      "keywords": [
+        "黃仁勳",
+        "英偉達",
+        "輝達",
+        "逼去中國",
+        "芯片",
+        "晶片",
+        "停供",
+        "出口管制",
+        "解放軍"
+      ]
+    },
+    {
+      "n": 3,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "3",
+      "title": "紐約遇害廣西女工黃少靈：親屬悼文轉發破萬後遭微博刪除",
+      "category": "華人社區",
+      "summary": "39 歲廣西籍女工黃少靈 11/6 在紐約法拉盛按摩店遇害，嫌犯為假釋中男子，已被起訴。堂侄女 12/12 在微博發悼文，網友稱 1.2 萬轉發後於 12/14 被刪。",
+      "angle": "一篇家屬悼文為何要刪；與梁傑財案同月，「在家鄉謀生為何這麼難」。",
+      "title_ideas": [
+        "中國女工在美國遇害，家人寫的悼念文章在中國網上被刪了"
+      ],
+      "suggest": "A 組：早安中國（民生對照）、老北京茶館；B 組：珍Talk。主持：高潔、劉卓與李政",
+      "score": null,
+      "heat": "X 討論量 3322 帖",
+      "risk": "刪帖細節出自網友轉述，待核實。",
+      "links": [
+        {
+          "t": "X 李老師：黃少靈悼文",
+          "u": "https://x.com/whyyoutouzhele/status/2133049489078231273"
+        },
+        {
+          "t": "世界日報：黃少靈案",
+          "u": "https://www.worldjournal.com/wj/story/121382/9942919"
+        },
+        {
+          "t": "中央社：法拉盛按摩店命案",
+          "u": "https://www.cna.com.tw/news/aopl/202612100079.aspx"
+        },
+        {
+          "t": "澎湃：黃少靈",
+          "u": "https://www.thepaper.cn/newsDetail_forward_34664095"
+        }
+      ],
+      "keywords": [
+        "黃少靈",
+        "黃少玲",
+        "法拉盛",
+        "按摩店",
+        "悼文",
+        "廣西女工",
+        "77 刀",
+        "微博刪除",
+        "遇害"
+      ]
+    },
+    {
+      "n": 4,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "4",
+      "title": "高市早苗與習近平 G20 場邊交談約 90 秒，日中關係要解凍？",
+      "category": "國際",
+      "summary": "G20 場邊，日本首相高市早苗與習近平交談約 90 秒，是「台灣有事」發言引發日中關係惡化以來最長的一次接觸；高市對外披露了交談內容。",
+      "angle": "90 秒算不算解凍；北京是否仍要求高市收回「台灣有事」說法。",
+      "title_ideas": [
+        "中日吵了一年，兩國領導人終於站著聊了一分半鐘"
+      ],
+      "suggest": "A 組：方菲時間、真觀點。主持：方菲、真飛",
+      "score": null,
+      "heat": "X 討論量 231 帖；媒體報道 13 家",
+      "risk": null,
+      "links": [
+        {
+          "t": "中央社：高市早苗與習近平交談",
+          "u": "https://www.cna.com.tw/news/acn/202612160279.aspx"
+        },
+        {
+          "t": "聯合新聞網：高市與習近平交談",
+          "u": "http://udn.com/news/story/7331/9944279"
+        },
+        {
+          "t": "X 李老師：高市早苗披露與習近平 90 秒對話",
+          "u": "https://x.com/whyyoutouzhele/status/2133147626346610981"
+        }
+      ],
+      "keywords": [
+        "高市早苗",
+        "90 秒",
+        "日中關係",
+        "中日關係",
+        "台灣有事",
+        "解凍",
+        "日本首相"
+      ]
+    },
+    {
+      "n": 5,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "5",
+      "title": "吉林省委常委、統戰部長邱江被查；孟慶豐落馬後續",
+      "category": "中國政局",
+      "summary": "人民網、新華網發布吉林省委常委、統戰部部長邱江被查。另有新唐人對公安高官孟慶豐落馬的解讀（屬評論）。",
+      "angle": "東北省級班子接連出事；統戰系統反腐信號。",
+      "title_ideas": [
+        "吉林省又一位省級高官被查"
+      ],
+      "suggest": "A 組：新聞看點 李沐陽、靖遠開講。主持：李沐陽、四方論政",
+      "score": null,
+      "heat": "官方媒體 3 家報道；X 討論量 72 帖（只記錄）",
+      "risk": null,
+      "links": [
+        {
+          "t": "人民網：邱江被查",
+          "u": "http://politics.people.com.cn/n1/2026/1216/c461001-40852527.html"
+        },
+        {
+          "t": "新華網：邱江被查",
+          "u": "https://www.news.cn/legal/20261216/9b82786e35104aa08ed3fe73928a4129/c.html"
+        },
+        {
+          "t": "新唐人：孟慶豐落馬解讀",
+          "u": "https://www.ntdtv.com/gb/2026/12/15/a104159486.html"
+        }
+      ],
+      "keywords": [
+        "邱江",
+        "吉林省委常委",
+        "統戰部長",
+        "孟慶豐",
+        "落馬",
+        "被查",
+        "吉林"
+      ]
+    },
+    {
+      "n": 6,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "6",
+      "title": "中共人事：網傳丁薛祥「不妙」（未證實）",
+      "category": "中國政局",
+      "summary": "大紀元、新唐人報道稱丁薛祥「不妙」傳聞四起，並稱其曾在北京與人私密聚會。官方無任何消息，屬網傳。",
+      "angle": "傳聞來源單一，可信度待核實；放風是否反映內鬥。",
+      "title_ideas": [
+        "中共高層又傳出要出事的大人物，官方沒回應"
+      ],
+      "suggest": "A 組：天亮論政；B 組：橫河評論。主持：圍爐夜話、章天亮",
+      "score": null,
+      "heat": "2 家媒體 4 條報道（來源立場單一）",
+      "risk": "未證實，官方無任何消息。",
+      "links": [
+        {
+          "t": "新唐人：丁薛祥傳聞",
+          "u": "https://www.ntdtv.com/gb/2026/12/16/a104159588.html"
+        },
+        {
+          "t": "大紀元：丁薛祥傳聞",
+          "u": "https://www.epochtimes.com/gb/26/12/16/n14908383.htm"
+        }
+      ],
+      "keywords": [
+        "丁薛祥",
+        "不妙",
+        "私密聚會",
+        "常委",
+        "傳聞",
+        "內鬥"
+      ]
+    },
+    {
+      "n": 7,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "7",
+      "title": "河北蠡縣合作社爆雷：六個村數億元存款取不出",
+      "category": "中國經濟",
+      "summary": "河北保定蠡縣長瑞合作社 12/13 起停止兌付，涉及六個村兩三千戶、數億元存款，村民連續兩天到縣政府門前維權。",
+      "angle": "地方金融監管缺位；維權是否被壓。",
+      "title_ideas": [
+        "河北農民把錢存進合作社，現在幾千戶人的錢拿不出來"
+      ],
+      "suggest": "A 組：早安中國、老北京茶館。主持：高潔、劉卓與李政",
+      "score": null,
+      "heat": "2 家媒體報道（只記錄）",
+      "risk": "金額和戶數出自看中國、大紀元報道，待核實。",
+      "links": [
+        {
+          "t": "阿波羅新聞網：蠡縣合作社",
+          "u": "https://www.aboluowang.com/2026/1216/2470978.html"
+        },
+        {
+          "t": "大紀元：河北蠡縣合作社爆雷",
+          "u": "https://www.epochtimes.com/gb/26/12/15/n14907830.htm"
+        }
+      ],
+      "keywords": [
+        "蠡縣",
+        "合作社",
+        "長瑞合作社",
+        "爆雷",
+        "停止兌付",
+        "保定",
+        "存款",
+        "村民"
+      ]
+    },
+    {
+      "n": 8,
+      "section": "一、中國新聞",
+      "kind": "deep_dive",
+      "code": "8",
+      "title": "台北上海雙城論壇落幕：上海副市長喊「兩岸一家親」，蔣萬安稱對峙越少越好",
+      "category": "台灣",
+      "summary": "上海副市長盧山在雙城論壇提「兩岸一家親」「同根同源」，台北市長蔣萬安稱兩岸飛機船艦對峙越少越好、強調對等尊嚴；民進黨質疑他是否敢當面要求中共停止擾台。",
+      "angle": "地方交流是統戰還是降溫；蔣萬安的措辭分寸。",
+      "title_ideas": [
+        "上海官員到台北喊「一家人」，台北市長怎麼接"
+      ],
+      "suggest": "A 組：方偉時間。主持：方偉",
+      "score": null,
+      "heat": "18 家媒體報道（蔣萬安）、10 家（落幕）；X 討論量 12 帖（只記錄）",
+      "risk": null,
+      "links": [
+        {
+          "t": "鏡新聞：雙城論壇",
+          "u": "https://www.mnews.tw/story/20261216sot1857001"
+        },
+        {
+          "t": "聯合新聞網：雙城論壇（一）",
+          "u": "https://udn.com/news/story/7331/9943920"
+        },
+        {
+          "t": "聯合新聞網：雙城論壇（二）",
+          "u": "https://udn.com/news/story/7331/9944081"
+        }
+      ],
+      "keywords": [
+        "雙城論壇",
+        "蔣萬安",
+        "盧山",
+        "兩岸一家親",
+        "台北上海",
+        "上海副市長",
+        "統戰"
+      ]
+    },
+    {
+      "n": 9,
+      "section": "二、美國政治",
+      "kind": "deep_dive",
+      "code": "9",
+      "title": "明尼蘇達檢方以謀殺罪起訴邊境巡邏隊員，聯邦政府表態要打官司",
+      "category": "美國",
+      "summary": "明尼蘇達亨內平縣檢方以謀殺罪起訴邊境巡邏隊員 Jesus Ochoa，涉及 Alex Pretti 死亡案。國土安全部稱起訴是「出於政治動機的報復」。",
+      "angle": "州檢方能否起訴執行聯邦任務的探員；移民執法的法律豁免邊界。",
+      "title_ideas": [
+        "地方檢察官起訴聯邦執法人員殺人，聯邦政府站出來護人"
+      ],
+      "suggest": "A 組：方偉時間（方偉早安美國）",
+      "score": null,
+      "heat": "X 討論量 4993 帖（Ochoa/Pretti）",
+      "risk": "司法部以聯邦管轄抗辯的正式文件待核實。",
+      "links": [
+        {
+          "t": "KTTC：國土安全部稱起訴是政治報復",
+          "u": "https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/"
+        },
+        {
+          "t": "紐約時報：Pretti 案的法律挑戰",
+          "u": "https://www.nytimes.com/2026/12/15/us/minnesota-ice-pretti-case-legal-challenges.html"
+        },
+        {
+          "t": "MinnPost：起訴聯邦探員的幾個問題",
+          "u": "https://www.minnpost.com/metro/2026/12/can-cedric-frazier-finish-what-mary-moriarty-started-and-other-questions-about-charging-a-federal-agent-in-alex-prettis-death/"
+        }
+      ],
+      "keywords": [
+        "明尼蘇達",
+        "邊境巡邏隊",
+        "Ochoa",
+        "Pretti",
+        "謀殺罪",
+        "國土安全部",
+        "Bovino",
+        "移民執法"
+      ]
+    },
+    {
+      "n": 10,
+      "section": "二、美國政治",
+      "kind": "deep_dive",
+      "code": "10",
+      "title": "道指一天跌 786 點、抹去 2026 全年漲幅；比特幣跌破 4.4 萬美元",
+      "category": "財經",
+      "summary": "12/15 道指跌 786 點收於 47,714，全年漲幅歸零，標普 500、納指同步下跌；報道稱與利率擔憂、AI 投資過熱有關。比特幣一度跌至約 43,629 美元。",
+      "angle": "AI 泡沫是不是開始破了；川普的經濟承諾。",
+      "title_ideas": [
+        "美國股市一天跌掉一整年的漲幅"
+      ],
+      "suggest": "A 組：方偉時間（方偉財經）",
+      "score": null,
+      "heat": "X 討論量 1034 帖（道指 786）、1428 帖（比特幣 44K）",
+      "risk": null,
+      "links": [
+        {
+          "t": "CNN：美股道指",
+          "u": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow"
+        },
+        {
+          "t": "紐約郵報：AI 焦慮打壓股市",
+          "u": "https://nypost.com/2026/12/15/business/dow-turns-red-for-2026-as-ai-anxieties-hammer-stock-market/"
+        },
+        {
+          "t": "The Block：比特幣跌破 44,000",
+          "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+        }
+      ],
+      "keywords": [
+        "道指",
+        "786 點",
+        "美股",
+        "大跌",
+        "比特幣",
+        "AI 泡沫",
+        "標普",
+        "納指"
+      ]
+    },
+    {
+      "n": 11,
+      "section": "二、美國政治",
+      "kind": "deep_dive",
+      "code": "11",
+      "title": "NBC：五角大樓擬派數百名士兵到關塔那摩「訓練」，對古巴加壓",
+      "category": "美國",
+      "summary": "NBC 獨家：美軍計劃未來幾週向古巴關塔那摩灣基地派駐可能數百名士兵進行訓練演習，正值美國對古巴加壓；目前沒有軍事行動。",
+      "angle": "是例行訓練還是對古巴施壓升級。",
+      "title_ideas": [
+        "美軍要往古巴旁邊的基地增兵，特朗普說古巴快有事了"
+      ],
+      "suggest": "B 組：橫河評論；C 組：大時局。主持：橫河",
+      "score": null,
+      "heat": "X 討論量 495 帖",
+      "risk": "川普稱古巴「可能很快有事」的原話待核實。",
+      "links": [
+        {
+          "t": "NBC：美軍計劃派兵關塔那摩",
+          "u": "https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743"
+        }
+      ],
+      "keywords": [
+        "關塔那摩",
+        "古巴",
+        "五角大樓",
+        "增兵",
+        "美軍",
+        "訓練演習"
+      ]
+    },
+    {
+      "n": 12,
+      "section": "二、美國政治",
+      "kind": "deep_dive",
+      "code": "12",
+      "title": "川普 G20 閉幕：稱「格陵蘭現在是我們的，永遠」，回應在自家度假村辦峰會",
+      "category": "美國",
+      "summary": "川普在邁阿密 G20 閉幕記者會稱美國「現在擁有格陵蘭，永遠」，宣稱 6250 億美元投資與採購；被問到把 G20 辦在自家 Doral 度假村時稱自己沒有腐敗。",
+      "angle": "「擁有」是什麼法律安排；總統家族生意與公務的利益衝突。",
+      "title_ideas": [
+        "特朗普辦完峰會說：格陵蘭永遠是美國的了"
+      ],
+      "suggest": "A 組：方偉時間（方偉早安美國）；B 組：珍Talk",
+      "score": null,
+      "heat": "X 討論量 194 帖（格陵蘭＋永遠）；媒體報道：CNN、AP、Hindustan Times",
+      "risk": null,
+      "links": [
+        {
+          "t": "CNN：川普稱擁有格陵蘭",
+          "u": "https://www.cnn.com/2026/12/15/politics/video/trump-greenland-have-forever-g20-digvid-vrtc"
+        },
+        {
+          "t": "Kurdistan24：G20 閉幕",
+          "u": "https://www.kurdistan24.net/en/story/960489"
+        },
+        {
+          "t": "美聯社：川普回應 Doral 辦 G20",
+          "u": "https://apnews.com/article/trump-g20-corruption-doral-581fbb14c0355814e7f8657aeb9c9912"
+        }
+      ],
+      "keywords": [
+        "格陵蘭",
+        "G20 閉幕",
+        "Doral",
+        "度假村",
+        "6250 億",
+        "丹麥",
+        "利益衝突"
+      ]
+    },
+    {
+      "n": 13,
+      "section": "三、其他高爭議",
+      "kind": "deep_dive",
+      "code": "13",
+      "title": "彭博：普京稱 2027 年 6 月前拿下整個頓巴斯才談和；俄導彈襲基輔 7 死",
+      "category": "國際",
+      "summary": "彭博報道普京對幕僚表示有信心在 2027 年 6 月前拿下頓巴斯全境，之後才準備和談。俄軍導彈襲擊基輔造成 7 人死亡，威特科夫和庫什納將再赴烏克蘭。",
+      "angle": "川普的和談路線還剩多少空間。",
+      "title_ideas": [
+        "普京放話：打下烏東全境之前不談"
+      ],
+      "suggest": "B 組：橫河評論；C 組：大時局。主持：橫河",
+      "score": null,
+      "heat": "X 討論量 246 帖；媒體報道：彭博、路透、Meduza",
+      "risk": null,
+      "links": [
+        {
+          "t": "彭博：普京稱 6 月前拿下頓巴斯",
+          "u": "https://www.bloomberg.com/news/articles/2026-12-15/putin-tells-aides-he-ll-take-all-of-ukraine-s-donbas-by-june"
+        },
+        {
+          "t": "路透：俄軍襲擊基輔",
+          "u": "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/"
+        }
+      ],
+      "keywords": [
+        "普京",
+        "頓巴斯",
+        "基輔",
+        "烏克蘭",
+        "和談",
+        "威特科夫",
+        "庫什納",
+        "澤連斯基"
+      ]
+    },
+    {
+      "n": 14,
+      "section": "四、科技與 AI 重大事件",
+      "kind": "deep_dive",
+      "code": "14",
+      "title": "英國首相警告 AI 網攻可能讓民眾取不到存款；黑客借微軟漏洞攻擊 80 多個美國機構",
+      "category": "科技",
+      "summary": "英國首相伯納姆稱網絡攻擊可能切斷民眾對銀行帳戶的訪問，災難性事件可能在幾週內發生。另據報道，黑客利用微軟嚴重漏洞攻擊 80 多個美國聯邦、州和地方機構。",
+      "angle": "政府示警是否誇大；美國機構為何集體失守。",
+      "title_ideas": [
+        "英國首相說：AI 黑客可能讓你幾週內取不出錢"
+      ],
+      "suggest": "A 組：靖遠開講、真觀點；B 組：薇羽看世間。主持：唐靖遠、真飛",
+      "score": null,
+      "heat": "X 討論量 236 帖（伯納姆＋網攻）、206 帖（微軟漏洞＋機構）",
+      "risk": null,
+      "links": [
+        {
+          "t": "衛報：伯納姆警告網攻威脅銀行帳戶",
+          "u": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+        },
+        {
+          "t": "路透：伯納姆談金融系統風險",
+          "u": "https://www.reuters.com/business/finance/uks-burnham-highlights-risks-financial-system-underline-cyber-threat-2026-12-16/"
+        },
+        {
+          "t": "Politico：黑客利用微軟漏洞",
+          "u": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+        },
+        {
+          "t": "Newsweek：聯邦機構遭攻擊",
+          "u": "https://www.newsweek.com/cyber-attackers-exploit-microsoft-flaw-to-hack-of-federal-agencies-report-12822183"
+        }
+      ],
+      "keywords": [
+        "AI 網攻",
+        "伯納姆",
+        "英國首相",
+        "微軟漏洞",
+        "黑客",
+        "駭客",
+        "銀行帳戶",
+        "網絡攻擊",
+        "NASA"
+      ]
+    },
+    {
+      "n": 15,
+      "section": "四、科技與 AI 重大事件",
+      "kind": "deep_dive",
+      "code": "15",
+      "title": "CISA 列入兩個「已遭利用」漏洞；OpenAI 披露 GPT-6 Cyber 能現場改寫攻擊",
+      "category": "科技",
+      "summary": "美國 CISA 12/15 將 VMware vCenter 認證繞過漏洞和 ONLYOFFICE 漏洞加入已遭利用清單。同日 OpenAI 發布研究，稱 GPT-6 Cyber 模型在運行中實時調整攻擊步驟。",
+      "angle": "AI 攻防能力公開後是否幫了攻擊者。",
+      "title_ideas": [
+        "美國政府發緊急漏洞警告，OpenAI 承認自家 AI 能自己改寫黑客攻擊"
+      ],
+      "suggest": "A 組：天亮論政；B 組：薇羽看世間。主持：章天亮、陳薇羽",
+      "score": null,
+      "heat": "X 討論量 261 帖（CISA）、322 帖（OpenAI＋NGINX）",
+      "risk": "OpenAI 研究細節（修復版本等）原文待逐字核對。",
+      "links": [
+        {
+          "t": "CISA：新增兩個已遭利用漏洞",
+          "u": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "t": "The Register：VMware vCenter 認證繞過漏洞遭利用",
+          "u": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+        },
+        {
+          "t": "OpenAI：研究披露",
+          "u": "https://openai.com/index/dynamic-weird-machine-programming/"
+        }
+      ],
+      "keywords": [
+        "CISA",
+        "VMware",
+        "vCenter",
+        "ONLYOFFICE",
+        "OpenAI",
+        "GPT-6",
+        "NGINX",
+        "漏洞"
+      ]
+    }
+  ]
+}
