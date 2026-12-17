@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "by": "claude-review",
+  "by": "claude-review-srt",
   "episodes": {
     "3kXg_021AGQ": [
       {"id": "1216b02", "sure": true},
@@ -8,43 +8,52 @@
       {"id": "1215h02", "sure": true}
     ],
     "lzk77_jKMdM": [
-      {"id": "1216b01", "sure": true},
-      {"id": "1216n08", "sure": false},
-      {"id": "1215h01", "sure": false},
-      {"id": "1216b06", "sure": true},
-      {"id": "1216n19", "sure": true},
-      {"id": "1215h08", "sure": true}
+      {"id": "1216b01", "sure": true, "segs": [1]},
+      {"id": "1216n08", "sure": false, "segs": [1]},
+      {"id": "1215h01", "sure": false, "segs": [1]},
+      {"id": "1216b06", "sure": true, "segs": [2]},
+      {"id": "1216n19", "sure": true, "segs": [2]},
+      {"id": "1215h08", "sure": true, "segs": [2]},
+      {"id": "1215h05", "sure": true, "segs": [3]}
     ],
     "5r5-WH3J1wg": [
-      {"id": "1216b02", "sure": true},
-      {"id": "1216n18", "sure": true}
+      {"id": "1216b02", "sure": true, "segs": [1]},
+      {"id": "1216n18", "sure": true, "segs": [1]},
+      {"id": "1215h02", "sure": false, "segs": [1]},
+      {"id": "1216b01", "sure": true, "segs": [0]},
+      {"id": "1216n08", "sure": false, "segs": [0]}
     ],
     "mY-Avau0u3A": [],
     "o5oDf06A_SY": [
-      {"id": "1215h05", "sure": false}
+      {"id": "1215h05", "sure": true, "segs": [1]}
     ],
     "7h2HCvlSNxs": [
-      {"id": "1215h05", "sure": false}
+      {"id": "1215h05", "sure": true, "segs": [1]}
     ],
     "3kQVzmTEr-Y": [
-      {"id": "1216b06", "sure": true},
-      {"id": "1216n19", "sure": true},
-      {"id": "1215h08", "sure": true},
-      {"id": "1215h07", "sure": true},
-      {"id": "1216n10", "sure": false}
+      {"id": "1216b06", "sure": true, "segs": [1]},
+      {"id": "1216n19", "sure": true, "segs": [1]},
+      {"id": "1215h08", "sure": true, "segs": [1]},
+      {"id": "1215h07", "sure": true, "segs": [2]},
+      {"id": "1216n10", "sure": true, "segs": [2]}
     ],
     "ImPDq9QGZFo": [
-      {"id": "1216b01", "sure": true},
-      {"id": "1215h01", "sure": true},
-      {"id": "1216n08", "sure": false}
+      {"id": "1216b01", "sure": true, "segs": [2]},
+      {"id": "1215h01", "sure": true, "segs": [2]},
+      {"id": "1216n08", "sure": false, "segs": [2]},
+      {"id": "1215h05", "sure": true, "segs": [1]}
     ],
     "mWHaCHsdnNk": [
-      {"id": "1216b01", "sure": true},
-      {"id": "1216b02", "sure": false},
-      {"id": "1215h02", "sure": false}
+      {"id": "1216b01", "sure": true, "segs": [0]},
+      {"id": "1216b02", "sure": false, "segs": [2]},
+      {"id": "1216n18", "sure": false, "segs": [2]},
+      {"id": "1215h02", "sure": false, "segs": [2]}
     ],
     "Z4n7LyiJsFE": [
-      {"id": "1216n04", "sure": false}
+      {"id": "1216n04", "sure": false, "segs": [4]}
+    ],
+    "ZMbktMZrmpE": [
+      {"id": "1215h05", "sure": true, "segs": [1]}
     ]
   }
 }
