@@ -1,0 +1,621 @@
+{
+ "date": "2026-12-17",
+ "kind": "ai_brief",
+ "doc_title": "2026-12-17_800_选题简报.pdf",
+ "doc_src": "baaa40505d18",
+ "legend": "組別A/B/C（文件未定義）；各條列出適合的頻道與主持",
+ "note": "8:00 檔。第 8 條有一個來源網址在文件裡斷行不完整，未收。文件末段另有比特幣與美股行情，未列為選題。",
+ "topics": [
+  {
+   "n": 1,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "哈爾濱屠宰廠被曝宰售瀕死病豬，數百噸豬肉流向山東；揭黑報道接連被刪",
+   "category": "中國社會",
+   "summary": "哈爾濱一家定點屠宰企業被曝宰售瀕死病豬，數百噸豬胴體流向山東企業；澎湃暗訪及《新華日報》相關文章據稱被刪，網友翻出該企業四年前的檢疫爭議。",
+   "angle": "病豬肉流向和監管責任；報道為何被刪；「特供」與普通人吃的肉是兩套標準嗎。",
+   "title_ideas": [
+    "中國東北工廠被曝賣病死豬肉，幾百噸流向外省，相關報道一篇篇被刪"
+   ],
+   "suggest": "A 組：早安中國（民生對照）、老北京茶館；B 組：薇羽看世間。主持：早安中國、陳薇羽",
+   "score": null,
+   "heat": "X 討論量近 24 小時約 212 帖（哈爾濱＋病豬）；媒體報道：雷達計 3 家 6 條",
+   "risk": "新聞類來源為阿波羅網等（立場偏單一），多數細節出自網友投稿，未獨立核實。",
+   "links": [
+    {
+     "t": "X 李老師：哈爾濱病豬",
+     "u": "https://x.com/whyyoutouzhele/status/2133502472178069781"
+    },
+    {
+     "t": "X 李老師：哈爾濱病豬（續）",
+     "u": "https://x.com/whyyoutouzhele/status/2133497429207159207"
+    },
+    {
+     "t": "阿波羅網：哈爾濱病豬",
+     "u": "https://www.aboluowang.com/2026/1217/2471510.html"
+    }
+   ],
+   "keywords": [
+    "哈爾濱",
+    "病豬",
+    "病死豬",
+    "豬肉",
+    "瀕死",
+    "屠宰",
+    "山東",
+    "報道被刪",
+    "新華日報",
+    "食品安全"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "美國國會通過《法輪功及強摘器官受害者保護法》，送川普簽署",
+   "category": "美中關係",
+   "summary": "眾議院 12/16 通過參議員克魯茲、默克利提出的兩黨法案（S.4009），要求對參與中共強摘器官的人實施制裁；參院此前已通過，法案送交川普簽署。通過時間恰在習近平離開邁阿密 G20 當天。",
+   "angle": "川普剛和習近平熱絡會談，會不會簽？北京如何反應；制裁能否落到具體人頭。",
+   "title_ideas": [
+    "美國國會一致過關：制裁中國強摘器官，就差川普簽字"
+   ],
+   "suggest": "A 組：天亮論政、方偉時間；B 組：橫河評論；C 組：大時局。主持：章天亮、方偉",
+   "score": null,
+   "heat": "X 討論量近 24 小時 2087 帖（強摘器官／法輪功保護法／organ harvesting）",
+   "risk": "川普是否簽署待看。",
+   "links": [
+    {
+     "t": "克魯茲辦公室新聞稿：法案送交總統",
+     "u": "https://www.cruz.senate.gov/newsroom/press-releases/sens-cruz-merkley-bipartisan-bill-against-china-forced-organ-harvesting-heads-to-presidents-desk"
+    },
+    {
+     "t": "Export Compliance Daily：制裁強摘器官法案獲國會通過",
+     "u": "https://exportcompliancedaily.com/article/2026/12/17/sanctions-bill-to-fight-organ-harvesting-in-china-clears-congress-2612160077"
+    },
+    {
+     "t": "The Epoch Times：眾院通過法輪功保護法",
+     "u": "https://www.theepochtimes.com/us/house-passes-falun-gong-and-victims-of-forced-organ-harvesting-protection-act-6137262"
+    },
+    {
+     "t": "X tchigtvnews：代表帖",
+     "u": "https://x.com/tchigtvnews/status/2133347589663961290"
+    }
+   ],
+   "keywords": [
+    "法輪功保護法",
+    "法輪功",
+    "S.4009",
+    "強摘器官",
+    "活摘",
+    "眾議院",
+    "眾院",
+    "克魯茲",
+    "川普簽字",
+    "制裁"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "川普：願賣中國「非頂級」芯片，還稱習近平很尊重黃仁勳",
+   "category": "美中關係",
+   "summary": "川普透露與習近平晚宴聚焦芯片與伊朗，願意向中國出售非頂級芯片，稱習近平很尊重黃仁勳、反對伊朗擁核。延續自 12/16 簡報第 1 條。",
+   "angle": "「非頂級」怎麼界定；和國會正在追查的出口管制是否衝突（見第 13、14 條）。",
+   "title_ideas": [
+    "川普親口說：可以賣芯片給中國，但不賣最好的"
+   ],
+   "suggest": "A 組：靖遠開講、天亮論政；B 組：薇羽看世間；C 組：大時局。主持：唐靖遠、章天亮、陳薇羽",
+   "score": null,
+   "heat": "媒體報道：雷達計 19 家 22 條；X 討論量近 24 小時約 162 帖（黃仁勳＋習近平）",
+   "risk": "內容主要來自川普單方轉述，中方未證實。",
+   "links": [
+    {
+     "t": "富聯網：川普談芯片",
+     "u": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6394566001&PU=0050"
+    },
+    {
+     "t": "X SkylineReport：代表帖",
+     "u": "https://x.com/SkylineReport/status/2133392600258220432"
+    }
+   ],
+   "keywords": [
+    "芯片",
+    "晶片",
+    "非頂級",
+    "黃仁勳",
+    "英偉達",
+    "輝達",
+    "晚宴",
+    "伊朗",
+    "川習會",
+    "出口管制"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "網傳李強外甥涉上兆元鋰礦爭議，已被中紀委上報（未證實）",
+   "category": "中國政治",
+   "summary": "自由時報稱，國務院總理李強的外甥涉及上兆元鋰礦爭議，傳已被中紀委上報。",
+   "angle": "傳聞可信度；是否預示李強地位變化。",
+   "title_ideas": [
+    "中國二號人物的外甥被傳捲入巨額鋰礦案"
+   ],
+   "suggest": "A 組：新聞看點、靖遠開講。主持：四方論政或圍爐夜話、唐靖遠",
+   "score": null,
+   "heat": "新聞類：自由時報 1 家；X 討論量近 24 小時約 11 帖，量小",
+   "risk": "僅一家媒體、措辭為「傳」，未經證實，不能定性。",
+   "links": [
+    {
+     "t": "自由時報：李強外甥涉鋰礦爭議",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5675448"
+    }
+   ],
+   "keywords": [
+    "李強",
+    "外甥",
+    "鋰礦",
+    "中紀委",
+    "總理"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "丁薛祥「落馬」傳聞一天破功：現身全國高校思政工作會議",
+   "category": "中國政治",
+   "summary": "12/15 海外社交媒體盛傳政治局常委丁薛祥落馬；X 帖稱他 12/16 現身全國高校思想政治工作會議並部署工作，中組部、統戰部、中宣部、公安部負責人陪同。延續自 12/16 簡報第 6 條。",
+   "angle": "海外「落馬」傳聞的可信度；露面是否等於安全。",
+   "title_ideas": [
+    "傳說倒台的中共七常委之一，第二天就出來開會了"
+   ],
+   "suggest": "A 組：新聞看點。主持：四方論政或圍爐夜話、李沐陽",
+   "score": null,
+   "heat": "X 討論量近 24 小時 169 帖（丁薛祥）",
+   "risk": "官媒原文連結待核實。",
+   "links": [
+    {
+     "t": "X 王劍：丁薛祥現身高校思政會議",
+     "u": "https://x.com/wongkim728/status/2133315883569234051"
+    },
+    {
+     "t": "X ask_flash7：相關帖",
+     "u": "https://x.com/ask_flash7/status/2133376510262439992"
+    }
+   ],
+   "keywords": [
+    "丁薛祥",
+    "落馬",
+    "傳聞",
+    "思政會議",
+    "常委",
+    "被查"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "一年 65 名中管幹部落馬，追平去年全年紀錄",
+   "category": "中國政治",
+   "summary": "據港媒（聯合新聞網等）統計，近一年來已有 65 名中管幹部落馬，追平 2025 年全年紀錄。",
+   "angle": "反腐為何越抓越多；落馬者的行業與派系分布。",
+   "title_ideas": [
+    "中國一年抓了 65 個高官，已經追平去年一整年"
+   ],
+   "suggest": "A 組：新聞看點、天亮論政；C 組：大時局。主持：李沐陽、章天亮",
+   "score": null,
+   "heat": "新聞類：雷達計 5 家 7 條；X 討論量近 24 小時 0 帖",
+   "risk": "統計口徑待核實。",
+   "links": [
+    {
+     "t": "聯合新聞網：65 名中管幹部落馬",
+     "u": "https://udn.com/news/story/7331/9945536"
+    },
+    {
+     "t": "聯合新聞網：相關報道",
+     "u": "https://udn.com/news/story/7331/9945319"
+    }
+   ],
+   "keywords": [
+    "中管幹部",
+    "落馬",
+    "65",
+    "反腐",
+    "第65虎",
+    "打虎"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "邁阿密 G20：紐約法拉盛男子衝向習近平車隊被捕",
+   "category": "華人社區",
+   "summary": "邁阿密 G20 期間，一名來自紐約法拉盛的 64 歲男子突破封鎖線衝向習近平車隊，後方車輛急剎，男子被捕；據稱攜有信件。",
+   "angle": "安保漏洞；信件寫了什麼（未證實，勿推測）。",
+   "title_ideas": [
+    "習近平在美國的車隊，被一名華人老人衝了過去"
+   ],
+   "suggest": "A 組：大宇拍案驚奇、方偉時間。主持：大宇、方偉",
+   "score": null,
+   "heat": "新聞類：自由時報；X 討論量近 24 小時約 3 帖",
+   "risk": "新聞類僅自由時報一家，X 側轉述 CBS；動機和信件內容未證實。",
+   "links": [
+    {
+     "t": "自由時報：男子衝向習近平車隊",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5675888"
+    },
+    {
+     "t": "X 李老師：64 歲男子攜信衝向習近平車隊被捕",
+     "u": "https://x.com/whyyoutouzhele/status/2133447097571745862"
+    }
+   ],
+   "keywords": [
+    "法拉盛",
+    "習近平車隊",
+    "車隊",
+    "遞信",
+    "信件",
+    "邁阿密",
+    "G20",
+    "被捕",
+    "衝向"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "川習會後台灣說法打架：北京說川普不支持賴清德，川普說幾乎沒談台灣",
+   "category": "台灣",
+   "summary": "中方稱川普不支持台灣領導人的想法與舉動；川普本人說幾乎沒談台灣；美官員稱對台政策未變、尚未考慮賴清德訪美；台灣陸委會反駁北京曲解。",
+   "angle": "誰在曲解；美國對台政策到底變沒變。",
+   "title_ideas": [
+    "中美元首會面後，關於台灣，北京和白宮說的不一樣"
+   ],
+   "suggest": "A 組：方偉時間、真觀點。主持：方偉、真飛",
+   "score": null,
+   "heat": "新聞類：雷達計 20 家 42 條；X 討論量近 24 小時約 19 帖（川普＋賴清德）",
+   "risk": "不替任何一方下定論。",
+   "links": [
+    {
+     "t": "NOWnews：川習會後台灣說法",
+     "u": "https://www.nownews.com/news/6901675"
+    }
+   ],
+   "keywords": [
+    "台灣",
+    "賴清德",
+    "沒談台灣",
+    "對台政策",
+    "陸委會",
+    "曲解",
+    "川習會",
+    "新華社"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "甘肅會寧地震後：網友稱村民仍住危房、物資被村幹部入庫（未證實）",
+   "category": "中國社會",
+   "summary": "甘肅會寧 12/14 發生 5.8 級地震（X 平台自動生成摘要稱至少 62 死）。央視稱災民已全部安置，網友投稿稱震中周邊村民仍住危房、救災物資被村幹部直接入庫。延續自 12/16 簡報第 4 條。",
+   "angle": "官方通報與災民說法對不上；物資去向。",
+   "title_ideas": [
+    "官方說災民都安置好了，村民拍影片說還住在危房裡"
+   ],
+   "suggest": "A 組：早安中國；B 組：薇羽看世間。主持：早安中國、陳薇羽",
+   "score": null,
+   "heat": "大V類：李老師投稿帖；X 平台自動生成新聞摘要",
+   "risk": "指控未獨立核實。",
+   "links": [
+    {
+     "t": "X 李老師：會寧災民安置爭議",
+     "u": "https://x.com/whyyoutouzhele/status/2133472269632729168"
+    },
+    {
+     "t": "X 平台自動生成摘要",
+     "u": "https://x.com/i/trending/2132961030502236251"
+    }
+   ],
+   "keywords": [
+    "會寧",
+    "甘肅地震",
+    "地震",
+    "災民",
+    "危房",
+    "救災物資",
+    "村幹部"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "比亞迪巴西工廠中國工人討薪、申請入巴西工會，傳 3 人遭威脅（待核實）",
+   "category": "國際",
+   "summary": "比亞迪巴西工廠的中國外包工人因與當地工人待遇差異討薪，並申請加入巴西工會；X 轉述巴西媒體稱有 3 名工人疑遭綁架及死亡威脅。",
+   "angle": "中企海外用工；中國工人在海外反而能維權？",
+   "title_ideas": [
+    "中國車企在巴西的中國工人討薪，還想加入當地工會"
+   ],
+   "suggest": "A 組：老北京茶館；B 組：橫河評論。主持：老北京茶館",
+   "score": null,
+   "heat": "大V類：李老師三帖",
+   "risk": "僅 X 投稿與轉述，綁架威脅一條尤須核實。",
+   "links": [
+    {
+     "t": "X 李老師：比亞迪巴西工人",
+     "u": "https://x.com/whyyoutouzhele/status/2133512528697459067"
+    },
+    {
+     "t": "X 李老師：至少 80 名比亞迪中國外包工申請加入巴西工會",
+     "u": "https://x.com/whyyoutouzhele/status/2133477297042718787"
+    }
+   ],
+   "keywords": [
+    "比亞迪",
+    "巴西",
+    "工會",
+    "中國工人",
+    "討薪",
+    "欠薪",
+    "綁架",
+    "外包工"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "美國網紅「甲亢哥」中國行：愛國大V要求驅逐，重慶男子下跪求簽名",
+   "category": "中國社會",
+   "summary": "美國網紅 IShowSpeed（甲亢哥）在中國直播引發熱議：有愛國大V要求驅逐，重慶有男子當眾下跪求簽名；聯合早報稱他週五抵達香港。",
+   "angle": "「愛國」網民的雙重標準；官方借外國網紅做宣傳。",
+   "title_ideas": [
+    "美國頂流網紅到中國直播，有人要趕他走，有人給他下跪"
+   ],
+   "suggest": "A 組：老北京茶館；B 組：珍Talk。主持：週一爆料或老北京茶館",
+   "score": null,
+   "heat": "大V類：李老師帖；X 平台自動生成新聞摘要",
+   "risk": "X 細節為網友投稿，待核實。",
+   "links": [
+    {
+     "t": "X 李老師：甲亢哥中國行",
+     "u": "https://x.com/whyyoutouzhele/status/2133522595635200407"
+    },
+    {
+     "t": "聯合早報：IShowSpeed 週五抵港",
+     "u": "https://www.zaobao.com.sg/en/news/china/us-streamer-ishowspeed-arriving-hong-kong-friday-tourism-board-securing-filming-locations"
+    }
+   ],
+   "keywords": [
+    "甲亢哥",
+    "IShowSpeed",
+    "網紅",
+    "重慶",
+    "下跪",
+    "直播",
+    "愛國大V"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "12",
+   "title": "川普否決愛潑斯坦檔案第二法案，國會兩院準備推翻否決",
+   "category": "美國",
+   "summary": "川普否決要求公開更多愛潑斯坦檔案的法案，國會兩院準備投票推翻否決，舒默嚴厲批評。推翻否決需兩院各三分之二。延續自 12/16 簡報第 8 條。",
+   "angle": "眾議院 419–4 通過的法案為何被否；共和黨人會不會倒戈。",
+   "title_ideas": [
+    "川普一票否決公開愛潑斯坦檔案，國會要硬推翻"
+   ],
+   "suggest": "A 組：方偉時間；B 組：橫河評論；C 組：大時局。主持：方偉、橫河",
+   "score": null,
+   "heat": "X 討論量近 24 小時約 18,947 帖（Epstein＋Trump）；新聞類：雷達計 13 家 15 條",
+   "risk": "不推測否決動機。",
+   "links": [
+    {
+     "t": "紐約時報：川普否決愛潑斯坦檔案法案",
+     "u": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
+    },
+    {
+     "t": "金融時報：相關報道",
+     "u": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4"
+    },
+    {
+     "t": "X drhossamsamy65：代表帖",
+     "u": "https://x.com/drhossamsamy65/status/2133383768530395381"
+    }
+   ],
+   "keywords": [
+    "愛潑斯坦",
+    "艾普斯坦",
+    "Epstein",
+    "否決",
+    "檔案",
+    "推翻否決",
+    "舒默"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "13",
+   "title": "商務部長盧特尼克今天參院作證：被指擱置對華芯片限制、放行 85 萬顆 AI 芯片",
+   "category": "美中關係",
+   "summary": "盧特尼克今天到參院銀行委員會作證；華爾街日報稱他在警告不斷時擱置了對華芯片限制，此前商務部放行 85 萬顆 AI 芯片銷中國。",
+   "angle": "芯片放行是否損害國安；與川普「賣非頂級芯片」口徑的關係。",
+   "title_ideas": [
+    "美國管芯片出口的部長，今天要被參議員當面質問為何放行對華芯片"
+   ],
+   "suggest": "A 組：早安中國、靖遠開講；C 組：大時局。主持：高潔、唐靖遠",
+   "score": null,
+   "heat": "X 討論量近 24 小時約 842 帖（盧特尼克＋芯片）；新聞類：華爾街日報、Politico、華盛頓郵報等雷達計 6 家 7 條",
+   "risk": "聽證尚未舉行，結果需當天更新。",
+   "links": [
+    {
+     "t": "華爾街日報：盧特尼克擱置對華芯片限制",
+     "u": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6"
+    },
+    {
+     "t": "Politico：盧特尼克作證",
+     "u": "https://www.politico.com/live-updates/2026/12/17/congress/tim-scott-howard-lutnick-testimony-remarks-01217228"
+    },
+    {
+     "t": "華盛頓郵報：輪到盧特尼克",
+     "u": "https://www.washingtonpost.com/politics/2026/12/17/its-howard-lutnicks-turn-barrel/"
+    }
+   ],
+   "keywords": [
+    "盧特尼克",
+    "商務部長",
+    "芯片",
+    "晶片",
+    "85萬",
+    "聽證",
+    "作證",
+    "出口管制",
+    "參院"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "14",
+   "title": "美議員擴大追查英偉達芯片流向中國，台灣、韓國等 10 國被點名",
+   "category": "美中關係",
+   "summary": "美國國會議員擴大追查英偉達芯片是否流入中國，台灣、韓國等 10 國列入調查；美方指高階 AI 芯片自台灣走私，台灣經濟部稱數起案件在司法調查中。",
+   "angle": "台灣被點名的衝擊；出口管制漏洞在哪。",
+   "title_ideas": [
+    "美國國會追查：最先進的 AI 芯片是怎麼繞道流進中國的"
+   ],
+   "suggest": "A 組：靖遠開講、真觀點；B 組：薇羽看世間。主持：唐靖遠、真飛",
+   "score": null,
+   "heat": "X 討論量近 24 小時約 248 帖（英偉達＋走私／晶片）；新聞類：雷達計 11 家 11 條",
+   "risk": "屬指控階段，尚無定論。",
+   "links": [
+    {
+     "t": "聚財網：美議員追查英偉達芯片",
+     "u": "https://news.wearn.com/c2169954.html"
+    },
+    {
+     "t": "聯合新聞網：相關報道",
+     "u": "https://udn.com/vote2026/story/7240/9946835"
+    }
+   ],
+   "keywords": [
+    "英偉達",
+    "輝達",
+    "芯片",
+    "晶片",
+    "走私",
+    "追查",
+    "倒查",
+    "國會",
+    "台灣",
+    "韓國"
+   ]
+  },
+  {
+   "n": 15,
+   "section": "三、其他高爭議",
+   "kind": "deep_dive",
+   "code": "15",
+   "title": "中美關稅休戰再延期：中國商務部稱將推動延到 1 月 10 日之後",
+   "category": "美中關係",
+   "summary": "中國商務部表示中美將推動貿易休戰協議進一步延期；金融時報稱川普此前已說休戰將延至 1 月 10 日期限之後。",
+   "angle": "延期換來了什麼；國會會不會攪局。",
+   "title_ideas": [
+    "中美關稅戰暫停再延長，對出口和物價意味著什麼"
+   ],
+   "suggest": "A 組：方菲時間、方偉時間。主持：方菲、方偉",
+   "score": null,
+   "heat": "新聞類：金融時報、中央社、聯合早報等雷達計 6 家 7 條；X 討論量近 24 小時約 52 帖",
+   "risk": "目前只有中方口徑與媒體轉述，條款未見。",
+   "links": [
+    {
+     "t": "金融時報：中美貿易休戰延期",
+     "u": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea"
+    },
+    {
+     "t": "中央社：中美貿易休戰",
+     "u": "https://www.cna.com.tw/news/acn/202612170228.aspx"
+    },
+    {
+     "t": "聯合早報：中美再度延長貿易休戰",
+     "u": "https://www.zaobao.com.sg/en/news/china/china-and-us-extend-trade-truce-again-says-chinas-commerce-ministry"
+    }
+   ],
+   "keywords": [
+    "關稅",
+    "休戰",
+    "貿易戰",
+    "延期",
+    "商務部",
+    "1月10日"
+   ]
+  },
+  {
+   "n": 16,
+   "section": "四、科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "16",
+   "title": "微軟 IIS 漏洞「NemesIIS」遭 AI 輔助攻擊：美國司法部緊急警報系統下線，81 台政府伺服器被植後門",
+   "category": "科技",
+   "summary": "攻擊者利用微軟 IIS 嚴重漏洞 NemesIIS，借助 AI 工具批量找出並入侵有漏洞的系統，美國司法部緊急警報系統被迫下線；研究人員稱 81 台美國政府伺服器被植入後門。",
+   "angle": "AI 讓攻擊規模化；美國政府系統為何還在用有漏洞的伺服器；幕後是誰（未證實）。",
+   "title_ideas": [
+    "黑客用 AI 找漏洞，攻進了美國司法部的緊急警報系統"
+   ],
+   "suggest": "A 組：靖遠開講；B 組：薇羽看世間。主持：唐靖遠、陳薇羽",
+   "score": null,
+   "heat": "新聞類：至少 4 家資安媒體報道；X 平台自動生成新聞摘要",
+   "risk": "攻擊者身份未見官方認定（待核實）。",
+   "links": [
+    {
+     "t": "SecurityWeek：NemesIIS 漏洞",
+     "u": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    },
+    {
+     "t": "eSecurity Planet：政府伺服器後門",
+     "u": "https://www.esecurityplanet.com/threats/news-nemesiis-us-government-server-backdoors/"
+    },
+    {
+     "t": "Firstpost：司法部等機構遭攻擊",
+     "u": "https://www.firstpost.com/tech/microsoft-nemesiis-vulnerability-exploited-to-target-us-justice-department-and-other-agencies-report-14067258.html"
+    }
+   ],
+   "keywords": [
+    "NemesIIS",
+    "微軟",
+    "IIS",
+    "漏洞",
+    "黑客",
+    "駭客",
+    "司法部",
+    "緊急警報",
+    "AI 攻擊"
+   ]
+  }
+ ]
+}
