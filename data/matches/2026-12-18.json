@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "by": "claude-review",
+ "by": "claude-review-srt",
  "episodes": {
   "mE3HtvLO4Js": [
    {
@@ -20,131 +20,272 @@
   "0cj5Uh-Bt6s": [
    {
     "id": "1218b10",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n25",
-    "sure": false
+    "sure": false,
+    "segs": [
+     1
+    ]
    }
   ],
   "jbyUX44l9VE": [
    {
     "id": "1217b13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n10",
-    "sure": false
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1218b08",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1217b12",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1218b10",
+    "sure": true,
+    "segs": [
+     2
+    ]
    }
   ],
   "nUvhQv5dVVM": [
    {
     "id": "1218b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1217b08",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1217n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    }
   ],
   "EuFKTC-H9so": [
    {
     "id": "1218b10",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n24",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1217b04",
-    "sure": false
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1218b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     4
+    ]
    },
    {
     "id": "1217b08",
-    "sure": true
+    "sure": true,
+    "segs": [
+     4
+    ]
    },
    {
     "id": "1217n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     4
+    ]
+   },
+   {
+    "id": "1218n09",
+    "sure": true,
+    "segs": [
+     4
+    ]
+   },
+   {
+    "id": "1218n25",
+    "sure": false,
+    "segs": [
+     5
+    ]
    }
   ],
   "svsAEo5ZLO4": [
    {
     "id": "1218n25",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     2
+    ]
    },
    {
     "id": "1217b08",
-    "sure": true
+    "sure": true,
+    "segs": [
+     2
+    ]
    },
    {
     "id": "1217n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     2
+    ]
    }
   ],
   "Uyca0JifO70": [],
   "42ESC0y58rg": [
    {
     "id": "1218n24",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1217b04",
-    "sure": false
+    "sure": true,
+    "segs": [
+     0
+    ]
    }
   ],
-  "r6OUrb08J5k": [],
+  "r6OUrb08J5k": [
+   {
+    "id": "1218n15",
+    "sure": true,
+    "segs": [
+     3
+    ]
+   },
+   {
+    "id": "1217b02",
+    "sure": true,
+    "segs": [
+     3
+    ]
+   },
+   {
+    "id": "1217n08",
+    "sure": true,
+    "segs": [
+     3
+    ]
+   }
+  ],
   "nAP7tOm9iqU": [
    {
     "id": "1217b13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n10",
-    "sure": false
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n14",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1217b10",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1217n05",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1218b10",
-    "sure": true
+    "sure": true,
+    "segs": [
+     2
+    ]
    }
   ],
   "LGQpjqm-p08": [
    {
     "id": "1217n01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218n12",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1218b07",
-    "sure": false
+    "sure": true,
+    "segs": [
+     0
+    ]
    }
   ]
  }
