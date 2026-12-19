@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-18",
+ "kind": "ai_brief",
+ "doc_title": "2026-12-18_800_选题简报.pdf",
+ "doc_src": "ca78b46decab",
+ "legend": "組別A/B/C/D（文件未定義）；各條列出適合的頻道與主持",
+ "note": "8:00 檔。第 1、4、9 條各有一個來源網址在文件裡斷行不完整，未收。文件末段另有比特幣與美股行情，未列為選題。",
+ "topics": [
+  {
+   "n": 1,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "北京稱川普「不支持賴清德」，美國務院反駁「引述不準確」，陸委會批中方超譯",
+   "category": "台灣",
+   "summary": "川習第四次會晤後，中國外交部與新華社稱川普表示「不支持台灣地區領導人的想法和舉動」；美國國務院官員公開反駁該引述「並不準確」，強調對台政策沒變。陸委會與學者沈有忠批評北京刻意「超譯」、操作「疑賴論」。",
+   "angle": "中方為何敢放話？是內宣話術還是測試華盛頓底線；對比新華社通稿與美國務院原文；歷次川習會涉台表述的變化。",
+   "title_ideas": [
+    "北京宣稱川普不挺台灣總統，美國國務院當場否認：中方引述不準確"
+   ],
+   "suggest": "A 組：方偉時間、新聞看點、真觀點；B 組：薇羽看世間；C 組：大時局。主持：方偉、真飛、李沐陽",
+   "score": null,
+   "heat": "延續自 12/17 12:00 第 2 條。雷達計 30 家媒體報道；X 近 24 小時 13 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "世界新聞網",
+     "u": "https://www.worldjournal.com/wj/amp/story/121339/9948542"
+    },
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/WangLv2022/status/2133736555512500415"
+    },
+    {
+     "t": "X 代表帖（二）",
+     "u": "https://x.com/tseng_weichen/status/2133727941465137191"
+    }
+   ],
+   "keywords": [
+    "賴清德",
+    "不支持",
+    "川普",
+    "特朗普",
+    "國務院",
+    "引述不準確",
+    "超譯",
+    "陸委會",
+    "川習會",
+    "疑賴論",
+    "台灣"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "美國國會兩院通過禁售中國聯網汽車法案，赴美建廠也不行，待川普簽署",
+   "category": "美中關係",
+   "summary": "《聯網車輛安全法》參議院 12/16 無異議通過修訂版，眾議院 12/17 表決通過，待川普簽署。法案以國安和數據風險為由，禁止中國車企聯網汽車在美銷售至少到 2042 年，赴美設廠生產也在禁令之列。",
+   "angle": "為何一封就是 16 年；堵死赴美建廠、借道墨西哥後，比亞迪等出海還剩哪些路；川普剛見完習近平，會簽字還是當談判籌碼。",
+   "title_ideas": [
+    "美國國會要封殺中國汽車，去美國建廠也不准賣，只差川普簽字"
+   ],
+   "suggest": "A 組：方偉時間、天亮論政、方菲時間（可約程曉農、吳嘉隆）；B 組：橫河評論；C 組：大時局。主持：方偉、章天亮、方菲",
+   "score": null,
+   "heat": "新增。雷達計 13 家媒體；X 近 24 小時 81 帖",
+   "risk": "12/17 眾議院表決票數尚未核實，暫不寫。",
+   "links": [
+    {
+     "t": "CBS News",
+     "u": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+    },
+    {
+     "t": "USA Today",
+     "u": "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/"
+    },
+    {
+     "t": "Transport Topics（轉載彭博）",
+     "u": "https://www.ttnews.com/articles/senate-pass-chinese-car-ban"
+    },
+    {
+     "t": "美國眾院中共問題特設委員會",
+     "u": "https://chinaselectcommittee.house.gov/media/press-releases/house-and-senate-pass-moolenaar-s-ban-on-chinese-autos"
+    },
+    {
+     "t": "金融時報",
+     "u": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1"
+    }
+   ],
+   "keywords": [
+    "中國汽車",
+    "中國車",
+    "禁售",
+    "聯網汽車",
+    "聯網車輛安全法",
+    "2042",
+    "比亞迪",
+    "國會",
+    "川普簽字",
+    "建廠"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "哈爾濱「瀕死病豬」近千噸去向成謎：官媒追問文章被刪，國務院食安辦掛牌督辦",
+   "category": "中國社會",
+   "summary": "哈爾濱定點屠宰企業被曝屠宰並銷售瀕死病豬，病豬憑檢疫合格證流向多省。官媒追問「近千噸病豬肉去哪了」後報道遭刪；國務院食安辦已掛牌督辦，責成黑龍江省徹查。",
+   "angle": "檢疫合格證怎麼一路蓋章；為何一邊掛牌督辦、一邊追問稿被刪；餐桌安全與監管失靈。",
+   "title_ideas": [
+    "中國東北屠宰廠被曝賣病死豬肉，近千噸去向成謎、追問報道被刪，國務院掛牌督辦"
+   ],
+   "suggest": "A 組：早安中國、老北京茶館、大宇拍案驚奇；B 組：薇羽看世間；C 組：大時局。主持：高潔、劉卓與李政、大宇",
+   "score": null,
+   "heat": "延續自 12/17 08:00 第 1 條。雷達計 5 家媒體∕平台；X 近 24 小時 237 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 李老師",
+     "u": "https://x.com/whyyoutouzhele/status/2133884983437844507"
+    },
+    {
+     "t": "CMoney 匯整",
+     "u": "https://www.cmoney.tw/forum/article/191907572"
+    }
+   ],
+   "keywords": [
+    "哈爾濱",
+    "病豬",
+    "病死豬",
+    "豬肉",
+    "瀕死",
+    "屠宰",
+    "近千噸",
+    "檢疫",
+    "食安辦",
+    "掛牌督辦",
+    "食品安全"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "日本內閣通過新版「安保三文件」強化持續作戰能力，北京痛批「新型軍國主義」",
+   "category": "國際",
+   "summary": "日本內閣正式通過新版「安保三文件」，強調提升長期持續作戰能力與防衛韌性，此前媒體披露日方擬研究引進核潛艇。新華社發快訊，《環球時報》批日本邁向「新型軍國主義」。",
+   "angle": "從「專守防衛」轉向「持續作戰」，是針對台海東海的威懾還是軍備競賽；北京會否在經貿或軍事上反制。",
+   "title_ideas": [
+    "日本正式通過新版安保三文件備戰長期衝突，北京跳腳痛批「新型軍國主義」"
+   ],
+   "suggest": "A 組：新聞看點、靖遠開講；B 組：橫河評論；C 組：大時局。主持：李沐陽、唐靖遠、橫河",
+   "score": null,
+   "heat": "新增。雷達計 5 家媒體；X 近 24 小時 101 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "聯合早報",
+     "u": "https://www.zaobao.com.sg/en/news/world/japan-revises-national-security-strategy-boost-ability-sustain-combat-operations"
+    }
+   ],
+   "keywords": [
+    "日本",
+    "安保三文件",
+    "安保",
+    "軍國主義",
+    "持續作戰",
+    "核潛艇",
+    "高市",
+    "第一島鏈",
+    "環球時報"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "美擬強制晶片裝追蹤與遠程關閉功能；貝森特稱要把台灣 3–5 成高端產能搬回美國",
+   "category": "美中關係",
+   "summary": "美方擬要求晶片製造商安裝 GPS∕軟件追蹤並可遠程關閉違規流入中國的 AI 晶片。財長貝森特稱允許向中國出售低階 AI 晶片但 H200 及更先進的禁售，並稱川普目標是把三到五成高價值晶片產能移回美國。盧特尼克在國會稱貿易團隊擱置了兩家中企黑名單計劃。",
+   "angle": "裝「後門∕遠程關閉」能否堵死走私還是嚇跑客戶；「矽盾」會被掏空嗎；商務部與貿易團隊為何口徑打架。",
+   "title_ideas": [
+    "美國一邊給出口晶片裝遠程關機追蹤，一邊喊話要把台灣近半高端晶片廠搬回美國"
+   ],
+   "suggest": "A 組：靖遠開講、方菲時間（可約吳嘉隆、程曉農）、真觀點；B 組：薇羽看世間、鵬觀天下；C 組：大時局。主持：唐靖遠、方菲、真飛、陳薇羽",
+   "score": null,
+   "heat": "延續自 12/17 12:00 第 1、6 條。兩條合計 9 家以上媒體；X 近 24 小時：晶片管制 1382 帖、英偉達國會聽證 1568 帖",
+   "risk": "國會議員自身持股爭議（鏡週刊轉載）待核實，寫稿前須找到非 X 的獨立來源。",
+   "links": [
+    {
+     "t": "聯合早報（追蹤與關閉晶片）",
+     "u": "https://www.zaobao.com.sg/en/news/world/us-require-chipmakers-install-tracking-software-and-disable-chips-reach-china"
+    },
+    {
+     "t": "聯合早報（盧特尼克與黑名單）",
+     "u": "https://www.zaobao.com.sg/en/news/china/lutnick-blames-trade-team-shelving-plans-blacklist-two-chinese-firms"
+    },
+    {
+     "t": "TVBS（AI 晶片 GPS 追蹤）",
+     "u": "https://news.tvbs.com.tw/world/4067353"
+    },
+    {
+     "t": "鏡週刊（待核實）",
+     "u": "https://www.mirrormedia.mg/external/setn_1957888"
+    }
+   ],
+   "keywords": [
+    "晶片",
+    "芯片",
+    "追蹤",
+    "遠程關閉",
+    "貝森特",
+    "盧特尼克",
+    "台積電",
+    "產能",
+    "H200",
+    "英偉達",
+    "輝達",
+    "矽盾",
+    "黑名單"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "川習會後第三批美製 F-16V 戰機飛抵台灣；金廈翔安機場協議簽署引「九二共識」交鋒",
+   "category": "台灣",
+   "summary": "川習會剛落幕，台灣接收第三批此前延宕交付的美製 F-16V 戰機。同時兩岸就廈門翔安（金廈）機場簽署協議，學者沈有忠表示民生事務不可能都上綱到「九二共識」才能談。",
+   "angle": "會後立即交機是否向北京釋放「軍援照常」信號；金廈機場協議無九二共識前提落地，是務實通道還是統戰試探。",
+   "title_ideas": [
+    "川習會剛散場，第三批美製 F-16V 戰機就飛抵台灣；金廈機場協議繞開九二共識引熱議"
+   ],
+   "suggest": "A 組：方偉時間、新聞看點、方菲時間（可約吳嘉隆）；B 組：珍Talk。主持：方偉、李沐陽、珍珍",
+   "score": null,
+   "heat": "新增。F-16V 交機 3 家、金廈機場協議 6 家；X 近 24 小時 F-16V 41 帖、翔安機場 14 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "AP（F-16V 抵台）",
+     "u": "https://apnews.com/article/taiwan-fighter-jets-delivery-f16-7a740e7bca3bac19d2c911d248d4cd9e"
+    },
+    {
+     "t": "經濟日報（金廈翔安機場）",
+     "u": "https://money.udn.com/money/story/7307/9948010?from=edn_newestlist_rank"
+    },
+    {
+     "t": "放言 Fount Media",
+     "u": "https://www.fountmedia.io/article/455625"
+    }
+   ],
+   "keywords": [
+    "F-16V",
+    "F-16",
+    "戰機",
+    "軍售",
+    "台灣",
+    "翔安機場",
+    "金廈",
+    "金門",
+    "九二共識"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "中國民生與就業寒冬：1270 萬畢業生搶鐵飯碗傳花 23 萬買國企崗；網傳鄭州體制內欠薪、北京千人排隊賣血",
+   "category": "中國經濟",
+   "summary": "多條民生新聞集中：1270 萬高校畢業生爭搶鐵飯碗，有人花 23 萬元「買國企崗位」反遭更慘下場，另有報道指官方「禁評」青年失業；X 上多名鄭州體制內網友吐槽嚴重欠薪（網傳）；自由時報報道北京千人排隊「賣血」領補貼（單一來源）；財新刊清華學者白重恩文章稱處置地方債首要在「直面真實債務」。",
+   "angle": "「買國企崗」成產業鏈、體制內都傳欠薪，財政與就業壓力傳導到哪一層；白重恩呼籲直面真實地方債是否說明隱性債務蓋不住。",
+   "title_ideas": [
+    "1270 萬中國畢業生搶鐵飯碗，有人花 23 萬買國企崗；地方債真相與體制內欠薪潮引熱議"
+   ],
+   "suggest": "A 組：早安中國、老北京茶館、大宇拍案驚奇；B 組：薇羽看世間。主持：高潔、劉卓與李政、陳薇羽",
+   "score": null,
+   "heat": "新增。青年失業∕買崗 2 家、地方債 1 家、北京賣血 1 家",
+   "risk": "鄭州欠薪屬網友自述、北京賣血屬單一媒體轉述網傳，須標明待核實，不可當已證實事實。",
+   "links": [
+    {
+     "t": "經濟日報（1270 萬畢業生與 23 萬買國企崗）",
+     "u": "https://money.udn.com/money/story/5603/9949159"
+    },
+    {
+     "t": "財新網（白重恩談直面真實地方債）",
+     "u": "https://video.caixin.com/2026-12-18/102516703.html"
+    },
+    {
+     "t": "X 李老師（鄭州體制內欠薪網傳）",
+     "u": "https://x.com/whyyoutouzhele/status/2133824584977904092"
+    },
+    {
+     "t": "自由時報（青年失業禁評）",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5677068"
+    },
+    {
+     "t": "自由時報（北京排隊賣血）",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5676723"
+    }
+   ],
+   "keywords": [
+    "畢業生",
+    "1270 萬",
+    "鐵飯碗",
+    "買國企崗",
+    "23 萬",
+    "青年失業",
+    "鄭州",
+    "欠薪",
+    "體制內",
+    "賣血",
+    "地方債",
+    "白重恩"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "國會兩黨壓倒性推翻川普否決（眾院 415–5、參院 98–1），《愛潑斯坦檔案透明法案二》成法",
+   "category": "美國",
+   "summary": "12/17 眾議院 415 比 5、參議院 98 比 1 推翻川普對《愛潑斯坦檔案透明法案二》的否決，法案直接成為法律。司法部此前表態仍將抗爭，盧特尼克在國會聽證也遭兩黨質詢。",
+   "angle": "共和黨議員為何幾乎全員倒戈；成法後司法部還能否拖延公開；川普對國會的黨內控制力是否出現裂痕。",
+   "title_ideas": [
+    "美國國會罕見壓倒性推翻川普否決：415 比 5、98 比 1，愛潑斯坦檔案公開法案直接成法"
+   ],
+   "suggest": "A 組：方偉時間∕方偉早安美國、早安中國、天亮論政；B 組：鵬觀天下、橫河評論。主持：方偉、章天亮、高潔",
+   "score": null,
+   "heat": "延續自 12/17 12:00 第 5 條。雷達計 11 家媒體；X 近 24 小時 57,242 帖（本期最高）",
+   "risk": null,
+   "links": [
+    {
+     "t": "Forbes",
+     "u": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+    },
+    {
+     "t": "CBS News",
+     "u": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/"
+    },
+    {
+     "t": "BBC 中文",
+     "u": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "t": "The Guardian",
+     "u": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+    },
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/ReallyAmerican1/status/2133693246572548150"
+    }
+   ],
+   "keywords": [
+    "愛潑斯坦",
+    "艾普斯坦",
+    "愛潑斯坦檔案",
+    "推翻否決",
+    "否決",
+    "415",
+    "98",
+    "川普",
+    "特朗普",
+    "司法部"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "川普解雇美常駐聯合國副代表 Tammy Bruce；美中貿易休戰稱「協議合適才延長」",
+   "category": "美國",
+   "summary": "川普解雇美國常駐聯合國副代表 Tammy Bruce。經貿方面，川普稱只有達成「適當協議」才會延長美中貿易休戰期。德國之聲評論指黎智英獄中過 79 歲生日一週後，川普在邁阿密晚宴稱習近平是「偉大領導人」，峰會未公開提及黎智英及被羈押美籍學者。",
+   "angle": "外交團隊人事震盪的信號；貿易休戰是否隨時生變；美中回暖下人權議題是否被邊緣化。",
+   "title_ideas": [
+    "川普突然炒掉美駐聯合國副代表；談美中貿易休戰放話：協議滿意才延長"
+   ],
+   "suggest": "A 組：方偉時間∕方偉早安美國、真觀點；B 組：橫河評論。主持：方偉、真飛、橫河",
+   "score": null,
+   "heat": "新增。Tammy Bruce 遭解雇 3 家、美中貿易休戰 2 家、黎智英評論 1 家",
+   "risk": null,
+   "links": [
+    {
+     "t": "UDN（貿易休戰）",
+     "u": "https://udn.com/news/story/7331/9947654"
+    },
+    {
+     "t": "人民網（轉引 AP 報道 Tammy Bruce 被解雇）",
+     "u": "https://world.people.com.cn/n1/2026/1218/c1002-40853942.html"
+    }
+   ],
+   "keywords": [
+    "Tammy Bruce",
+    "布魯斯",
+    "聯合國副代表",
+    "解雇",
+    "貿易休戰",
+    "黎智英",
+    "偉大領導人",
+    "川普"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "紐約地鐵遇害中國公民梁杰財葬禮前夕，15 歲被控少女獲准回家候審，引爆亞裔怒火",
+   "category": "華人社區",
+   "summary": "紐約地鐵遇害的中國公民梁杰財 12/18 舉行葬禮。出殯前夕，15 歲被控少女獲紐約家事法庭批准回家候審，法官僅要求不得離家且須有監護人陪同，引發華人與亞裔社區強烈不滿。",
+   "angle": "紐約青少年司法與候審制度是否過度寬容、犧牲守法亞裔市民安全；華人社區如何推動司法改革與發聲。",
+   "title_ideas": [
+    "紐約地鐵遇害華人廚師出殯前夕，15 歲被控少女獲准回家候審，華人社區炸鍋"
+   ],
+   "suggest": "A 組：早安中國、老北京茶館、大宇拍案驚奇；B 組：珍Talk（可約紐約華人律師或社區代表）。主持：高潔、劉卓與李政、珍珍",
+   "score": null,
+   "heat": "新增。雷達計 5 家∕多源跟進；X 近 24 小時 3 帖（中文詞檢索）",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 李老師",
+     "u": "https://x.com/whyyoutouzhele/status/2133874916495609962"
+    },
+    {
+     "t": "X 李老師（二）",
+     "u": "https://x.com/whyyoutouzhele/status/2133849776785400009"
+    }
+   ],
+   "keywords": [
+    "梁杰財",
+    "紐約地鐵",
+    "華人廚師",
+    "15 歲",
+    "少女",
+    "候審",
+    "家事法庭",
+    "亞裔",
+    "葬禮"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "三、其他∕科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "美國務院因「潛在網絡安全事件」緊急下線部分系統；近 40 州失業金系統遭 AI 輔助網攻，報道指中國開源 AI 工具 ARTEX 疑涉其中",
+   "category": "科技",
+   "summary": "路透與 ABC 12/17 披露，美國國務院因「潛在網絡安全事件」緊急將多個系統下線。同時利用微軟軟件漏洞的 AI 輔助網攻波及近 40 個州的失業金發放系統；《紐約郵報》稱報告指中國開源 AI 工具 ARTEX 疑被用於攻破 81 台美國政府伺服器。",
+   "angle": "幾起事件是否屬同一波 AI 自動化網攻；開源 AI 降低國家級黑客門檻後，政府與金融基礎設施如何防守。",
+   "title_ideas": [
+    "美國國務院突發資安警報緊急斷網下線！AI 網攻同時橫掃近 40 州政府系統，美媒指中國開源 AI 工具疑涉其中"
+   ],
+   "suggest": "A 組：靖遠開講、天亮論政、方菲時間（可約程曉農）；B 組：鵬觀天下；D 組：彼得森、彼得森 粵語（僅技術角度）。主持：唐靖遠、章天亮、彼得森",
+   "score": null,
+   "heat": "新增。國務院下線 4 家以上、AI 網攻與 ARTEX 4 家以上；X 近 24 小時 212 帖",
+   "risk": "美官方尚未公布最終歸因結論，須標明「據報道∕研究評估」。",
+   "links": [
+    {
+     "t": "Reuters（美國國務院下線）",
+     "u": "https://www.reuters.com/world/us/us-state-department-takes-some-systems-offline-following-potential-security-2026-12-17/"
+    },
+    {
+     "t": "ABC News",
+     "u": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113"
+    },
+    {
+     "t": "udn",
+     "u": "https://udn.com/news/story/6813/9948637?from=udn-ch1_breaknews-1-99-news"
+    },
+    {
+     "t": "NY Post（ARTEX 報告）",
+     "u": "https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/"
+    },
+    {
+     "t": "Mint（近 40 州失業金系統）",
+     "u": "https://www.livemint.com/ai/artificial-intelligence/nearly-40-us-unemployment-systems-under-cyberattack-how-hackers-could-steal-data-and-divert-benefit-payments-11797569622514.html"
+    }
+   ],
+   "keywords": [
+    "國務院",
+    "網絡安全",
+    "資安",
+    "網攻",
+    "黑客",
+    "駭客",
+    "失業金",
+    "ARTEX",
+    "AI 攻擊",
+    "微軟",
+    "漏洞"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "三、其他∕科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "12",
+   "title": "Citizen Lab 曝光針對安卓版微信的「零點擊」漏洞鏈 BADFRIEND：發一條好友請求即可入侵",
+   "category": "科技",
+   "summary": "多倫多大學 Citizen Lab 披露，以色列間諜軟件公司 Candiru 開發的在野零點擊漏洞鏈「BADFRIEND」專門針對安卓版微信：攻擊者只需發一條惡意好友請求，受害者無需點擊，設備即可能被靜默入侵。路透與 WIRED 12/17 跟進。",
+   "angle": "商業間諜軟件為何盯上微信安卓端；海外華人與大陸用戶如何排查防護；騰訊是否已修補。",
+   "title_ideas": [
+    "微信爆驚天「零點擊」漏洞！別人發一條好友申請就能黑進你的安卓手機，安全機構發緊急警報"
+   ],
+   "suggest": "A 組：早安中國、大宇拍案驚奇；B 組：薇羽看世間；D 組：彼得森、彼得森 粵語（純 3C 資安科普）。主持：高潔、大宇、彼得森",
+   "score": null,
+   "heat": "新增。3 家權威信源（Citizen Lab、路透、WIRED）",
+   "risk": null,
+   "links": [
+    {
+     "t": "Citizen Lab 原報告",
+     "u": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/"
+    },
+    {
+     "t": "Reuters",
+     "u": "https://www.reuters.com/legal/government/canadian-researchers-find-israeli-made-hacking-tool-capable-spying-on-wechat-2026-12-17/"
+    },
+    {
+     "t": "WIRED",
+     "u": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+    }
+   ],
+   "keywords": [
+    "微信",
+    "WeChat",
+    "零點擊",
+    "漏洞",
+    "BADFRIEND",
+    "Candiru",
+    "Citizen Lab",
+    "安卓",
+    "間諜軟件",
+    "好友請求"
+   ]
+  }
+ ]
+}
