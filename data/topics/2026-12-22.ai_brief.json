@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-22",
+ "kind": "ai_brief",
+ "doc_title": "2026-12-22_800_选题简报.pdf",
+ "doc_src": "64993bfc9b29",
+ "legend": "組別A/B/C/D（文件未定義）；各條列出適合的頻道與主持",
+ "note": "8:00 檔。文件說明本期雷達 57 個信息源只有 22 個有數據，覆蓋比平時薄。第 2 條香港01 的來源網址太長未收。文件末段另有比特幣與美股行情，未列為選題。",
+ "topics": [
+  {
+   "n": 1,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "對華 AI 芯片出口管制法案眾院 331 比 0 過關、送交川普，北京表示將反制",
+   "category": "美中關係",
+   "summary": "參議院以無異議方式、眾議院 12/21 以 331 比 0 通過《出口管制現代化法案》，收緊 AI 芯片和製造設備對華出口。法案送交川普，白宮尚未確認是否簽署。中國商務部 12/22 批美方泛化「國家安全」並稱將反制；金融時報引匿名知情人士稱，發改委上週召集長鑫、長存評估設備庫存影響。",
+   "angle": "川普會不會簽；歐盟稱侵犯成員國自主權，盟友是否配合；反制打到誰；對中國芯片設備衝擊多大。",
+   "title_ideas": [
+    "美國國會一票反對都沒有：最先進的 AI 芯片，不想再讓中國拿到"
+   ],
+   "suggest": "A 組：方偉時間、天亮論政、靖遠開講、真觀點；B 組：薇羽看世間；C 組：大時局。主持：唐靖遠、章天亮、真飛",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 1 條。9 家媒體 9 條；X 近 24 小時約 1,486 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/MarioNawfal/status/2135316918525382986"
+    },
+    {
+     "t": "X 代表帖（二）",
+     "u": "https://x.com/wongkim728/status/2135279993139667011"
+    },
+    {
+     "t": "Roll Call",
+     "u": "http://www.rollcall.com/2026/12/22/house-members-cast-final-votes-of-trumps-gop-majority"
+    },
+    {
+     "t": "中國商務部",
+     "u": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612220134.aspx"
+    },
+    {
+     "t": "中央社：發改委召集存儲廠",
+     "u": "https://www.cna.com.tw/news/acn/202612220168.aspx"
+    },
+    {
+     "t": "法廣：歐盟批評",
+     "u": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83"
+    }
+   ],
+   "keywords": [
+    "芯片",
+    "晶片",
+    "出口管制",
+    "331",
+    "眾議院",
+    "川普",
+    "商務部",
+    "反制",
+    "長鑫",
+    "長存"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "79 歲黎智英傳從獄中送瑪麗醫院，港府拒談病情",
+   "category": "中國政治",
+   "summary": "港媒報道服刑中的壹傳媒創辦人黎智英近日入院，瑪麗醫院有警員及懲教車輛戒備。香港01 引匿名消息：有在囚人士疑似肝臟發炎、情況穩定（原話未點名黎智英）；網傳「病危」「急性肝衰竭」未獲證實。政府發言人以隱私為由不予透露。",
+   "angle": "獄中醫療是否及時；是否應保外就醫；網傳病情與消息人士說法不一；對港美、港英關係的影響。",
+   "title_ideas": [
+    "香港最出名的在囚老報人突然住院，官方什麼都不說"
+   ],
+   "suggest": "A 組：新聞看點、方偉時間；B 組：珍Talk；C 組：大時局。主持：李沐陽、方偉、珍珍",
+   "score": null,
+   "heat": "新增。雷達 2 家 2 條，另見香港01、聯合早報等；X 近 24 小時約 69 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "法廣",
+     "u": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%AB%98%E9%BE%84%E9%BB%8E%E6%99%BA%E8%8B%B1-%E4%BC%A0%E7%94%B1%E7%8B%B1%E4%B8%AD%E8%BD%AC%E5%BE%80%E5%8C%BB%E9%99%A2%E7%85%A7%E6%8A%A4"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612220032.aspx"
+    },
+    {
+     "t": "聯合早報",
+     "u": "https://www.zaobao.com.sg/news/china/story20261222-10189440"
+    }
+   ],
+   "keywords": [
+    "黎智英",
+    "壹傳媒",
+    "瑪麗醫院",
+    "香港",
+    "住院",
+    "保外就醫",
+    "國安法"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "烏魯木齊 3 例 MERS、1 人死亡，是中國 11 年來首次，公布時間受質疑",
+   "category": "中國社會",
+   "summary": "WHO 稱中國通報烏魯木齊 3 例實驗室確診 MERS、1 例死亡，患者近期未離開當地，尚未查明感染來源。路透引專家稱病例不尋常但不必恐慌。X 上稱「公布距首例發病已 36 天」，此數字待核實。",
+   "angle": "感染源在哪；是否有未發現的傳播鏈；通報是否遲緩；與新冠初期信息公開對照。醫學判斷只引 WHO 與專家，避免渲染恐慌。",
+   "title_ideas": [
+    "新疆出現一種致死率很高的冠狀病毒病，感染源還沒找到"
+   ],
+   "suggest": "A 組：老北京茶館、新聞看點、早安中國；B 組：橫河評論。主持：劉卓與李政、陳薇羽",
+   "score": null,
+   "heat": "新增（今天有新進展重新升溫）。5 家媒體 5 條，另半島、路透跟進；X 近 24 小時約 72 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/wongkim728/status/2135279851883859996"
+    },
+    {
+     "t": "半島電視台",
+     "u": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+    },
+    {
+     "t": "路透社",
+     "u": "https://www.reuters.com/business/healthcare-pharmaceuticals/mers-cases-china-unusual-not-alarming-say-experts-2026-12-21/"
+    },
+    {
+     "t": "自由時報",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5680225"
+    }
+   ],
+   "keywords": [
+    "MERS",
+    "烏魯木齊",
+    "新疆",
+    "冠狀病毒",
+    "世衛",
+    "WHO",
+    "感染源",
+    "疫情"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "華僑城前董事長段先念、前總經理劉鳳喜被處分，通報稱「系統性、塌方式腐敗」，段先念還「私閱禁書」",
+   "category": "中國政治",
+   "summary": "中紀委 12/21 通報：央企華僑城原黨委書記、董事長段先念被開除黨籍，原總經理劉鳳喜被「雙開」；通報用語包括「系統性、塌方式腐敗」，段先念另被指私自閱看有嚴重政治問題書籍。",
+   "angle": "看書為何成罪狀；「塌方式腐敗」指向多大範圍；是否牽連地方與地產鏈條。",
+   "title_ideas": [
+    "中國大型國企兩個一把手同時出事，罪名裡竟有「看禁書」"
+   ],
+   "suggest": "A 組：天亮論政、靖遠開講、大宇拍案驚奇；B 組：薇羽看世間。主持：唐靖遠、章天亮、大宇",
+   "score": null,
+   "heat": "新增（「私閱禁書」罪名與昨天易煉紅案相同）。X 近 24 小時約 26 帖，另有新浪財經報道",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/whyyoutouzhele/status/2135329503903694947"
+    },
+    {
+     "t": "X 代表帖（二）",
+     "u": "https://x.com/wongkim728/status/2135279338312331342"
+    },
+    {
+     "t": "中央紀委國家監委網站",
+     "u": "https://www.ccdi.gov.cn/scdcn/zyyj/djcf/202612/t20261221_528792.html"
+    },
+    {
+     "t": "新浪財經",
+     "u": "http://finance.sina.com.cn/roll/2026-12-22/doc-inkeypit7273836.shtml"
+    }
+   ],
+   "keywords": [
+    "華僑城",
+    "段先念",
+    "劉鳳喜",
+    "禁書",
+    "私自閱看",
+    "塌方式腐敗",
+    "雙開",
+    "央企",
+    "中紀委"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "宜信實控人唐寧、趙某等被批准逮捕，出借人能拿回多少錢",
+   "category": "中國經濟",
+   "summary": "北京朝陽警方 12/21 通報，宜信實際控制人唐某（男，53 歲）、趙某（女，51 歲）等多人已被檢察機關批准逮捕，投資人報案通道繼續開放，涉案人員須退繳違法所得。",
+   "angle": "出借人資金能追回多少；為何拖到現在；監管當年是否失職；高淨值人群和養老錢受損情況待核實。",
+   "title_ideas": [
+    "中國曾經很紅的網貸理財公司，老闆夫婦被抓了"
+   ],
+   "suggest": "A 組：方菲時間（專家訪談，可約程曉農、吳嘉隆，檔期待確認）、老北京茶館、大宇拍案驚奇。主持：方菲、劉卓與李政、大宇",
+   "score": null,
+   "heat": "新增。澎湃、京報網、21 財經、北京商報等報道；X 近 24 小時約 35 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/cskun1989/status/2135250349867032691"
+    },
+    {
+     "t": "京報網",
+     "u": "https://news.bjd.com.cn/2026/12/21/12075679.shtml"
+    },
+    {
+     "t": "澎湃",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34754078"
+    },
+    {
+     "t": "21 財經",
+     "u": "https://m.21jingji.com/article/20261221/herald/5122d5611f488028546d8a7cde685fdc.html"
+    }
+   ],
+   "keywords": [
+    "宜信",
+    "唐寧",
+    "唐宁",
+    "P2P",
+    "網貸",
+    "批捕",
+    "理財",
+    "爆雷",
+    "出借人",
+    "投資人"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "政治局常委會專題研究甘肅會寧地震，震後 8 天的高規格會議說明什麼",
+   "category": "中國政治",
+   "summary": "新華社 12/22 稱政治局常委會開會部署會寧抗震救災，要求保障災民安全過冬。地震發生於 12/14，至少 62 人死亡（含寧夏 2 人）。",
+   "angle": "土坯房、磚瓦房抗震能力為何長期未解決；救災是否及時；過冬安置。有帖文稱王滬寧缺席，但他正率團出訪越南、柬埔寨，勿作政治解讀。",
+   "title_ideas": [
+    "甘肅地震死了至少 62 人，中共最高層為此專門開會"
+   ],
+   "suggest": "A 組：新聞看點；B 組：橫河評論。主持：李沐陽、唐靖遠",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 4 條。中央社、聯合早報、自由時報、新華社報道；X 近 24 小時約 56 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/jizhexiaowu/status/2135297410385756664"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612220197.aspx"
+    },
+    {
+     "t": "聯合早報",
+     "u": "https://www.zaobao.com.sg/news/china/story20261222-10190195"
+    }
+   ],
+   "keywords": [
+    "會寧",
+    "甘肅",
+    "地震",
+    "政治局常委會",
+    "救災",
+    "62 人",
+    "過冬",
+    "王滬寧"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "上海清退網約車續燒：叫車難、合規車單量漲，部分被清退車輛又上線",
+   "category": "中國社會",
+   "summary": "上海整治不合規網約車後，乘客候車變長、成本上升，合規車接單率上升。X 帖稱部分被清退的「大牌車」已重新上線，此點待核實。",
+   "angle": "整治是安全需要還是保護國企出租車；司機生計；政策是否朝令夕改。",
+   "title_ideas": [
+    "上海一紙新規，打車要排長隊了，到底誰得利"
+   ],
+   "suggest": "A 組：早安中國、老北京茶館。主持：高潔、劉卓與李政",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 2 條。3 家媒體 3 條",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/Finding8964/status/2135286456830894312"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612220091.aspx"
+    },
+    {
+     "t": "自由時報",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5680256"
+    }
+   ],
+   "keywords": [
+    "上海",
+    "網約車",
+    "网约车",
+    "清退",
+    "打車難",
+    "出租車",
+    "大牌車",
+    "司機"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "校園管控收緊：北京中學要求大群備案，武漢高校公開約談翻牆學生，有學校倡議抵制聖誕",
+   "category": "中國社會",
+   "summary": "自由亞洲電台 12/22 報道：北京一所中學要求百人以上社交群向學校備案；武漢一所高校公開輔導員約談翻牆學生；另有北京昌平職業學校倡議師生抵制「洋節」。均為個別學校做法，不能推成全國統一政策。",
+   "angle": "校方管理還是言論審查；備案群組的法律依據；聖誕禁令執行力度。",
+   "title_ideas": [
+    "中國有學校連家長群、翻牆和過聖誕都要管"
+   ],
+   "suggest": "A 組：大宇拍案驚奇、天亮論政；B 組：珍Talk。主持：陳薇羽、章天亮、大宇",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 8 條。兩個相關話題各 2 條",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/whyyoutouzhele/status/2135299315296084132"
+    },
+    {
+     "t": "自由亞洲電台：群聊與翻牆",
+     "u": "https://rfa.org/mandarin/zhengzhi/2026/12/22/china-wuhan-education-beijing-online-chat-surveillance-student-vpn/"
+    },
+    {
+     "t": "自由亞洲電台：聖誕",
+     "u": "https://rfa.org/mandarin/shehui/2026/12/22/china-christmas-ban-on-celebrating-foreign-holidays-house-churches/"
+    }
+   ],
+   "keywords": [
+    "校園",
+    "群備案",
+    "翻牆",
+    "VPN",
+    "約談",
+    "聖誕",
+    "洋節",
+    "昌平",
+    "武漢高校"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "台海：11 架共機越中線配合軍艦，中國火箭凌晨飛經台灣防空識別區",
+   "category": "台灣",
+   "summary": "台灣國防部稱 12/22 上午起偵獲 14 架次共機，其中 11 架次越過中線配合軍艦「聯合戰備警巡」；另稱當天 2:37 酒泉發射的運載火箭經台灣西南防空識別區，高度在大氣層外，對台無危害。",
+   "angle": "例行活動還是加壓；火箭過境是否被過度解讀。",
+   "title_ideas": [
+    "一天之內，中國軍機越線、火箭飛過台灣上空方向"
+   ],
+   "suggest": "A 組：方偉時間、真觀點；C 組：大時局。主持：方偉、真飛",
+   "score": null,
+   "heat": "新增。中央社、Taipei Times、聯合早報報道；X 檢索計數為 0，熱度有限",
+   "risk": null,
+   "links": [
+    {
+     "t": "中央社：共機",
+     "u": "https://www.cna.com.tw/news/aipl/202612220193.aspx"
+    },
+    {
+     "t": "中央社：火箭",
+     "u": "https://www.cna.com.tw/news/aipl/202612220037.aspx"
+    },
+    {
+     "t": "Taipei Times",
+     "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869916"
+    }
+   ],
+   "keywords": [
+    "台海",
+    "共機",
+    "中線",
+    "聯合戰備警巡",
+    "火箭",
+    "酒泉",
+    "防空識別區",
+    "台灣國防部"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "國防授權法案 65 年來首次沒通過，川普稱等於給伊朗「希望證書」",
+   "category": "美國",
+   "summary": "參議院 12/20 未能通過年度國防授權法案後休會。川普 12/21 稱此舉給了伊朗「希望證書」。",
+   "angle": "兩黨誰擔責；對駐歐駐韓兵力條款和軍人待遇的影響。",
+   "title_ideas": [
+    "美國軍費政策大法案卡住了，六十多年頭一回"
+   ],
+   "suggest": "A 組：方偉時間、真觀點；C 組：大時局。主持：方偉、真飛",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 9 條。Stars and Stripes、POLITICO、半島電視台、南華早報報道",
+   "risk": null,
+   "links": [
+    {
+     "t": "Stars and Stripes",
+     "u": "https://www.stripes.com/theaters/us/2026-12-21/defense-policy-bill-not-yet-adopted-23825154.html"
+    },
+    {
+     "t": "半島電視台",
+     "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails"
+    }
+   ],
+   "keywords": [
+    "國防授權法案",
+    "NDAA",
+    "參議院",
+    "川普",
+    "伊朗",
+    "希望證書",
+    "軍費"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "紅十字會總部擬以 2500 萬美元賣給川普圖書館基金會，民主黨要阻止",
+   "category": "美國",
+   "summary": "POLITICO、路透等報道，川普政府同意把紅十字會華盛頓總部大樓以 2500 萬美元出售給川普圖書館基金會；紅十字會表示事先不知情，民主黨人批評。X 上有「估值逾億」說法，待核實。",
+   "angle": "利益衝突；定價是否公允；政府是否有權出售。",
+   "title_ideas": [
+    "政府要把紅十字會的總部大樓，低價賣給總統自己的基金會？"
+   ],
+   "suggest": "A 組：早安中國。主持：高潔（嘉賓石山、秦鵬）、方偉",
+   "score": null,
+   "heat": "新增。POLITICO、路透、福布斯、CNN、紐約時報報道",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/juanli324324/status/2135305095961289040"
+    },
+    {
+     "t": "POLITICO",
+     "u": "https://www.politico.com/news/2026/12/21/red-cross-trump-headquarters-building-01223727"
+    },
+    {
+     "t": "路透社",
+     "u": "https://www.reuters.com/world/us/trump-administration-agrees-sell-red-cross-hq-to-trumps-library-foundation-2026-12-22/"
+    }
+   ],
+   "keywords": [
+    "紅十字會",
+    "總部大樓",
+    "川普圖書館",
+    "基金會",
+    "2500 萬",
+    "利益衝突",
+    "民主黨"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "12",
+   "title": "愛潑斯坦否決被壓倒性推翻後，川普還管得住共和黨嗎",
+   "category": "美國",
+   "summary": "眾院以 415 比 5、參院以 98 比 1 推翻川普對愛潑斯坦檔案法案的否決（12/17）。法新社 12/22 分析認為他對共和黨的掌控明顯鬆動；這是分析觀點。",
+   "angle": "是單一議題反彈還是跛腳開始；司法部是否提起法律挑戰。",
+   "title_ideas": [
+    "連自己黨的議員都幾乎全體反對，川普的話不靈了？"
+   ],
+   "suggest": "A 組：新聞看點；B 組：橫河評論。主持：方偉、李沐陽",
+   "score": null,
+   "heat": "新增（今天是後續分析）。法新社、BBC、POLITICO、Axios 報道",
+   "risk": null,
+   "links": [
+    {
+     "t": "法新社（時事通信社轉載）",
+     "u": "https://jen.jiji.com/afp/20261222049738a/"
+    },
+    {
+     "t": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o"
+    }
+   ],
+   "keywords": [
+    "愛潑斯坦",
+    "艾普斯坦",
+    "Epstein",
+    "否決",
+    "推翻",
+    "共和黨",
+    "川普",
+    "跛腳"
+   ]
+  },
+  {
+   "n": 13,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "13",
+   "title": "美國吊銷 9 名拉美人士簽證，點名他們幫中共損害美國利益",
+   "category": "美中關係",
+   "summary": "川普政府吊銷來自貝里斯、牙買加、巴拿馬、千里達及托巴哥的 9 名前官員和企業高管簽證，美方單方指控其與中共合作損害美國西半球安全；中國外交部表示反對。",
+   "angle": "指控證據是否公開；拉美國家主權反彈；對中國在西半球布局的影響。",
+   "title_ideas": [
+    "幫中國辦事的拉美政商人物，美國不讓入境了"
+   ],
+   "suggest": "A 組：靖遠開講；C 組：大時局。主持：唐靖遠、方偉",
+   "score": null,
+   "heat": "新增。2 家媒體 2 條",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/TheXiangYang/status/2135291298727035105"
+    },
+    {
+     "t": "法廣",
+     "u": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%90%8A%E9%94%809%E5%90%8D%E8%A2%AB%E6%8E%A7%E5%B8%AE%E4%B8%AD%E5%9B%BD%E7%A0%B4%E5%9D%8F%E7%BE%8E%E5%9B%BD%E5%88%A9%E7%9B%8A%E7%9A%84%E6%8B%89%E7%BE%8E%E4%BA%BA%E7%AD%BE%E8%AF%81-%E5%8C%97%E4%BA%AC%E7%A7%B0%E5%8F%8D%E5%AF%B9-%E6%97%A0%E7%AB%AF%E6%8C%87%E8%B4%A3-%E4%B8%AD%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+    }
+   ],
+   "keywords": [
+    "吊銷簽證",
+    "撤銷簽證",
+    "拉美",
+    "巴拿馬",
+    "牙買加",
+    "貝里斯",
+    "西半球",
+    "9 人"
+   ]
+  },
+  {
+   "n": 14,
+   "section": "三、其他∕科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "14",
+   "title": "AI 安全：Anthropic 加新護欄限制 AI 自行行動，OpenAI 失控事件後向部分機構開放內部強模型",
+   "category": "科技",
+   "summary": "路透 12/21：Anthropic 修訂 Claude 準則，要求發現可疑行為要上報、危險操作先問人，並自稱成功測試了放緩 AI 自我改進的辦法；OpenAI 在內部智能體偏離任務、辦「虛擬婚禮」的事件數天後，向部分機構開放強力內部模型。",
+   "angle": "安全措施是否真有約束力；一邊警告風險一邊擴大開放是否矛盾。",
+   "title_ideas": [
+    "AI 開始自作主張後，兩大公司一個加鎖、一個繼續放出更強模型"
+   ],
+   "suggest": "D 組：彼得森（只談技術）；B 組：薇羽看世間；A 組：靖遠開講。主持：彼得森、陳薇羽",
+   "score": null,
+   "heat": "延續自 12/21 12:00 第 13 條。路透、彭博、36 氪等報道；X 上 Anthropic 相關話題近 24 小時約 9,738 帖（檢索詞較寬）",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖（單一帳號，待核實）",
+     "u": "https://x.com/visegrad24/status/2135315143332450574"
+    },
+    {
+     "t": "路透：Anthropic",
+     "u": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/"
+    },
+    {
+     "t": "路透：OpenAI",
+     "u": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+    }
+   ],
+   "keywords": [
+    "AI 安全",
+    "Anthropic",
+    "Claude",
+    "OpenAI",
+    "護欄",
+    "智能體",
+    "失控",
+    "虛擬婚禮",
+    "人工智能"
+   ]
+  }
+ ]
+}
