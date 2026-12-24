@@ -1,142 +1,307 @@
 {
  "date": "2026-12-23",
- "by": "claude-review",
+ "by": "claude-review-srt",
  "episodes": {
   "Iqb9vqcz8DQ": [
    {
     "id": "1222n06",
-    "sure": true
+    "sure": true,
+    "segs": [
+     2
+    ]
    },
    {
     "id": "1223b03",
-    "sure": false
+    "sure": false,
+    "segs": [
+     2
+    ]
    }
   ],
   "GwlUkqlkFP8": [
    {
     "id": "1223b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n07",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1222b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1222n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1222b14",
+    "sure": false,
+    "segs": [
+     2
+    ]
    }
   ],
   "D_vMjn270Gw": [
    {
     "id": "1223b04",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    }
   ],
   "-NHHgBdnYX8": [
    {
     "id": "1223b04",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1223n07",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1223n13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1222b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1222n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    }
   ],
   "1lc0doS4_PU": [
    {
     "id": "1223b04",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1223n07",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1223n13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1222b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    },
    {
     "id": "1222n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     1
+    ]
    }
   ],
   "pT92Y-84bVU": [
    {
     "id": "1223b04",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223n01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     0
+    ]
    },
    {
     "id": "1223b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1223n07",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1223n13",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1222b01",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    },
    {
     "id": "1222n09",
-    "sure": true
+    "sure": true,
+    "segs": [
+     3
+    ]
    }
   ],
   "cS2LQ_PMrlQ": [
    {
     "id": "1223b04",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1223n01",
+    "sure": true,
+    "segs": [
+     0
+    ]
+   },
+   {
+    "id": "1223b01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1223n07",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1223n13",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1222b01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1222n09",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ],
+  "Em1tJT-w0V4": [
+   {
+    "id": "1223b04",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   },
+   {
+    "id": "1223n01",
+    "sure": true,
+    "segs": [
+     1
+    ]
+   }
+  ],
+  "9TlxHfcKuzw": [],
+  "dGaB1mo1nKM": [
+   {
+    "id": "1223b04",
     "sure": true
    },
    {
@@ -163,17 +328,6 @@
     "id": "1222n09",
     "sure": true
    }
-  ],
-  "Em1tJT-w0V4": [
-   {
-    "id": "1223b04",
-    "sure": true
-   },
-   {
-    "id": "1223n01",
-    "sure": true
-   }
-  ],
-  "9TlxHfcKuzw": []
+  ]
  }
 }
