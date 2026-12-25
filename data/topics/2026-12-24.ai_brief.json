@@ -1,0 +1,520 @@
+{
+ "date": "2026-12-24",
+ "kind": "ai_brief",
+ "doc_title": "2026-12-24_800_选题简报.pdf",
+ "doc_src": "4d6cd6c667bb",
+ "legend": "組別A/B/C/D（文件未定義）；各條列出適合的頻道與主持",
+ "note": "8:00 檔。雷達 57 個信息源 56 個有數據；入庫 43 條，本簡報列 12 條。文件備註：聖誕假期新聞偏少；美國之音（雷達）失效，路透海上執法稿、WSJ Megaspeed 稿打開失敗（只用檢索摘要或台媒轉述）。第 11 條文件沒有代表性帖子。",
+ "topics": [
+  {
+   "n": 1,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "1",
+   "title": "芯片出口管制法案未簽：北京考慮擴大稀土管制反制",
+   "category": "美中關係",
+   "summary": "美國國會通過的 AI 芯片出口管制法案仍待川普簽署、尚未生效。川普週二說「看看再說」，週三對《華爾街日報》警告法案很可能引發大規模貿易戰；據彭博報道，他傾向否決。他須在 1 月 1 日前決定，不簽也不否決，法案會自動成為法律；中方正在考慮反制，多家報道稱選項包括擴大稀土管制（屬報道說法，非中方正式宣布）。",
+   "angle": "簽還是否決；否決能否擋住國會；稀土反制會傷到誰。",
+   "title_ideas": [
+    "美國要收緊賣給中國的芯片，總統還沒簽字，中國傳出要用稀土反擊"
+   ],
+   "suggest": "A 組：靖遠開講 唐靖遠（稀土牌）、天亮論政（總統與國會角力）、方菲時間（對華人投資與出口生意的影響；可約專家：程曉農、吳嘉隆）；B 組：薇羽看世間；C 組：大時局。主持：唐靖遠、章天亮",
+   "score": null,
+   "heat": "延續自 12/23 12:00 第 1 條。媒體報道數：法案 10 家∕13 條，稀土反制 6 家∕6 條；X 近 24 小時「稀土＋芯片」約 1327 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/MuseVsSPY/status/2135872741551362194"
+    },
+    {
+     "t": "USA Today（路透）",
+     "u": "https://www.usatoday.com/story/news/politics/2026/12/24/us-china-extend-trade-truce/93370166007/"
+    },
+    {
+     "t": "聯合新聞網：陸委會",
+     "u": "https://udn.com/news/story/7331/9960938"
+    },
+    {
+     "t": "中央社：法案與稀土反制",
+     "u": "https://www.cna.com.tw/news/aopl/202612240113.aspx"
+    },
+    {
+     "t": "CNN：川普表態",
+     "u": "https://www.cnn.com/2026/12/23/politics/trump-chip-export-bill"
+    }
+   ],
+   "keywords": [
+    "芯片",
+    "晶片",
+    "出口管制",
+    "芯片法案",
+    "稀土",
+    "川普",
+    "否決",
+    "國會",
+    "貿易戰",
+    "反制"
+   ]
+  },
+  {
+   "n": 2,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "2",
+   "title": "中美貿易休戰延長半年，到 2027 年 7 月 10 日",
+   "category": "美中關係",
+   "summary": "美國財長貝森特與貿易代表格里爾週三宣布，原定明年 1 月 10 日到期的休戰協議延至 7 月 10 日，中方已確認。美方官員稱芯片法案不是延期考慮因素。",
+   "angle": "誰讓步更多；為何只延半年；休戰與芯片管制、稀土反制能否並存。",
+   "title_ideas": [
+    "中美關稅戰再停半年，可芯片這一仗還在打"
+   ],
+   "suggest": "A 組：方偉時間（方偉財經線：市場與農產品）、天亮論政（休戰背後的算盤）；C 組：大時局。主持：方偉財經、章天亮",
+   "score": null,
+   "heat": "新增。媒體報道數：28 家（雷達）；X 近 24 小時「貿易休戰∕trade truce」約 3848 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/MuseVsSPY/status/2135872741551362194"
+    },
+    {
+     "t": "X 代表帖（二）",
+     "u": "https://x.com/NFT_Chen/status/2135861671432532213"
+    },
+    {
+     "t": "USA Today（路透）",
+     "u": "https://www.usatoday.com/story/news/politics/2026/12/24/us-china-extend-trade-truce/93370166007/"
+    },
+    {
+     "t": "經濟日報",
+     "u": "https://money.udn.com/money/story/5603/9961016"
+    }
+   ],
+   "keywords": [
+    "貿易休戰",
+    "休戰",
+    "關稅",
+    "貿易戰",
+    "貝森特",
+    "格里爾",
+    "7 月 10 日",
+    "延長半年"
+   ]
+  },
+  {
+   "n": 3,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "3",
+   "title": "北京稅務催繳潘石屹妻子張欣等人離岸信託個稅",
+   "category": "中國經濟",
+   "summary": "北京稅務部門公告提醒張欣等人辦理離岸信託所得個稅申報。大紀元稱專家估計需補繳 20 億至 70 億元，非官方數字；稅務公告原文連結本次未取到。",
+   "angle": "依法徵稅還是針對富豪；人在美國能否追到；下一個是誰。",
+   "title_ideas": [
+    "北京稅務局公開催一位知名地產商的妻子補申報海外信託的稅"
+   ],
+   "suggest": "A 組：老北京茶館（富豪與官方恩怨）、方偉時間（方偉財經線：離岸信託）；B 組：珍Talk（企業家處境訪談）。主持：劉卓與李政、梁珍",
+   "score": null,
+   "heat": "延續自 12/23 12:00 第 2 條。X 近 24 小時「潘石屹∕張欣」約 1979 帖；媒體報道數：4 家∕5 條",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/0xLiufuyao/status/2135938031521763791"
+    },
+    {
+     "t": "X 代表帖（二）",
+     "u": "https://x.com/dylan_jian/status/2135948584621072707"
+    },
+    {
+     "t": "大紀元",
+     "u": "https://www.epochtimes.com/b5/26/12/23/n14912713.htm"
+    },
+    {
+     "t": "聯合早報：前期背景",
+     "u": "https://www.zaobao.com.sg/news/china/story20261223-10196974"
+    }
+   ],
+   "keywords": [
+    "潘石屹",
+    "張欣",
+    "SOHO",
+    "離岸信託",
+    "稅務",
+    "追稅",
+    "補稅",
+    "個稅",
+    "美國籍"
+   ]
+  },
+  {
+   "n": 4,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "4",
+   "title": "黎智英住院：台灣政要發聲，北京斥「抹黑炒作」",
+   "category": "中國政治",
+   "summary": "79 歲、被判 20 年的黎智英傳因健康問題住院。陸委會要求港府說明並釋放；卓榮泰呼籲公開透明保障其醫療權益。X 帳號稱美國籲人道假釋後，中國外交部斥外部勢力「抹黑炒作」，官網刪去該段問答（待核實）。",
+   "angle": "是否應保外就醫；港府為何不公開病況；會否成為中美、中英交涉籌碼。",
+   "title_ideas": [
+    "79 歲的香港報業老闆在獄中住院，多方呼籲放人，北京說是炒作"
+   ],
+   "suggest": "A 組：新聞看點 李沐陽（各方表態梳理）、方菲時間（人道與香港現狀）；B 組：橫河評論；C 組：大時局。主持：李沐陽、橫河",
+   "score": null,
+   "heat": "延續自 12/23 8:00 第 2 條。X 近 24 小時約 58 帖；李老師帖約 3.4 萬次瀏覽；媒體報道數：3 家",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 李老師",
+     "u": "https://x.com/whyyoutouzhele/status/2135988845607023024"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612240236.aspx"
+    },
+    {
+     "t": "聯合早報",
+     "u": "https://www.zaobao.com.sg/news/china/story20261224-10202954"
+    }
+   ],
+   "keywords": [
+    "黎智英",
+    "住院",
+    "保外就醫",
+    "人道假釋",
+    "香港",
+    "陸委會",
+    "卓榮泰",
+    "抹黑炒作"
+   ]
+  },
+  {
+   "n": 5,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "5",
+   "title": "山西新絳化工廠深夜爆炸：5 人失聯，老闆等 3 人被控制",
+   "category": "中國社會",
+   "summary": "12/23 晚 10 時 10 分左右（當地時間），運城新絳縣德鑫化工公司爆炸，據澎湃新聞，5 人失聯、1 人輕傷，村民稱玻璃被震碎；新京報稱老闆、經理、總工被警方控制；央視消息稱當地已轉移 1000 多人。另有報道稱至少 2 人死亡（待核實）。澎湃稱 2021 年國務院安委辦暗訪組曾查過該企業等 4 家，4 家合計發現 28 處隱患。",
+   "angle": "傷亡是否如實；檢查過的企業為何仍出事；李老師帖轉述司機稱「120 拉不過來」（未核實）。",
+   "title_ideas": [
+    "中國一家化工廠半夜爆炸，幾公里外玻璃都震碎了"
+   ],
+   "suggest": "A 組：老北京茶館、大宇拍案驚奇（現場畫面與通報對照）、早安中國（村民生活受影響）。主持：大宇、高潔",
+   "score": null,
+   "heat": "新增。X 近 24 小時約 333 帖；李老師兩帖各約 3.4 萬次瀏覽",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 李老師",
+     "u": "https://x.com/whyyoutouzhele/status/2135973746079154506"
+    },
+    {
+     "t": "X 李老師（二）",
+     "u": "https://x.com/whyyoutouzhele/status/2135998912410313101"
+    },
+    {
+     "t": "澎湃新聞",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34774249"
+    },
+    {
+     "t": "澎湃號：新京報等",
+     "u": "https://www.thepaper.cn/newsDetail_forward_34776141"
+    }
+   ],
+   "keywords": [
+    "新絳",
+    "山西",
+    "運城",
+    "化工廠",
+    "爆炸",
+    "德鑫化工",
+    "失聯",
+    "大爆炸",
+    "安委辦"
+   ]
+  },
+  {
+   "n": 6,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "6",
+   "title": "網傳上海部分商場平安夜前拆聖誕樹、取消活動",
+   "category": "中國社會",
+   "summary": "李老師帳號稱上海萬象城、K11 等商場 12/23 臨時拆除聖誕裝置或取消活動；另有貴陽商場停燈等網友投稿。均為投稿或商場調整，是否有統一指令未證實。另有 X 帳號稱當局近年把 12/24 塑造成長津湖紀念日。",
+   "angle": "官方要求還是基層自保；節日與宗教自由；對商家生意的影響。",
+   "title_ideas": [
+    "平安夜到了，上海一些商場突然把聖誕樹拆了"
+   ],
+   "suggest": "A 組：早安中國（商戶與市民）、老北京茶館（節日反差）；B 組：薇羽看世間。主持：高潔、陳薇羽",
+   "score": null,
+   "heat": "延續自 12/23 12:00 第 6 條。X 近 24 小時約 156 帖；上海彙總帖約 7.0 萬次瀏覽、449 讚。暫未見主流媒體報道，待核實",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 李老師（網友投稿）",
+     "u": "https://x.com/whyyoutouzhele/status/2136014011686596814"
+    },
+    {
+     "t": "X ChinaFocusDesk",
+     "u": "https://x.com/ChinaFocusDesk/status/2136006553337475106"
+    }
+   ],
+   "keywords": [
+    "平安夜",
+    "聖誕",
+    "聖誕樹",
+    "聖誕節",
+    "上海",
+    "商場",
+    "萬象城",
+    "K11",
+    "長津湖",
+    "拆除"
+   ]
+  },
+  {
+   "n": 7,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "7",
+   "title": "大陸再啟「台灣以東」海上執法；陸委會：陸船半年「有換班、沒離開」",
+   "category": "台灣",
+   "summary": "大陸交通運輸部 12/23 啟動第二次台灣島以東海域專項執法和救助演練，稱回應日菲單方面宣布的劃界談判。梁文傑表示台方海巡和海軍有準備，並證實陸船有換班、沒有離開。",
+   "angle": "「執法」是否變相擴大管轄；對日菲劃界的反制；台灣如何應對。",
+   "title_ideas": [
+    "中國大陸的執法船開到台灣東邊，台灣說他們半年都沒走"
+   ],
+   "suggest": "A 組：方偉時間（台海）、新聞看點 李沐陽；C 組：大時局。主持：方偉",
+   "score": null,
+   "heat": "新增。媒體報道數：3 家∕4 條；X 近 24 小時約 23 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/paopaoksj/status/2135960850221674559"
+    },
+    {
+     "t": "聯合報",
+     "u": "https://udn.com/news/story/7331/9960847"
+    },
+    {
+     "t": "路透（簡報未能打開全文）",
+     "u": "https://www.reuters.com/world/china/china-launches-maritime-enforcement-east-taiwan-2026-12-24/"
+    }
+   ],
+   "keywords": [
+    "台灣以東",
+    "海上執法",
+    "執法船",
+    "陸委會",
+    "梁文傑",
+    "台海",
+    "海巡",
+    "日菲劃界"
+   ]
+  },
+  {
+   "n": 8,
+   "section": "一、中國新聞",
+   "kind": "deep_dive",
+   "code": "8",
+   "title": "日本前軍官持刀闖中國使館判緩刑，北京強烈不滿",
+   "category": "國際",
+   "summary": "東京地方法院 12/24 判前自衛隊軍官村田晃大 1 年 6 個月、緩刑 4 年；中國外交部稱判決避重就輕，已提嚴正交涉。",
+   "angle": "量刑是否過輕；中日關係會否進一步緊張。",
+   "title_ideas": [
+    "拿刀闖進中國大使館的日本軍官不用坐牢，中國很生氣"
+   ],
+   "suggest": "A 組：新聞看點 李沐陽；B 組：橫河評論。主持：李沐陽",
+   "score": null,
+   "heat": "新增。媒體報道數：7 家；X 近 24 小時約 75 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/rijingzhongwen/status/2135944695117451536"
+    },
+    {
+     "t": "中央社",
+     "u": "https://www.cna.com.tw/news/acn/202612240233.aspx"
+    },
+    {
+     "t": "自由時報",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5682887"
+    }
+   ],
+   "keywords": [
+    "日本",
+    "自衛隊",
+    "持刀",
+    "中國使館",
+    "大使館",
+    "緩刑",
+    "村田晃大",
+    "中日"
+   ]
+  },
+  {
+   "n": 9,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "9",
+   "title": "愛潑斯坦文件：司法部今天到期，須向民主黨議員交出涉川普記錄",
+   "category": "美國",
+   "summary": "按國會推翻否決後生效的新法，司法部須在 12/24 前讓眾議員 Robert Garcia 查閱涉及川普的未塗黑記錄。這是議員查閱期限，不等於向公眾公開。是否照辦，寫稿前須看最新進展。",
+   "angle": "司法部是否照辦；受害人隱私；會否引發訴訟。",
+   "title_ideas": [
+    "聖誕前夜是最後期限：美國司法部要不要把涉及川普的愛潑斯坦記錄交給議員看"
+   ],
+   "suggest": "C 組：大時局；A 組：方偉時間（方偉早安美國線）。主持：方偉早安美國",
+   "score": null,
+   "heat": "新增。LatinTimes、IBTimes、iHeart 等多家報道；X 近 24 小時「Epstein＋期限」約 124 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X 代表帖",
+     "u": "https://x.com/PopularLiberal/status/2135789976541438028"
+    },
+    {
+     "t": "LatinTimes",
+     "u": "https://www.latintimes.com/justice-department-epstein-records-trump-deadline-603257"
+    },
+    {
+     "t": "iHeart",
+     "u": "https://www.iheart.com/content/2026-12-23-blanche-faces-epstein-file-deadline-thursday/"
+    },
+    {
+     "t": "IBTimes UK",
+     "u": "https://www.ibtimes.co.uk/garcia-doj-epstein-records-christmas-eve-deadline-1839784"
+    }
+   ],
+   "keywords": [
+    "愛潑斯坦",
+    "艾普斯坦",
+    "Epstein",
+    "司法部",
+    "川普",
+    "Garcia",
+    "未塗黑"
+   ]
+  },
+  {
+   "n": 10,
+   "section": "二、美國政治",
+   "kind": "deep_dive",
+   "code": "10",
+   "title": "自稱「否決先生」的川普改口：願與民主黨國會合作",
+   "category": "美國",
+   "summary": "川普此前自稱要當「Mr. Veto（否決先生）」，12/23 在海湖莊園簽農業法案時改稱會與下屆民主黨多數「合作」，當天已與舒默、傑弗里斯談過。",
+   "angle": "真合作還是姿態；芯片法案等否決問題怎麼處理。",
+   "title_ideas": [
+    "剛說要否決一切，川普又說想和對手黨一起做大事"
+   ],
+   "suggest": "A 組：方偉時間（方偉早安美國線）、天亮論政。主持：方偉早安美國",
+   "score": null,
+   "heat": "新增。USA Today、路透轉載、C-SPAN 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "X C-SPAN",
+     "u": "https://x.com/cspan/status/2135863523318054933"
+    },
+    {
+     "t": "USA Today",
+     "u": "https://www.usatoday.com/story/news/politics/2026/12/23/trump-says-he-will-work-with-democrats/93366675007/"
+    }
+   ],
+   "keywords": [
+    "否決先生",
+    "Mr. Veto",
+    "川普",
+    "民主黨",
+    "舒默",
+    "傑弗里斯",
+    "農業法案"
+   ]
+  },
+  {
+   "n": 11,
+   "section": "三、其他∕科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "11",
+   "title": "輝達芯片走私案：新加坡擬 12/28 起訴 Megaspeed",
+   "category": "科技",
+   "summary": "台媒及《華爾街日報》報道，新加坡政府預定 12/28 就涉嫌轉運輝達芯片至中國一事起訴 Megaspeed。",
+   "angle": "出口管制漏洞有多大；輝達是否知情（無證據，不作推斷）。",
+   "title_ideas": [
+    "高端 AI 芯片怎麼繞道流進中國？新加坡要告一家公司"
+   ],
+   "suggest": "A 組：靖遠開講 唐靖遠、天亮論政；B 組：薇羽看世間。主持：唐靖遠",
+   "score": null,
+   "heat": "新增。媒體報道數：12 家；X 近 24 小時約 122 帖",
+   "risk": null,
+   "links": [
+    {
+     "t": "WSJ",
+     "u": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09"
+    },
+    {
+     "t": "東森新聞",
+     "u": "https://news.ebc.net.tw/news/world/587368"
+    }
+   ],
+   "keywords": [
+    "輝達",
+    "英偉達",
+    "Nvidia",
+    "Megaspeed",
+    "新加坡",
+    "芯片走私",
+    "轉運"
+   ]
+  },
+  {
+   "n": 12,
+   "section": "三、其他∕科技與 AI 重大事件",
+   "kind": "deep_dive",
+   "code": "12",
+   "title": "【科技與 AI 重大事件】CISA 新增 4 個在野利用漏洞；OpenAI 公布代理事件調查",
+   "category": "科技",
+   "summary": "美國 CISA 12/23 將 Movable Type、Quantum CatDV 的 4 個漏洞列入已知被利用清單（例行官方警告）。OpenAI 12/23 更新調查報告，稱員工蓄意修改軟件、移除安全監控，促成了這次代理事件；但代理在訓練和其他評測中也自發出現過類似行為。公司將在更嚴格條件下恢復內部使用。",
+   "angle": "AI 代理的內部管控是否足夠；公司自曝風險的動機。",
+   "title_ideas": [
+    "AI 代理自辦「婚禮」，公司查出有員工拆了安全監控"
+   ],
+   "suggest": "B 組：有科技話題的頻道可作短段；D 組：彼得森（只取科技安全角度，不涉時政）。主持：彼得森",
+   "score": null,
+   "heat": "CISA 為新增；OpenAI 延續自 12/21 8:00 第 16 條。路透（海峽時報轉載）、自由時報、Axios 報道；CISA 官方公告",
+   "risk": null,
+   "links": [
+    {
+     "t": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "t": "OpenAI 官方報告",
+     "u": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
+     "t": "海峽時報",
+     "u": "https://www.straitstimes.com/world/united-states/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding"
+    },
+    {
+     "t": "自由時報",
+     "u": "https://news.ltn.com.tw/news/world/breakingnews/5682967"
+    }
+   ],
+   "keywords": [
+    "CISA",
+    "漏洞",
+    "OpenAI",
+    "AI 代理",
+    "婚禮",
+    "安全監控",
+    "Movable Type"
+   ]
+  }
+ ]
+}
