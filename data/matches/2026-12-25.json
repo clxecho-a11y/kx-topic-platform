@@ -1,19 +1,26 @@
 {
   "date": "2026-12-25",
-  "by": "claude-review",
+  "by": "claude-review-srt",
   "episodes": {
     "-KFEbw5pzY8": [
-      {"id": "1224n07", "sure": true},
-      {"id": "1224b06", "sure": true},
-      {"id": "1224n03", "sure": false}
+      {"id": "1224n07", "sure": true, "segs": [3]},
+      {"id": "1224b06", "sure": true, "segs": [3]},
+      {"id": "1224n03", "sure": false, "segs": [4]}
     ],
-    "vr4_2a94WHw": [],
+    "vr4_2a94WHw": [
+      {"id": "1224b01", "sure": true, "segs": [2]},
+      {"id": "1224n08", "sure": false, "segs": [2]}
+    ],
     "624D6uudcOQ": [],
     "sFIeqpQFAh0": [],
-    "qGt8aJWNess": [],
+    "qGt8aJWNess": [
+      {"id": "1224b02", "sure": false, "segs": [2]}
+    ],
     "q6-SaHO4Amc": [],
     "7w7Eg_pIP84": [
-      {"id": "1224n24", "sure": true}
+      {"id": "1224n07", "sure": true, "segs": [0]},
+      {"id": "1224b06", "sure": true, "segs": [0]},
+      {"id": "1224n24", "sure": true, "segs": [2]}
     ]
   }
 }
