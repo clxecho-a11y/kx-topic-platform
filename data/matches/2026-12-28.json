@@ -1,16 +1,149 @@
 {
   "date": "2026-12-28",
-  "by": "claude-review",
+  "by": "claude-review-srt",
   "episodes": {
-    "lySY12zYKCI": [],
-    "hH8Z-xaXB5I": [],
-    "n-MIE_h7RGY": [],
-    "4jcuTM-YS1g": [],
-    "mKej7sBWRcs": [],
-    "Jyc74L6iBK8": [],
-    "4YQj4GUG4bM": [],
-    "IWN6qoMIhqo": [],
-    "ldrv-wkyXyU": [],
-    "LYUq-TpxScY": []
+    "lySY12zYKCI": [
+      {
+        "id": "1228h01",
+        "sure": true
+      }
+    ],
+    "hH8Z-xaXB5I": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "n-MIE_h7RGY": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0
+        ]
+      },
+      {
+        "id": "1228h02",
+        "sure": true,
+        "segs": [
+          2
+        ]
+      }
+    ],
+    "4jcuTM-YS1g": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0
+        ]
+      },
+      {
+        "id": "1228h02",
+        "sure": true,
+        "segs": [
+          1
+        ]
+      }
+    ],
+    "mKej7sBWRcs": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0,
+          1,
+          3
+        ]
+      }
+    ],
+    "Jyc74L6iBK8": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0
+        ]
+      },
+      {
+        "id": "1228h02",
+        "sure": true,
+        "segs": [
+          1
+        ]
+      }
+    ],
+    "4YQj4GUG4bM": [
+      {
+        "id": "1228h03",
+        "sure": true,
+        "segs": [
+          1
+        ]
+      }
+    ],
+    "IWN6qoMIhqo": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0
+        ]
+      }
+    ],
+    "ldrv-wkyXyU": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0
+        ]
+      },
+      {
+        "id": "1228h02",
+        "sure": true,
+        "segs": [
+          1
+        ]
+      }
+    ],
+    "LYUq-TpxScY": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          5
+        ]
+      },
+      {
+        "id": "1228h10",
+        "sure": true,
+        "segs": [
+          1
+        ]
+      },
+      {
+        "id": "1228h13",
+        "sure": false,
+        "segs": [
+          2
+        ]
+      }
+    ],
+    "DMYQi0MmTgM": [
+      {
+        "id": "1228h01",
+        "sure": true,
+        "segs": [
+          0,
+          1,
+          3
+        ]
+      }
+    ]
   }
 }
