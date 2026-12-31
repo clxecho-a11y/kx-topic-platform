@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-30",
+  "by": "claude-review",
+  "episodes": {
+    "EBFFxTXgQl8": [
+      {"id": "1230h01", "sure": true},
+      {"id": "1229h01", "sure": true},
+      {"id": "1230n13", "sure": false}
+    ],
+    "WcyZTnkFs8s": [
+      {"id": "1230h01", "sure": false},
+      {"id": "1229h01", "sure": false}
+    ],
+    "0Oy_dKM5Vdo": [
+      {"id": "1230h08", "sure": true},
+      {"id": "1230n07", "sure": true},
+      {"id": "1229h05", "sure": false},
+      {"id": "1230h01", "sure": false}
+    ],
+    "Hvhai1RvXgQ": [
+      {"id": "1230h01", "sure": true},
+      {"id": "1229h01", "sure": true},
+      {"id": "1230n13", "sure": false}
+    ],
+    "1p0X_fSFFOE": [
+      {"id": "1230h04", "sure": true},
+      {"id": "1230h01", "sure": true},
+      {"id": "1229h01", "sure": false}
+    ],
+    "ne_t9ldStoo": [
+      {"id": "1230n07", "sure": true},
+      {"id": "1230n08", "sure": true}
+    ],
+    "yQuCFehPR3c": [
+      {"id": "1230n22", "sure": true}
+    ],
+    "Zb6FYM2IYT0": [
+      {"id": "1230h08", "sure": true}
+    ],
+    "G0cmyVVK_sg": [
+      {"id": "1230n22", "sure": true}
+    ],
+    "KRCC3yF7RD0": [
+      {"id": "1230n14", "sure": false},
+      {"id": "1229n13", "sure": false}
+    ]
+  }
+}
